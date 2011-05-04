@@ -1,11 +1,11 @@
 Here are some tutorials on how to use the various parts of PinkElefant:
 
-* Page routing and handler basics
-* Database API and models
-* Templates
-* Forms and input validation
-* Custom user authentication
-* Building an API for use via AJAX
+* [[Page routing and handler basics]]
+* [[Database API and models]]
+* [[Templates]]
+* [[Forms and input validation]]
+* [[Custom user authentication]]
+* [[Building an API for use via AJAX]]
 
 ## Folder layout
 
