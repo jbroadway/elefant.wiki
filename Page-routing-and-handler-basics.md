@@ -4,7 +4,7 @@ Requests in PinkElefant are all handled by the main `index.php` file, which uses
 
 There is also a `default_handler` setting in `conf/config.php` that allows you to define a handler that any non-matching request falls back to. Writing a custom default handler, you can use any URL naming convention you like, adding to the built-in routing with your own rules.
 
-The default setting of this is `admin/index`, which serves pages from the `webpage` table, or returns a 404 error if no page is found. If you write a custom default handler, make sure to handle 404 requests as well.
+The default setting of this is `admin/page`, which serves pages from the `webpage` table, or returns a 404 error if no page is found. If you write a custom default handler, make sure to handle 404 requests as well.
 
 ## Routing basics
 
