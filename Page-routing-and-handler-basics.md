@@ -61,8 +61,10 @@ We then start an output buffer, include the handler in the current context, and 
 
 Let's start with a hello world and then look at a few extras from there. To save time, if you're a command-line guy like myself, you can create a new app for yourself as follows:
 
-    cd /path/to/your/site
-    php -f conf/make.php myapp
+```bash
+cd /path/to/your/site
+php -f conf/make.php myapp
+```
 
 This will create a new app named `myapp` in the `apps` folder with a proper app structure, a single handler and a view. The handler, `apps/myapp/handlers/index.php`, contains:
 
@@ -77,3 +79,77 @@ But that's getting ahead of ourselves. For now, replace that with the following:
 ```
 
 Now you should be able to go to `/myapp` at your site and see it display "Hello world". If you view the source, you'll notice there's a bit of extra HTML we didn't write wrapped around it. This comes from the global layout template, more on that on the [[Templates]] page.
+
+### Using the extra URL components in your handler
+
+Suppose you want to create dynamic URLs of the form /myapp/{some_id} and map these to a database table. In your handler you can get that value like this:
+
+```php
+<?php echo 'Hello ' . $this->params[0]; ?>
+```
+
+Now try going to /myapp/world or /myapp/everyone and see the output change based on the URL you use.
+
+### Specifying a view for your handler
+
+To send your handler output through a specific view, simply set the `$page->template` to the view name like this:
+
+```php
+<?php
+$page->template = 'myapp/index';
+echo 'Hello ' . $this->params[0];
+?>
+```
+
+Now the output of your handler will be sent to the view apps/myapp/views/index.html. You can also render a view within your handler and still pass the output to the main view for the handler, like this:
+
+```php
+<?php
+$page->template = 'myapp/index';
+echo $tpl->render ('myapp/otherview', array ('who' => $this->params[0]));
+?>
+```
+
+If we create the file `apps/myapp/views/otherview.html` and add the code below, we'll get the same output as before.
+
+```html
+Hello {{ who }}
+```
+
+### Alternate layouts
+
+Just like views, you can specify a different global template - or layout - for your handler like this:
+
+```php
+<?php
+$page->layout = 'myapp';
+$page->template = 'myapp/index';
+echo 'Hello ' . $this->params[0];
+?>
+```
+
+Now in the `layouts` folder, duplicate the `default.html` file and name it `myapp.html`. Edit as you please so you can see the change take effect.
+
+### Using no template or layout
+
+To use no template, but still use a layout, you can set the `$page->template` to empty (`''`). To stop the output from being sent to a template at all, view or layout, set `$page->template` to false. This is useful for things like JSON-formatted responses. For example:
+
+```php
+<?php
+$page->template = false;
+header ('Content-Type: application/json');
+echo json_encode (array ('foo' => 'bar'));
+?>
+```
+
+### Calling handlers from each other
+
+As your application grows, you may want to combine the output of one handler with another. To do this, simply run the other handler inside the current one:
+
+```php
+<?php
+echo $this->run ('myapp/otherhandler');
+?>
+```
+
+Remember, we're in `Controller::handle` so we can use `$this` to refer to the controller.
