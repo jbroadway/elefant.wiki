@@ -40,7 +40,7 @@ Becomes:
 
     apps/myapp/handlers/index.php
 
-And failing that, the default handler once again takes over. Using this knowledge, it becomes easy to route requests to individual handlers, and to craft the URLs for our applications.
+And failing that, the default handler once again takes over. Requests to `/` of course go directly to the default handler. Using this knowledge, it becomes easy to route requests to individual handlers, and to craft the URLs for our applications.
 
 ## How a handler is called
 
@@ -54,3 +54,26 @@ return ob_get_clean ();
 ```
 
 Line 1 makes all the usual suspects available for use in your handler without having to explicitly import them from the global namespace. Why? Because we do this all the time and I hate typing anything more than once.
+
+We then start an output buffer, include the handler in the current context, and return the output buffer. This means anything we output via `echo` in the handler becomes part of the response of the handler.
+
+## Writing your own handler
+
+Let's start with a hello world and then look at a few extras from there. To save time, if you're a command-line guy like myself, you can create a new app for yourself as follows:
+
+    cd /path/to/your/site
+    php -f conf/make.php myapp
+
+This will create a new app named `myapp` in the `apps` folder with a proper app structure, a single handler and a view. The handler, `apps/myapp/handlers/index.php`, contains:
+
+```php
+<?php $page->template = 'myapp/index'; ?>
+```
+
+But that's getting ahead of ourselves. For now, replace that with the following:
+
+```php
+<?php echo 'Hello world'; ?>
+```
+
+Now you should be able to go to `/myapp` at your site and see it display "Hello world". If you view the source, you'll notice there's a bit of extra HTML we didn't write wrapped around it. This comes from the global layout template, more on that on the [[Templates]] page.
