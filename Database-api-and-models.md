@@ -15,7 +15,30 @@ There are a handful of useful functions here for direct SQL access to the databa
 
 ### db_execute($sql, $params)
 
-This executes an SQL query and returns true or false if it succeeded or failed. Use `db_error()` to retrieve the error upon failure.
+This executes an SQL query and returns true or false if it succeeded or failed. Use `db_error()` to retrieve the error upon failure. The following example also illustrates the different ways you can pass parameters to each of these functions.
+
+```php
+<?php
+
+$res = db_execute ('insert into foo (id, name, other) values (null, ?, ?)', $name, $other);
+
+// or
+
+$res = db_execute (
+    'insert into foo (id, name, other) values (null, ?, ?)',
+    array ('name' => $name, 'other' => $other)
+);
+
+// or
+
+$obj = new StdClass;
+$obj->name = $name;
+$obj->other = $other;
+
+$res = db_execute ('insert into foo (id, name, other) values (null, ?, ?)', $obj);
+
+?>
+```
 
 ### db_fetch_array($sql, $params)
 
