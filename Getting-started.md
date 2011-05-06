@@ -1,6 +1,4 @@
-1. Download the latest release or source from GitHub:
-
-http://github.com/jbroadway/elefant
+1. Download the latest release or source from [[http://github.com/jbroadway/elefant]].
 
 2. Unzip the source into a site root somewhere. No sub-folder support, use sub-domains instead.
 
