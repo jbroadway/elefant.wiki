@@ -174,7 +174,8 @@ This gives us a base object with very little code that handles all our CRUD oper
 ```php
 <?php
 
-$res = new Mytable ()
+$m = new Mytable ();
+$res = $m->query ()
     ->where ('age > 30')
     ->where ('gender', 'm')
     ->order ('name asc')
@@ -188,7 +189,7 @@ foreach ($res as $row) {
 ?>
 ```
 
-If you're using this from an existing object, add the `query()` method at the start of the query to make sure the initial query state has been reset, like this:
+If you're using this from an existing object, make sure not to forget the `query()` method at the start of the query to make sure the initial query state has been reset:
 
 ```php
 <?php
@@ -216,15 +217,13 @@ Let's use this to extend our model with a couple custom methods:
 
 class Mytable extends Model {
     function by_age ($age) {
-        return new Mytable ()
-            ->where ('age', $age)
-            ->fetch ();
+        $m = new Mytable ();
+        return $m->query ()->where ('age', $age)->fetch ();
     }
 
     function by_gender ($gender) {
-        return new Mytable ()
-            ->where ('gender', $gender)
-            ->fetch ();
+        $m = new Mytable ();
+        return $m->query ()->where ('gender', $gender)->fetch ();
     }
 }
 
