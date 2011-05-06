@@ -115,3 +115,120 @@ This returns the last inserted id value from the last database query.
 ### db_error()
 
 This returns the last error message, or false if there was no error, from the last database query.
+
+## lib/Model.php
+
+This class is used for extending in your apps. We'll assume the following database table for our examples:
+
+```sql
+create table mytable (
+    id int not null auto_increment primary key,
+    name char(48) not null,
+    age int not null,
+    gender enum('m','f') not null,
+    index (age),
+    index (gender)
+);
+```
+
+Now we need to make a class for our custom model. In the `myapp` app created from [[Page routing and handler basics]], create a file called `apps/myapp/models/Mytable.php` and add the following code:
+
+```php
+<?php
+
+class Mytable extends Model {}
+
+?>
+```
+
+That's all that is required to define a model. We can now use it in a handler like this:
+
+```php
+<?php
+
+// create a new object with some data
+$m = new Mytable (array (
+    'name' => 'John',
+    'age' => 30,
+    'gender' => 'm'
+));
+
+// save the data (insert or update)
+$m->put ();
+
+// output the id from the insertion
+echo $m->id;
+
+// update a value
+$m->age = 31;
+$m->put ();
+
+// remove the item
+$m->remove ();
+
+?>
+```
+
+This gives us a base object with very little code that handles all our CRUD operations for us in a consistent manner. We can also do custom queries like this:
+
+```php
+<?php
+
+$res = new Mytable ()
+    ->where ('age > 30')
+    ->where ('gender', 'm')
+    ->order ('name asc')
+    ->fetch (20, 0);
+
+foreach ($res as $row) {
+    // each $row is a Mytable object
+    echo $row->name;
+}
+
+?>
+```
+
+If you're using this from an existing object, add the `query()` method at the start of the query to make sure the initial query state has been reset, like this:
+
+```php
+<?php
+
+$m = new Mytable ($id);
+
+$res = $m->query ()
+    ->where ('age > 30')
+    ->where ('gender', 'm')
+    ->order ('name asc')
+    ->fetch (20, 0);
+
+foreach ($res as $row) {
+    // each $row is a Mytable object
+    echo $row->name;
+}
+
+?>
+```
+
+Let's use this to extend our model with a couple custom methods:
+
+```php
+<?php
+
+class Mytable extends Model {
+    function by_age ($age) {
+        return new Mytable ()
+            ->where ('age', $age)
+            ->fetch ();
+    }
+
+    function by_gender ($gender) {
+        return new Mytable ()
+            ->where ('gender', $gender)
+            ->fetch ();
+    }
+}
+
+?>
+```
+
+Now we can say things like `$res = Mytable::by_age ($age)` and `$res = Mytable::by_gender ($gender)`. Using this technique, we can encapsulate our model logic and help keep ourselves organized and our handlers short and sweet.
