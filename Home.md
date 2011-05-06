@@ -1,5 +1,6 @@
 Here are some tutorials on how to use the various parts of PinkElefant:
 
+* [[Getting started]]
 * [[Folder layout]]
 * [[Page routing and handler basics]]
 * [[Database API and models]]
