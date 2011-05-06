@@ -38,9 +38,9 @@ exit;
 
 Now whenever someone accesses our API, it will be at `/api/v1/*` or `/api/v2/*` making it easy to provide backwards compatibility. Now let's implement our API at `v1.php`.
 
-## Two structures
+## Basic structure
 
-There are two ways we can implement our API: In one larger file with a switch, or separated into one file per method. We'll start with one big file, then look at how we can split it into separate handlers after.
+There are two ways we can implement our API: In one file with a switch statement, or separated into one file per method. We'll start with one file, then look at how we can split methods into separate handlers after. Note that you can use a switch for most handlers, and split only some into separate handlers depending on what works best in your case.
 
 In `v1.php`:
 
@@ -128,3 +128,90 @@ Or on error:
 ```json
 {"success":false,"error":"Error message"}
 ```
+
+## Separating handlers
+
+As your API grows, you may want to move calls from one growing switch statement into their own handlers. For example, say we want to add an `/item/add` method to our API. We can do that by creating a separate handler based on our original in `apps/api/handlers/v1/item/add.php` like this:
+
+```php
+<?php
+
+$page->template = false;
+
+$error = false;
+
+$m = new Mytable ($_POST);
+if (! $m->put ()) {
+    $error = $m->error;
+}
+
+$res = new StdClass;
+if ($error) {
+    $res->success = false;
+    $res->error = $error;
+} else {
+    $res->success = true;
+}
+echo json_encode ($res);
+
+?>
+```
+
+As you can see, this allows us to eliminate the switch altogether and simplify each handler because we already know the URL matches `/api/v1/item/add`.
+
+>Note that we could also aggregate groups of methods into their own switch by creating a handler like `apps/api/handlers/v1/item.php` and anything matching `/api/v1/item/*` will now go there.
+
+## Input validation
+
+In the last example, we simply added a new item without checking any of the `$_POST` data. Obviously in a real-world example we would need to validate that first. We can use `lib/Form.php` to help with that.
+
+```php
+<?php
+
+$form = new Form ('post', 'api/v1-item-add');
+$form->verify_referrer = false;
+if (! $form->submit ()) {
+    $error = $form->error;
+    if (count ($form->failed) > 0) {
+        $error .= ' (' . join (', ', $form->failed) . ')';
+    }
+}
+
+?>
+```
+
+This will verify both the fields, and the request method. If it's an open API for 3rd-party clients, then we do want to disable the referrer validation however. Next we simply define an INI file for our validation rules and save it to `apps/api/forms/v1-item-add.php`. The one from [[Forms and input validation]] should work here as well since we're using the same schema.
+
+If we just need a single validation done, a full INI file might be overkill. In that case we can say:
+
+```php
+<?php
+
+if (! Form::verify_value ($_GET['id'], 'int')) {
+    $error = 'ID must be an integer.';
+}
+
+?>
+```
+
+## Authentication
+
+If you just want an HTTP Basic wrapper around your API, you can add the following code to the top of your handlers:
+
+```php
+<?php
+
+$page->template = false;
+
+if (! simple_auth ()) {
+    $res = new StdClass;
+    $res->success = false;
+    $res->error = 'Authorization required.';
+    echo json_encode ($res);
+    return;
+}
+
+?>
+```
+
+See the [[Custom user authentication]] page for info on adding your own authentication mechanism to your API.
