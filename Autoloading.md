@@ -18,7 +18,7 @@ PinkElefant does not use PHP's namespaces at this time. A good idea is to name y
 To be honest, I've programmed in PHP for over 12 years and built huge applications in it. I've integrated lots of different applications and libraries, and rarely ran into naming conflicts that couldn't be solved by prefixing or renaming a class as we went. PHP's namespaces implementation is both ugly and confusing for less advanced users compared to other languages. PHP can be awkward enough already, and the philosophy behind PinkElefant is to play on its strengths, one of which is its simplicity. So please use namespaces if they suit you, but that's the rationale why they're not in the core framework.
 &lt;/rant>
 
-For the sake of completeness, here are the classes that will cause potential naming conflicts (since I did keep these pretty universal):
+For the sake of completeness, here are the classes defined by the PinkElefant core:
 
 * Controller
 * Form
