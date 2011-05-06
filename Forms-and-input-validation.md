@@ -254,5 +254,6 @@ Value must match the value of a global or superglobal variable. Useful for "rety
 
 You can specify 'not ' in front of any rule to check for its opposite. For example:
 
-    not empty = 1
-    not exists = "files/%s"
+### not empty = 1
+
+### not exists = "files/%s"
