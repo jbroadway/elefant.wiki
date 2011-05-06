@@ -163,4 +163,96 @@ Putting it all together, we have three files, an INI file specifying our validat
 
 ## Validation rules
 
-...
+Here's a list of validation rules and what they do.
+
+### skip_if_empty = 1
+
+Use this to skip validation if the field has been left blank, but validate otherwise.
+
+### regex = "/foo/"
+
+Must match the specified regular expression.
+
+### type = int
+
+Must match the type. Calls the `is_*()` functions. Server-side only.
+
+### callback = function_name
+
+Calls a custom callback function that accepts the value as a single parameter and must return true or false. Server-side only.
+
+### email = 1
+
+Must be a valid email address.
+
+### range = 123-456
+
+Must be a number within the specified range, inclusive.
+
+### length = "5+"
+
+Must be a string of the specified length. Length can be in the forms `5`, `5+`, `12-`, or `5-12`.
+
+### gt = 10
+
+Must be greater than the value.
+
+### gte = 10
+
+Must be greater than or equal to the value.
+
+### lt = 20
+
+Must be less than the value.
+
+### lte = 20
+
+Must be less than or equal to the value
+
+### empty = 1
+
+Value must be empty.
+
+### contains = "string"
+
+Value must contain the specified string.
+
+### equals = "string"
+
+Value must equal the specified string.
+
+### date = 1
+
+Value must be a date of the format YYYY-MM-DD
+
+### time = 1
+
+Value must be a time of the format HH:MM:SS
+
+### datetime = 1
+
+Value must be a datetime of the format YYYY-MM-DD HH:MM:SS
+
+### header = 1
+
+Value must not contain newline characters. This helps prevent spammers from injecting headers in mail() calls.
+
+### unique = "table.column"
+
+Value must not exist in the column of the specified table. Server-side only.
+
+### exists = "folder"
+### exists = "folder/%s.html"
+
+Value must be a file that exists in the specified folder, or using the specified pattern. Server-side only.
+
+### matches = "$_POST['name']"
+
+Value must match the value of a global or superglobal variable. Useful for "retype password" fields. Only `$_GET`, `$_POST`, and `$_REQUEST` values are supported on the client-side, by being translated into checks against other fields in the form.
+
+## Negation
+
+You can specify 'not ' in front of any rule to check for its opposite. For example:
+
+    not empty = 1
+    not exists = "files/%s"
