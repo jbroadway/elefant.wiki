@@ -6,6 +6,7 @@ Here are some tutorials on how to use the various parts of PinkElefant:
 * [[Forms and input validation]]
 * [[Custom user authentication]]
 * [[Building an API for use via AJAX]]
+* [[Autoloading]]
 
 ## Folder layout
 
