@@ -46,7 +46,7 @@ Now let's create some basic validations. Save this to `apps/myapp/forms/formname
 not empty = 1
 
 [age]
-int = 1
+type = numeric
 
 [gender]
 regex = "/^[mf]$/"
@@ -173,7 +173,7 @@ Use this to skip validation if the field has been left blank, but validate other
 
 Must match the specified regular expression.
 
-### type = int
+### type = numeric
 
 Must match the type. Calls the `is_*()` functions. Server-side only.
 
