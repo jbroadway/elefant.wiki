@@ -51,10 +51,12 @@ $page->template = false;
 
 switch ($this->params[0]) {
     case 'all':
-        $out = new Mytable ()->fetch_assoc ();
+        $m = new Mytable ();
+        $out = $m->fetch_orig ();
         break;
     case 'item':
-        $out = new Mytable ($this->params[1]);
+        $m = new Mytable ($this->params[1]);
+        $out = $m->orig ();
         break;
 }
 
@@ -72,3 +74,57 @@ Retrieve all items from `mytable`.
 ### /api/v1/item/123
 
 Retrieve an individual item from `mytable`.
+
+## Error handling
+
+If you want to handle errors gracefully, you might want to create a response wrapper with success, data, and error properties like this:
+
+```php
+<?php
+
+$page->template = false;
+
+$error = false;
+
+switch ($this->params[0]) {
+    case 'all':
+        $m = new Mytable ();
+        $out = $m->fetch_orig ();
+        if (! $out) {
+            $error = $m->error;
+        }
+        break;
+    case 'item':
+        $m = new Mytable ($this->params[1]);
+        if ($m->error) {
+            $error = $m->error;
+            break;
+        }
+        $out = $m->orig ();
+        break;
+}
+
+$res = new StdClass;
+if ($error) {
+    $res->success = false;
+    $res->error = $error;
+} else {
+    $res->success = true;
+    $res->data = $out;
+}
+echo json_encode ($res);
+
+?>
+```
+
+Now all of our responses will take the form:
+
+```json
+{"success":true,"data":[data]}
+```
+
+Or on error:
+
+```json
+{"success":false,"error":"Error message"}
+```
