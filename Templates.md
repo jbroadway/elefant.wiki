@@ -32,7 +32,7 @@ As you can see, it accepts a wide range of values, making for a flexible templat
 
 By default, all variable output goes through `htmlspecialchars()` to prevent XSS attacks. There is flexible validation of input data, escaping of database input to prevent injection, but to be thorough we filter on the way out too.
 
-### Disabling `htmlspecialchars()`
+### Disabling htmlspecialchars()
 
 To output a value with no filtering, use:
 
@@ -69,3 +69,56 @@ For example:
 
 ## Conditions
 
+Conditional logic is possible in templates with the following tags:
+
+    {% if value %}
+        one
+    {% elseif value2 %}
+        two
+    {% else %}
+        none
+    {% end %}
+
+Values in conditions are exactly the same as in other tags, with one thing to note: To see if something is false, use `value == false` and not `!value`. The parser relies on the variable substitutions to be happening at the start of the string, so the `!` will confuse it about references to globals and other things.
+
+## Loops
+
+Templates also support basic looping using a syntax similar to conditions:
+
+    {% foreach pages %}
+      {{ loop_index }} - {{ loop_value }}
+    {% end %}
+
+This is equivalent to:
+
+```php
+<?php
+
+foreach ($data->pages as $data->loop_index => $data->loop_value) {
+    echo $data->loop_index . ' - ' . $data->loop_value;
+}
+
+?>
+```
+
+The `{% foreach %}` block takes the same variable structure as the other tags, but the variable must be an array to loop through.
+
+The `{{ loop_index }}` and `{{ loop_value }}` are variables created for you to refer to the current loop index and value in the loop.
+
+## Rendering templates in a handler
+
+Handlers themselves are passed to views and on to layouts, unless you set `$page->template = false`. However, there are times when you want to call a specific view inside a handler and either echo or capture its output. To do this, simply:
+
+```php
+<?php
+
+// echo a view
+echo $tpl->render ('myapp/someview', array ('foo' => 'bar'));
+
+// capture a view's output
+$someview = $tpl->render ('myapp/someview', array ('foo' => 'bar'));
+
+?>
+```
+
+For more information about views and layouts, see [[Page routing and handler basics]].
