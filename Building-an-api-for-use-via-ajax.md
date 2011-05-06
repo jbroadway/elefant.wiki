@@ -34,5 +34,6 @@ header ('Location: /api/' . $latest);
 exit;
 
 ?>
+```
 
 Now whenever someone accesses our API, it will be at `/api/v1/*` or `/api/v2/*` making it easy to provide backwards compatibility.
