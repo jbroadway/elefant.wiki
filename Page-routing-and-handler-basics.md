@@ -28,7 +28,11 @@ If that's not found, it repeats the cycle again:
 
     apps/myapp/handlers/path.php
 
-And of course, `$controller->params` now contains 2 values: `['to', 'handler']`. If this isn't found, it finally sends the request to the default handler.
+And of course, `$controller->params` now contains 2 values: `['to', 'handler']`. If this isn't found, it adds the last element to the start of `$controller->params` so that it contains `['path', 'to', 'handler']` and checks for the default handler for the app:
+
+    apps/myapp/handlers/index.php
+
+And failing that, finally sends the request to the default handler.
 
 But what about top-level requests?
 
