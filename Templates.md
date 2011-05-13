@@ -105,6 +105,18 @@ The `{% foreach %}` block takes the same variable structure as the other tags, b
 
 The `{{ loop_index }}` and `{{ loop_value }}` are variables created for you to refer to the current loop index and value in the loop.
 
+## Translatable strings
+
+Templates include a special wrapper tag you can use to denote translatable text for multilingual websites. This takes the following form:
+
+    {"This text should be translated"}
+
+You can also use single-quotes, and an extra space between the tags and the text is okay too:
+
+    {' Translate this text '}
+
+These strings will be replaced with calls to `i18n_get()` in the rendered template. For more info on translations, see the [[Internationalization]] page.
+
 ## Rendering templates in a handler
 
 Handlers themselves are passed to views and on to layouts, unless you set `$page->template = false`. However, there are times when you want to call a specific view inside a handler and either echo or capture its output. To do this, simply:
