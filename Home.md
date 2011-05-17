@@ -1,4 +1,4 @@
-Here are some tutorials on how to use the various parts of PinkElefant:
+Here are some tutorials and other info on how to use the various parts of PinkElefant:
 
 * [[Getting started]]
 * [[Folder layout]]
