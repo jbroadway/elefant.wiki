@@ -11,3 +11,4 @@ Here are some tutorials and other info on how to use the various parts of PinkEl
 * [[Building a REST API for use via AJAX]]
 * [[Autoloading and namespaces]]
 * [[Performance]]
+* [[Error reporting]]
