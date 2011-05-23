@@ -1,4 +1,4 @@
-PinkElefant supports two forms of user authentication by default:
+Elefant supports two forms of user authentication by default:
 
 * HTTP Basic against the master account in `conf/config.php`
 * Authentication against the user table using cookies
