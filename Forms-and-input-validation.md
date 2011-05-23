@@ -123,7 +123,7 @@ This should now show us which fields failed their validation rules each time we 
 
 ### Client-side validation
 
-Just under the jQuery include, we're going to include the `jquery.verify_values` plugin that comes with PinkElefant. Then we're going to use it to create a custom validation handler.
+Just under the jQuery include, we're going to include the `jquery.verify_values` plugin that comes with Elefant. Then we're going to use it to create a custom validation handler.
 
 ```html
 <script src="http://code.jquery.com/jquery-1.5.2.min.js"></script>
