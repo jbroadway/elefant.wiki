@@ -1,4 +1,4 @@
-PinkElefant supports multilingual websites through the `I18n` class, which has the following capabilities:
+Elefant supports multilingual websites through the `I18n` class, which has the following capabilities:
 
 * Negotiate the language preference with the client using a variety of methods.
 * Manage a list of languages with associated locale, character set, and fallbacks.
@@ -130,7 +130,7 @@ The second form is handy for strings that need dynamic placeholders in them. You
 
 ## Translations in views/layouts
 
-PinkElefant's templates provide a simple way of marking strings for translation:
+Elefant's templates provide a simple way of marking strings for translation:
 
     {"Translate me"}
 
