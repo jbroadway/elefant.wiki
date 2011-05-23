@@ -1,4 +1,4 @@
-Requests in PinkElefant are all handled by the main `index.php` file, which uses `lib/Controller.php` to determine where to send requests for handling. In this way, friendly URLs are automatic, but control of their behaviour is automatic across a whole site and not configured by individual developers. However, you can craft your app and handler names to create the URL naming conventions that you want, and the routing is flexible enough to account for most needs.
+Requests in Elefant are all handled by the main `index.php` file, which uses `lib/Controller.php` to determine where to send requests for handling. In this way, friendly URLs are automatic, but control of their behaviour is automatic across a whole site and not configured by individual developers. However, you can craft your app and handler names to create the URL naming conventions that you want, and the routing is flexible enough to account for most needs.
 
 ## Default handler
 
