@@ -156,4 +156,14 @@ echo $this->run ('myapp/otherhandler');
 ?>
 ```
 
-Remember, we're in `Controller::handle` so we can use `$this` to refer to the controller.
+Remember, we're in `Controller::handle` so we can use `$this` to refer to the controller. If you need to pass custom data to a handler, you can do so via:
+
+```php
+<?php
+echo $this->run ('myapp/otherhandler', array ('foo' => 'bar'));
+?>
+```
+
+This is then accessible in the other handler as `$this->data`.
+
+A handler can check if it's being called from the web or internally with the `$this->internal` value, which is false for directly external requests, and true whenever a handler is called from within another handler or view template.
