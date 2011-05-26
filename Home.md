@@ -11,7 +11,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Internationalization]]
 * [[Building a REST API for use via AJAX]]
 * [[Autoloading and namespaces]]
-* [[Hooks and webhooks]]
+* [[Hooks and WebHooks]]
 * [[Command line usage]]
 * [[Performance]]
 * [[Error reporting]]
