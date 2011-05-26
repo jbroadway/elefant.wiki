@@ -24,7 +24,6 @@ Here are some ideas for apps that could be built on Elefant as reusable/generic 
 * Feeds
 * Shopping cart
 * Translation file management
-* Search
 * Tag cloud
 * Banners/ads
 * Chat
