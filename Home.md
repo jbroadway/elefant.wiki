@@ -14,5 +14,6 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Hooks and WebHooks]]
 * [[Command line usage]]
 * [[Performance]]
+* [[Memcache]]
 * [[Error reporting]]
 * [[Future]]
