@@ -231,3 +231,44 @@ class Mytable extends Model {
 ```
 
 Now we can say things like `$res = Mytable::by_age ($age)` and `$res = Mytable::by_gender ($gender)`. Using this technique, we can encapsulate our model logic and help keep ourselves organized and our handlers short and sweet.
+
+### Referencing other tables
+
+The Model class gives us some convenience methods when we link two models together to mark foreign key fields. To set this up, declare your fields in your class like this:
+
+```php
+<?php
+
+class Mytable extends Model {
+    var $fields = array (
+        'othertable' => array ('ref' => 'Othertable')
+    );
+}
+
+?>
+```
+
+We also need a matching `Othertable` class declaration:
+
+```php
+<?php
+
+class Othertable extends Model {}
+
+?>
+```
+
+The `$fields` property is reserved for metadata about the fields, such as foreign key references, display names, types, etc.
+
+Now when we refer to a `Mytable` object's `$othertable` property, it will still return the same thing as expected before, but if we call it as a method it will fetch that object for us so we can save typing by doing things like this:
+
+```php
+<?php
+
+$myt = new Mytable ($_GET['myt_id']);
+echo $myt->othertable ()->name;
+
+?>
+```
+
+Behind the scenes, `othertable()` did an invisible `new Othertable($myt->othertable)` for us and made it possible for us to chain it in one line.
