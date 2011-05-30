@@ -6,7 +6,7 @@ Elefant has a default error handler setting that points to `admin/error` but tha
 // some logic
 if (! $do->something ()) {
     // trigger an error
-    echo $this->error (404, 'Page not found', 'We couldn\'t find the page you were looking for.');
+    echo $this->error (404, 'Page not found', 'We could not find the page you were looking for.');
     return;
 }
 
