@@ -15,5 +15,5 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Command line usage]]
 * [[Performance]]
 * [[Memcache]]
-* [[Error reporting]]
+* [[Error handling and reporting]]
 * [[Future]]
