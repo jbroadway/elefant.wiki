@@ -29,9 +29,7 @@ Here are some ideas for apps that could be built on Elefant as reusable/generic 
 * Polls
 * Form/survey builder
 * Reusable UI elements:
-  * Comments
   * Analytics
   * Microformats
   * Ratings
-  * Share/like buttons
   * Galleries/slideshows
