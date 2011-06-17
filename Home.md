@@ -17,4 +17,5 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Memcache]]
 * [[Error handling and reporting]]
 * [[App configurations]]
+* [[API Reference]]
 * [[Future]]
