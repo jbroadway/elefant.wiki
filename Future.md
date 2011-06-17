@@ -10,9 +10,6 @@ Here are some ideas for future development within the core Elefant framework:
 Here are some ideas for apps that could be built on Elefant as reusable/generic utility components to be shared between developers:
 
 * Database manager
-* Basic CMS/improved page editor
-* Menus/site map generator
-* User management
 * News
   * Basic
   * With HN-style ranking
