@@ -27,6 +27,10 @@ Global configurations including database connection info.
 
 Global CSS files.
 
+### files
+
+Files uploaded through the admin area.
+
 ### index.php
 
 This is the front-end controller, or request router.
@@ -42,6 +46,10 @@ Design layouts/templates go here.
 ### lib
 
 These are the main libraries that form the core of the framework.
+
+### LICENSE
+
+The MIT license info.
 
 ### nginx.conf
 
