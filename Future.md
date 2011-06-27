@@ -14,11 +14,9 @@ Here are some ideas for apps that could be built on Elefant as reusable/generic 
   * Basic
   * With HN-style ranking
 * Calendar
-* Files/media management (with cloud storage options?)
 * Feeds
 * Shopping cart
 * Translation file management
-* Tag cloud
 * Banners/ads
 * Chat
 * Forum
@@ -28,4 +26,4 @@ Here are some ideas for apps that could be built on Elefant as reusable/generic 
   * Analytics
   * Microformats
   * Ratings
-  * Galleries/slideshows
+  * Image galleries
