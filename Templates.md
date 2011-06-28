@@ -28,44 +28,30 @@ Functions:
 
 As you can see, it accepts a wide range of values, making for a flexible template language while still maintaining simplicity.
 
-## Filters
+## Includes and blocks
 
-By default, all variable output goes through `htmlspecialchars()` to prevent XSS attacks. There is flexible validation of input data, escaping of database input to prevent injection, but to be thorough we filter on the way out too.
+Elefant has a shorthand for including handlers into a template (also works in the body of a page or block!):
 
-### Disabling htmlspecialchars()
+    {! app/handler?param=value !}
 
-To output a value with no filtering, use:
+This calls `$controller->run ('app/handler', array ('param' => 'value'))` for you within a template, including the handler's output at that spot in your template. This is handy for things like user logins and other dynamic includes in your templates that could otherwise require lots of tags and make templates ugly.
 
-    {{ value|none }}
+Some of the built-in handlers you can use are:
 
-That's the basic format for all filters, however `none` is a special filter that simply disables all output filtering for that value.
-
-### Custom filters
-
-You can specify any function, built-in or custom, as an output filter. For example:
-
-    {{ title|strtoupper }} -> strtoupper ($data->body)
-
-You can also pass parameters to a filter like this:
-
-    {{ timestamp|date ('F j', %s) }} -> date ('F j', $data->timestamp)
-
-A more complex (or convoluted?) example:
-
-    {{ id|db_shift ('select title from foo where id = ?', %s) }}
-    -> db_shift ('select title from foo where id = ?', $data->id)
-
-This is obviously messy, so you can always create wrapper functions to keep SQL and other untidiness out of your templates.
-
-### Filter chains
-
-You can specify a series of filters to be applied to a value. Just add more filters after the first:
-
-    {{ value|filter1|filter2 }} -> filter2 (filter1 ($data->value))
-
-For example:
-
-    {{ timestamp|date ('F j', %s)|strtoupper }} -> strtoupper (date ('F j', $data->value))
+* `admin/forward?to=http://external.com` - Forward the current request to another URL
+* `admin/head` - Outputs the Elefant CMS admin bar if you're logged in as an admin
+* `admin/menu` - Outputs a list of pages as a menu, which you can then style with CSS
+* `block/block-id` - Creates a dynamic content block that you can edit through the CMS
+* `blog/headlines` - Outputs a list of recent posts
+* `blog/tags` - Outputs a tag cloud for your blog
+* `filemanager/slideshow?path=folder` - Renders a slideshow of images from a subfolder of `files`
+* `search/index` - Creates a search form for your site
+* `social/facebook/commentcount` - Number of comments made on the current page
+* `social/facebook/comments` - Display a comment thread using the Facebook API
+* `social/facebook/like` - Add a Facebook like button to the current page
+* `social/twitter/follow` - Add a Twitter follow button to the current page
+* `social/twitter/tweet` - Add a Twitter tweet this button to the current page
+* `user/sidebar` - Outputs a member sidebar with login and profile links
 
 ## Conditions
 
@@ -116,6 +102,45 @@ You can also use single-quotes, and an extra space between the tags and the text
     {' Translate this text '}
 
 These strings will be replaced with calls to `i18n_get()` in the rendered template. For more info on translations, see the [[Internationalization]] page.
+
+## Filters
+
+By default, all variable output goes through `htmlspecialchars()` to prevent XSS attacks. There is flexible validation of input data, escaping of database input to prevent injection, but to be thorough we filter on the way out too.
+
+### Disabling htmlspecialchars()
+
+To output a value with no filtering, use:
+
+    {{ value|none }}
+
+That's the basic format for all filters, however `none` is a special filter that simply disables all output filtering for that value.
+
+### Custom filters
+
+You can specify any function, built-in or custom, as an output filter. For example:
+
+    {{ title|strtoupper }} -> strtoupper ($data->body)
+
+You can also pass parameters to a filter like this:
+
+    {{ timestamp|date ('F j', %s) }} -> date ('F j', $data->timestamp)
+
+A more complex (or convoluted?) example:
+
+    {{ id|db_shift ('select title from foo where id = ?', %s) }}
+    -> db_shift ('select title from foo where id = ?', $data->id)
+
+This is obviously messy, so you can always create wrapper functions to keep SQL and other untidiness out of your templates.
+
+### Filter chains
+
+You can specify a series of filters to be applied to a value. Just add more filters after the first:
+
+    {{ value|filter1|filter2 }} -> filter2 (filter1 ($data->value))
+
+For example:
+
+    {{ timestamp|date ('F j', %s)|strtoupper }} -> strtoupper (date ('F j', $data->value))
 
 ## Rendering templates in a handler
 
