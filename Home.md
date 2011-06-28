@@ -1,12 +1,21 @@
 Here are some tutorials and other info on how to use the various parts of Elefant:
 
+### General
+
 * [[Getting started]]
+* [[Screenshots]]
+* [[Folder layout]]
+
+### Designers
+
+* [[Templates]]
+
+### Developers
+
 * [[Cheat sheet]]
 * [[API Reference]]
-* [[Folder layout]]
 * [[Page routing and handler basics]]
 * [[Database API and models]]
-* [[Templates]]
 * [[Forms and input validation]]
 * [[Custom user authentication]]
 * [[Internationalization]]
