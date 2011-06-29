@@ -1,9 +1,9 @@
 1. Download the latest release or source from [[http://github.com/jbroadway/elefant]] and unzip it into a site root somewhere. No sub-folder support, use sub-domains instead.
 
-2. Change the permissions on the `cache`, `conf`, and `files` folders to 0777 recursively. On the command-line use:
+2. Change the permissions on the `cache`, `conf`, `css`, `files`, and `layouts` folders to 0777 recursively. On the command-line use:
 
 ```bash
-chmod -R 777 cache conf files
+chmod -R 777 cache conf css files layouts
 ```
 
 3. Edit `conf/config.php` and add your database connection info and default site info.
