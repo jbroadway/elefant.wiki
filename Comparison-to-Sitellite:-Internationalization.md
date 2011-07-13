@@ -17,3 +17,23 @@ echo i18n_get ('My string');
 
 ?>
 ```
+
+`intl_getf()` also becomes `i18n_getf()`.
+
+## Template strings
+
+In Sitellite templates, you would translate text like this:
+
+```
+{intl My string}
+```
+
+In Elefant, this becomes:
+
+```
+{"My string"}
+```
+
+## Translation files
+
+Elefant supports the same translation file formats as Sitellite, in a `lang` folder instead of `inc/lang`, as well as the same ability to set default languages, fallbacks, and negotiation methods. For more info, see [[Internationalization]].
