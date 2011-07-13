@@ -30,6 +30,11 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[App configurations]]
 * [[Future]]
 
-### Sitellite Users
+### [[Comparison to Sitellite CMS]]
 
-* [[Comparison to Sitellite CMS]]
+* [[Comparison to Sitellite - Handlers]]
+* [[Comparison to Sitellite - Templates]]
+* [[Comparison to Sitellite - Database]]
+* [[Comparison to Sitellite - Form Handling]]
+* [[Comparison to Sitellite - Users]]
+* [[Comparison to Sitellite - Internationalization]]
