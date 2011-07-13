@@ -29,3 +29,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Error handling and reporting]]
 * [[App configurations]]
 * [[Future]]
+
+Sitellite Users
+
+* [[Comparison to Sitellite CMS]]
