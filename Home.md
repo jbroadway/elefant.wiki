@@ -1,17 +1,17 @@
 Here are some tutorials and other info on how to use the various parts of Elefant:
 
-### General
+## General
 
 * [[Getting started]]
 * [[Screenshots]]
 * [[Folder layout]]
 * [[Requirements]]
 
-### Designers
+## Designers
 
 * [[Templates]]
 
-### Developers
+## Developers
 
 * [[Cheat sheet]]
 * [[API Reference]]
@@ -30,6 +30,6 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[App configurations]]
 * [[Future]]
 
-### For Sitellite Developers
+## For Sitellite Developers
 
 * [[Comparison to Sitellite CMS]]
