@@ -34,7 +34,7 @@ In Sitellite, there is always a `$parameters` array of request values. In Elefan
 
 You can check if a request came from another handler via:
 
-```
+```php
 <?php
 
 if ($this->internal) {
