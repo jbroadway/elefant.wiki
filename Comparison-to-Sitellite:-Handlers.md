@@ -28,7 +28,7 @@ echo $this->run ('app/handler', $params);
 ?>
 ```
 
-### Parameters
+## Parameters
 
 In Sitellite, there is always a `$parameters` array of request values. In Elefant, there are simply the `$_GET` and `$_POST` superglobals. However, if parameters came from another handler, they will be in a `$data` array, and if they came from the URL (e.g., `/myapp/myhandler/param1/param2`) then they will be in a numeric array of parameters called `$this->params`. In the URL `/myapp/myhandler/param1/param2`, `$this->params[0]` would contain "param1" because the earlier parts of the URL already matched the handler itself.
 
