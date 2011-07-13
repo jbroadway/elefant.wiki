@@ -30,6 +30,6 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[App configurations]]
 * [[Future]]
 
-## For Sitellite Developers
+## Sitellite Developers
 
 * [[Comparison to Sitellite CMS]]
