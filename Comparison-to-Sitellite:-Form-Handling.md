@@ -13,7 +13,7 @@ For more info on forms, see [[Forms and input validation]].
 ## Validation rule differences
 
 * `regex` rules use `preg_*` and there is no `preg` rule
-* `ignore_if_empty` is now `skip_if_empty`
+* `ignoreEmpty` is now `skip_if_empty`
 * `func` and `function` are now `callback`
 * new `date`, `time`, and `datetime` rules
 * new `range` rule
