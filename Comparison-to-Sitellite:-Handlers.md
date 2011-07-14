@@ -1,3 +1,7 @@
+Back to [[Comparison to Sitellite CMS]].
+
+***
+
 In both frameworks, apps live in their own folders. In Sitellite, this is in `inc/app/appname` but in Elefant it's just `apps/appname`.
 
 Sitellite calls its handlers "boxes" and they live in the `boxes` folder of an app. Elefant just calls them handlers, and they live in the `handlers` folder of an app.
