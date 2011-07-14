@@ -1,3 +1,5 @@
+Back to [[Comparison to Sitellite CMS]].
+
 In Sitellite, there's a global `$session` object, and convenience functions to access it such as:
 
 ```php
