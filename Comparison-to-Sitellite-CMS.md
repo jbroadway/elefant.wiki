@@ -4,5 +4,5 @@ Elefant was based on a lot of the same ideas behind [Sitellite](http://www.sitel
 * [[Comparison to Sitellite: Templates]]
 * [[Comparison to Sitellite: Database]]
 * [[Comparison to Sitellite: Form Handling]]
-* [[Comparison to Sitellite: Users]]
 * [[Comparison to Sitellite: Internationalization]]
+* [[Comparison to Sitellite: Users]]
