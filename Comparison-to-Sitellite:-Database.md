@@ -1,3 +1,7 @@
+Back to [[Comparison to Sitellite CMS]].
+
+***
+
 Elefant borrows its core database functions directly from Sitellite, but doesn't include them all. It also doesn't use a class-based approach with function wrappers as Sitellite does, but instead opts for a completely function-based approach (using PDO behind-the-scenes). The functions Elefant supports are:
 
 * `db_error()` - Return the last error message
