@@ -1,3 +1,7 @@
+Back to [[Comparison to Sitellite CMS]].
+
+***
+
 Elefant borrows its main ideas here from Sitellite as well, but renames them. In Sitellite, to translate a string, you would use:
 
 ```
