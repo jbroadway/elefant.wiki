@@ -35,6 +35,10 @@ Files uploaded through the admin area.
 
 This is the front-end controller, or request router.
 
+### install
+
+The web-based installer.
+
 ### js
 
 Global Javascript files.
