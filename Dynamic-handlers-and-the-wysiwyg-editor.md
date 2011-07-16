@@ -1,0 +1,88 @@
+In Elefant, you can configure handlers to be able to be dynamically embedded into pages and blocks by users through the wysiwyg editor, through a custom Dynamic Objects dialog. This generates an include tag for the user that, when the page is rendered, will become the selected dynamic object (aka handler).
+
+Here are a few screenshots of how it looks to the user:
+
+![wysiwyg dynamic objects - step 1](http://jbroadway.github.com/elefant/screenshots/wysiwyg/dynamic1.png)
+
+![wysiwyg dynamic objects - step 2](http://jbroadway.github.com/elefant/screenshots/wysiwyg/dynamic2.png)
+
+![wysiwyg dynamic objects - step 3](http://jbroadway.github.com/elefant/screenshots/wysiwyg/dynamic3.png)
+
+![wysiwyg dynamic objects - step 4](http://jbroadway.github.com/elefant/screenshots/wysiwyg/dynamic4.png)
+
+## Configuring your handlers
+
+Elefant uses an INI file named `conf/embed.php` inside each app to list embeddable handlers. The most basic example of such a file would be:
+
+```php
+; <?php /*
+
+[appname/myhandler]
+
+label = My Label
+
+; */ ?>
+```
+
+This will tell the wysiwyg editor that `appname/myhandler` is dynamically embeddable, and to call it "My Label" when shown to users.
+
+Each handler has its own section in the `conf/embed.php` file of your app. All embed files are read at once and the handlers are listed alphabetically by label in the wysiwyg editor. To keep your handlers organized, you can optionally prefix their names like this:
+
+```
+label = "App: Label"
+```
+
+### Custom parameters
+
+Some handlers require custom parameters in order to be useful. Elefant handles this by allowing an arbitrary number of additional elements in each INI block, using the following format:
+
+```php
+; <?php /*
+
+[appname/myhandler]
+
+label = My Label
+
+param_1[label] = Enter some text
+param_1[type] = text
+param_1[initial] = Default value
+
+param_2[label] = A select box
+param_2[type] = select
+param_2[require] = "apps/appname/lib/Functions.php"
+param_2[callback] = "appname_param2_get_values"
+
+; */ ?>
+```
+
+There's a lot going on here, so let's break it down line by line:
+
+```
+param_1[label] = Enter some text
+```
+
+This tells Elefant that there's a parameter `param_1` that serves as input to your handler. It also gives it a label for displaying to the user.
+
+```
+param_1[type] = text
+```
+
+This simply tells Elefant that this should be a text field. Currently, the only allowed values are `text` and `select`.
+
+```
+param_1[initial] = Default value
+```
+
+This sets a default value for the input field.
+
+```
+param_2[require] = "apps/appname/lib/Functions.php"
+```
+
+This tells Elefant that this field should include the specified file to define a callback that will send it a list of possible values.
+
+```
+param_2[callback] = "appname_param2_get_values"
+```
+
+This is the name of a PHP function that provides a list of possible values to the select box.
