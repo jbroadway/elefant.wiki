@@ -3,6 +3,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 ## General
 
 * [[Getting started]]
+* [Discussion Group](http://elefantcms.posterous.com/)
 * [[Screenshots]]
 * [[Folder layout]]
 * [[Requirements]]
