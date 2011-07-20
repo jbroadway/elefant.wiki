@@ -30,6 +30,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Memcache]]
 * [[Error handling and reporting]]
 * [[App configurations]]
+* [[Installing and upgrading apps]]
 * [[Dynamic handlers and the wysiwyg editor]]
 * [[Future]]
 
