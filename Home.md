@@ -25,6 +25,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Building a REST API for use via AJAX]]
 * [[Autoloading and namespaces]]
 * [[Hooks and WebHooks]]
+* [[Notifications]]
 * [[Command line usage]]
 * [[Performance]]
 * [[Memcache]]
