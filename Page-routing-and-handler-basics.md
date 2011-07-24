@@ -167,3 +167,15 @@ echo $this->run ('myapp/otherhandler', array ('foo' => 'bar'));
 This is then accessible in the other handler as `$this->data`.
 
 A handler can check if it's being called from the web or internally with the `$this->internal` value, which is false for directly external requests, and true whenever a handler is called from within another handler or view template.
+
+## Redirects
+
+To redirect a request and exit the script, use the following command:
+
+```php
+<?php
+
+$this->redirect ('/go/here');
+
+?>
+```
