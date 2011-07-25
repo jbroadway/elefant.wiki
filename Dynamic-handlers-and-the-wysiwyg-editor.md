@@ -86,3 +86,26 @@ param_2[callback] = "appname_param2_get_values"
 ```
 
 This is the name of a PHP function that provides a list of possible values to the select box.
+
+## Input validation
+
+You can also specify input validation rules for fields in the embed form like this:
+
+```php
+; <?php /*
+
+[appname/myhandler]
+
+label = My Label
+
+param_1[label] = Enter some text
+param_1[type] = text
+param_1[initial] = Default value
+param_1[not empty] = 1
+param_1[regex] = "/^[a-z0-9]+$/i"
+param_1[message] = "Please enter an alphanumeric value."
+
+; */ ?>
+```
+
+The `message` value will display as your error message if any of the validation rules fail. Each validation rule is specified as a separate line using the same rules that are available to all forms in Elefant (see [[Forms-and-input-validation]]).
