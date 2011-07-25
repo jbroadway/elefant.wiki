@@ -110,6 +110,14 @@ $this->lang_hash['en'] = array (
 
 Any key in this list will be translated to its value by the `I18n` class. Language files are loaded when that language matches the current user's preference, or is a fallback for them. If a string is present in the fallback language but not in the preferred language, it will be used instead. If no translation can be matched, the original string to be translated is returned instead.
 
+To generate a language file for your language, use the following command on the command line:
+
+```bash
+php conf/translations.php fr
+```
+
+Replace `fr` with the language code for your language. You can then open the resulting translation file to translate the strings it found from all the templates and handlers.
+
 ## Translations in PHP
 
 There are two functions defined that use the global `$i18n` object to perform translations:
