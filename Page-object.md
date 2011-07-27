@@ -1,8 +1,12 @@
-The Page object used in layouts has the following properties:
+The Page object used in layout templates has the following properties you can use:
 
 ### id
 
-The page identifier, refers to the unique ID of the page used in the URL, e.g. in the page `http://www.example.com/page_id` the ID value would be `page_id`.
+The page identifier, refers to the unique ID of the page used in the URL, e.g. in the page `http://www.example.com/page_id` the ID value would be `page_id`. If you need to include this in the template itself, use:
+
+```html
+{{ id }}
+```
 
 ### title
 
@@ -61,14 +65,6 @@ The `body` property contains the main body output for the page. To use it, you a
 ```html
 {{ body|none }}
 ```
-
-### template
-
-...
-
-### layout
-
-...
 
 ## The Admin UI
 
