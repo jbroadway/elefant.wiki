@@ -1,8 +1,8 @@
-The Page object used in layouts has the following properties:
+The Page object used in layouts has the following properties. These can be used...
 
 ### id
 
-...
+The identifier...
 
 ### title
 
