@@ -1,32 +1,66 @@
-The Page object used in layouts has the following properties. These can be used...
+The Page object used in layouts has the following properties:
 
 ### id
 
-The identifier...
+The page identifier, refers to the unique ID of the page used in the URL, e.g. in the page `http://www.example.com/page_id` the ID value would be `page_id`.
 
 ### title
 
-...
+The title of the page. This may be empty, so you can use this line to wrap it in a condition that only outputs the title if it's available:
+
+```html
+{% if title %}<h1>{{ title }}</h1>{% end %}
+```
 
 ### menu_title
 
-...
+The `menu_title` is an optional alternate title for the page that's intended for use in site navigation. If there's no separate `menu_title` value, then it will have the same value as `title`. Usage:
+
+```html
+{{ menu_title }}
+```
 
 ### window_title
 
-...
+Like `menu_title`, the `window_title` is an optional alternate title for the page that's intended for use in the `<title></title>` tags. If there's no separate `window_title` value, then it will have the same value as `title`. Usage:
+
+```html
+<title>{{ window_title }}</title>
+```
+
+You can also grab the site name from the global configurations and include it in the window title like this:
+
+```html
+<title>{{ conf('General', 'site_name') }} - {{ window_title }}</title>
+```
 
 ### head
 
-...
+`head` is a special variable that holds any extra tags that handlers may want added to the `<head>` of the html output. To include it, you need to disable the default output filtering however, since otherwise it will convert HTML symbols like `<` into `&lt;` which in this case you don't want.
+
+To use this, place it somewhere in your `<head></head>` tags, usually just before the closing tag.
+
+```html
+{{ head|none }}
+```
+
+Note: The `|none` disables the default filter.
 
 ### tail
 
-...
+Similar to `head`, `tail` holds any extra tags that handlers may want to add just before the `</body>` closing tag, such as scripts that need to load asynchronously to not block your page rendering. To use this, place it just before your `</body>` tag like this:
+
+```html
+{{ tail|none }}
+```
 
 ### body
 
-...
+The `body` property contains the main body output for the page. To use it, you also need to disable the default output filter, like this:
+
+```html
+{{ body|none }}
+```
 
 ### template
 
@@ -35,3 +69,11 @@ The identifier...
 ### layout
 
 ...
+
+## The Admin UI
+
+There is one special tag you need to include between your `<head></head>` tags that allows the Elefant CMS toolbar to appear:
+
+```html
+{! admin/head !}
+```
