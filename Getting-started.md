@@ -1,12 +1,14 @@
-1. Download the latest release or source from [[http://github.com/jbroadway/elefant]] and unzip it into a site root somewhere. No sub-folder support, use sub-domains instead.
+1\. Download the latest release or source from [[http://github.com/jbroadway/elefant]] and unzip it into a site root somewhere. No sub-folder support, use sub-domains instead.
 
-2. Change the permissions on the `cache`, `conf`, `css`, `files`, `install`, and `layouts` folders to 0777 recursively. On the command-line, use the following command:
+2\. Change the permissions on the `cache`, `conf`, `css`, `files`, `install`, and `layouts` folders to 0777 recursively.
+
+> On the command-line, use the following command:
 
 ```bash
 chmod -R 777 cache conf css files install layouts
 ```
 
-Using FTP, right-click each folder to set its permissions. Make sure to click the option that says something to the effect of "Also change permissions on files inside this folder." For example in [Transmit](http://panic.com/transmit/) on the Mac, right-click the folders and choose "Get Info", then under "Permissions" check off all the boxes, then click "Apply to enclosed items." Using [FlashFXP](http://flashfxp.com/) on Windows, you would right-click the folders and choose "Attributes (CHMOD)", check off all the boxes, then click "Apply changes recursively to sub-folders and files".
+> Using FTP, right-click each folder to set its permissions. Make sure to click the option that says something to the effect of "Also change permissions on files inside this folder." For example in [Transmit](http://panic.com/transmit/) on the Mac, right-click the folders and choose "Get Info", then under "Permissions" check off all the boxes, then click "Apply to enclosed items." Using [FlashFXP](http://flashfxp.com/) on Windows, you would right-click the folders and choose "Attributes (CHMOD)", check off all the boxes, then click "Apply changes recursively to sub-folders and files".
 
 ### Web installer
 
