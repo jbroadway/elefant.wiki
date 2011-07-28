@@ -1,6 +1,6 @@
 1\. Download the latest release or source from [[http://github.com/jbroadway/elefant]] and unzip it into a site root somewhere. No sub-folder support, use sub-domains instead.
 
-> Make sure you copy the `.htaccess` file from the download as well. If you don't see it in the folder, you can download a copy [from here](https://raw.github.com/jbroadway/elefant/master/.htaccess).
+> If you're using the Apache web server, make sure you copy the `.htaccess` file from the download as well. If you don't see it in the folder, you can download a copy [from here](https://raw.github.com/jbroadway/elefant/master/.htaccess). If you're unsure, copy it anyway to be safe.
 
 2\. Change the permissions on the `cache`, `conf`, `css`, `files`, `install`, and `layouts` folders to 0777 recursively.
 
