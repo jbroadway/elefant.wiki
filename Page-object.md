@@ -1,4 +1,4 @@
-The Page object used in layout templates has the following properties you can use:
+The Page object has the following properties you can use in your layout templates:
 
 ### id
 
@@ -48,7 +48,7 @@ To use this, place it somewhere in your `<head></head>` tags, usually just befor
 {{ head|none }}
 ```
 
-Note: The `|none` disables the default filter.
+> Note: The `|none` disables the default filter.
 
 ### tail
 
@@ -66,7 +66,7 @@ The `body` property contains the main body output for the page. To use it, you a
 {{ body|none }}
 ```
 
-## The Admin UI - *REQUIRED*
+## The Admin UI (\*REQUIRED\*)
 
 There is one special tag you need to include between your `<head></head>` tags that allows the Elefant CMS toolbar to appear:
 
