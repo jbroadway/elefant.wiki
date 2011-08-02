@@ -66,7 +66,7 @@ The `body` property contains the main body output for the page. To use it, you a
 {{ body|none }}
 ```
 
-## The Admin UI (\*REQUIRED\*)
+## The Admin UI (REQUIRED)
 
 There is one special tag you need to include between your `<head></head>` tags that allows the Elefant CMS toolbar to appear:
 
