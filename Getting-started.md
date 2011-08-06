@@ -32,6 +32,6 @@ chmod -R 777 cache conf css files install layouts
 
 4. Create an app using `php conf/make.php myapp` and write some models/handlers/views. Lather, rinse, repeat.
 
-This GitHub site is the place to go for issues and info. If there's a need, I'll make a Posterous Group for it as well, so let me know if you think that would be good to have.
+The GitHub page is the place to go for issues and info. You can also post questions and other discussion about Elefant on the [Elefant Posterous Group](http://elefantcms.posterous.com/).
 
 Enjoy!
