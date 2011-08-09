@@ -74,7 +74,7 @@ $mail->from = new ezcMailAddress ('joe@example.com', 'Joe Smith');
 
 ## Symfony Components
 
-To use one of the [Symfony Components](http://components.symfony-project.org/) in your Elefant app, simply download that component to your app's `lib` folder, e.g., `apps/myapp/lib/` and then use it like any ordinary PHP class.
+To use one of the [Symfony Components](http://components.symfony-project.org/) in your Elefant app, simply download that component to your app's `lib` folder, e.g., `apps/myapp/lib/` and then use it like any ordinary PHP class. Elefant's autoloader will take care of everything else for you.
 
 For example, using the Yaml component:
 
