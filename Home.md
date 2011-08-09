@@ -38,6 +38,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Elefant with other frameworks]]
 * [[Future]]
 
-## Sitellite Developers
+## Comparing frameworks
 
+* [[Elefant compared to Symfony2]]
 * [[Comparison to Sitellite CMS]]
