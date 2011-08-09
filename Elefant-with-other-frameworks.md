@@ -48,7 +48,29 @@ $logger->log ('testing');
 
 To see the output of the above, check your Apache or nginx error log for the output `myapp: testing`.
 
-## ZetaComponents
+## eZ Components
+
+Install the eZ Components package according to their instructions, for example:
+
+```bash
+pear channel-discover components.ez.no
+pear install -a ezc/eZComponents
+```
+
+Now you can initialize the eZ Components autoloader and use its libraries like this:
+
+```php
+<?php
+
+require_once 'ezc/Base/base.php';
+spl_autoload_register (array ('ezcBase', 'autoload'));
+
+$mail = new ezcMailComposer ();
+$mail->from = new ezcMailAddress ('joe@example.com', 'Joe Smith');
+// etc.
+
+?>
+```
 
 ## symfony
 
