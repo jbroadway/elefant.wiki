@@ -2,7 +2,7 @@ Especially since Elefant tries to stay a very minimalist web framework, there ar
 
 ## Zend Framework
 
-Install the Zend Framework anywhere in your PHP `include_path` (dropping the `Zend` folder into your site root will even do the trick).
+Install the [Zend Framework](http://framework.zend.com/) anywhere in your PHP `include_path` (dropping the `Zend` folder into your site root will even do the trick).
 
 You can now use Zend Framework components as you normally would, for example:
 
@@ -27,7 +27,7 @@ echo $acl->isAllowed ('member', 'myapp') ? 'allowed' : 'denied';
 
 ## PEAR
 
-Install your PEAR packages as you normally would, for example:
+Install your [PEAR](http://pear.php.net/) packages as you normally would, for example:
 
 ```bash
 pear install Log-1.12.6
@@ -50,7 +50,7 @@ To see the output of the above, check your Apache or nginx error log for the out
 
 ## eZ Components
 
-Install the eZ Components package according to their instructions, for example:
+Install the [eZ Components](http://ezcomponents.org/) package according to their instructions, for example:
 
 ```bash
 pear channel-discover components.ez.no
