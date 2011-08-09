@@ -77,6 +77,7 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * Simple user authentication
 * Simple REST API creation
 * Hooks and WebHooks system
+* Growl-style notification system
 
 ### Add-ons/shared apps
 
