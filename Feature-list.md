@@ -1,0 +1,94 @@
+Elefant is minimal, but it does a lot. Here's a list of features it offers.
+
+### The CMS
+
+* Web-based or CLI installer
+* Web page and block editing
+* WYSIWYG editor
+  * Embed dynamic objects into pages
+    * Latest Blog Posts
+    * RSS Feed Viewer
+    * Blog Tag Cloud
+    * Facebook Comments
+    * Facebook Like Button
+    * Google +1 Button
+    * Google Maps
+    * Image Galleries
+    * Image Slideshows
+    * Dynamic Menus
+    * Page Redirects
+    * Twitter Follow Button
+    * Twitter Share Button
+    * User Login
+    * YouTube and Vimeo embeds
+    * Embedded video player
+    * Embedded audio player
+    * Embedded flash player
+  * Autosave/crash recovery
+  * Save and keep editing
+  * Locking/overwriting prevention
+* Version history
+  * Compare versions
+  * Restore versions
+* SEO-friendly URLs
+* Basic access control (members only pages)
+* Alternate design layouts
+* File manager
+* Blog app
+  * Ping-o-matic notifier
+  * Twitter notifier
+  * Auto-completed tags
+  * Facebook comments
+  * Facebook/Twitter/Google +1 sharing
+* Designer app
+  * Edit layouts and stylesheets
+  * Set default theme
+  * Syntax highlighting
+  * Template tag toolbar
+  * Live preview of layout and CSS changes
+* User management
+  * Admin and member levels
+  * Log in/log out
+  * Password recovery via email
+  * Sign up form
+  * Profile pages
+  * Gravatar integration
+
+### MVC framework
+
+* PDO-based database abstraction (Models)
+* Compiled templates with XSS prevention (Views)
+* Fast front controller with automatic routing (Controller)
+* Apps live in their own folders
+* Inter-app communication through controller
+* Global layouts for designers
+* Layouts can be shared (Themes)
+* Flexible server- and client-side input validation
+* Simple form handling
+* Memcache integration
+* Internationalization for multilingual sites
+* Near 100% unit test coverage
+* jQuery integration
+* jQuery autosave plugin
+* jQuery background save plugin
+* App scaffolding tools
+* CLI support for scheduled tasks
+* App install/upgrade mechanisms
+* Simple user authentication
+* Simple REST API creation
+* Hooks and WebHooks system
+
+### Add-ons/shared apps
+
+* Events calendar
+  * Month/week views
+  * Google maps integration
+* Search engine
+  * Powered by IndexTank
+  * Automatic indexing on site edits
+  * Embeddable search box
+  * Auto-complete
+* Database manager
+  * SQL Shell
+  * Data exporter
+  * Basic CRUD tools
