@@ -35,6 +35,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[App configurations]]
 * [[Installing and upgrading apps]]
 * [[Dynamic handlers and the wysiwyg editor]]
+* [[Elefant with other frameworks]]
 * [[Future]]
 
 ## Sitellite Developers
