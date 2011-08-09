@@ -102,6 +102,22 @@ Array
 )
 ```
 
-## CakePHP
+## Regular PHP classes
 
-## CodeIgniter
+You can simply drop any regular PHP class into your app's `lib` folder and go. For example, say you need to connect to an ActiveResource service using [PHP ActiveResource](https://github.com/lux/phpactiveresource). Simply drop the `ActiveResource.php` file into `apps/myapp/lib` and use it like this:
+
+```php
+
+<?php
+
+class Song extends ActiveResource {
+	var $site = 'http://localhost:3000/';
+}
+
+$song = new Song ();
+// etc.
+
+?>
+```
+
+Elefant's autoloader will automatically load the library upon first use.
