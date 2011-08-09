@@ -1,0 +1,57 @@
+Especially since Elefant tries to stay a very minimalist web framework, there are times you'll need to integrate with other libraries and frameworks. Here are some steps to working with some other popular general frameworks within Elefant.
+
+## Zend Framework
+
+Install the Zend Framework anywhere in your PHP `include_path` (dropping the `Zend` folder into your site root will even do the trick).
+
+You can now use Zend Framework components as you normally would, for example:
+
+```php
+<?php
+
+require_once 'Zend/Acl.php';
+
+$acl = new Zend_Acl ();
+
+$acl->addRole (new Zend_Acl_Role ('member'))
+	->addRole (new Zend_Acl_Role ('admin'));
+
+$acl->add (new Zend_Acl_Resource ('myapp'));
+$acl->deny ('member', 'myapp');
+$acl->allow ('admin', 'myapp');
+
+echo $acl->isAllowed ('member', 'myapp') ? 'allowed' : 'denied';
+
+?>
+```
+
+## PEAR
+
+Install your PEAR packages as you normally would, for example:
+
+```bash
+pear install Log-1.12.6
+```
+
+Now you can use the PEAR Log package like this:
+
+```php
+<?php
+
+require_once 'Log.php';
+
+$logger = Log::singleton ('error_log', PEAR_LOG_TYPE_SYSTEM, 'myapp');
+$logger->log ('testing');
+
+?>
+```
+
+To see the output of the above, check your Apache or nginx error log for the output `myapp: testing`.
+
+## ZetaComponents
+
+## symfony
+
+## CakePHP
+
+## CodeIgniter
