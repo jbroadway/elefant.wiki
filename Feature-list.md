@@ -6,24 +6,24 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * Web page and block editing
 * WYSIWYG editor
   * Embed dynamic objects into pages
-    * Latest Blog Posts
-    * RSS Feed Viewer
-    * Blog Tag Cloud
-    * Facebook Comments
-    * Facebook Like Button
-    * Google +1 Button
-    * Google Maps
-    * Image Galleries
-    * Image Slideshows
-    * Dynamic Menus
-    * Page Redirects
-    * Twitter Follow Button
-    * Twitter Share Button
-    * User Login
-    * YouTube and Vimeo embeds
-    * Embedded video player
-    * Embedded audio player
-    * Embedded flash player
+     * Latest Blog Posts
+     * RSS Feed Viewer
+     * Blog Tag Cloud
+     * Facebook Comments
+     * Facebook Like Button
+     * Google +1 Button
+     * Google Maps
+     * Image Galleries
+     * Image Slideshows
+     * Dynamic Menus
+     * Page Redirects
+     * Twitter Follow Button
+     * Twitter Share Button
+     * User Login
+     * YouTube and Vimeo embeds
+     * Embedded video player
+     * Embedded audio player
+     * Embedded flash player
   * Autosave/crash recovery
   * Save and keep editing
   * Locking/overwriting prevention
