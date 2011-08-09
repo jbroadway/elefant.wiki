@@ -72,7 +72,35 @@ $mail->from = new ezcMailAddress ('joe@example.com', 'Joe Smith');
 ?>
 ```
 
-## symfony
+## Symfony Components
+
+To use one of the [Symfony Components](http://components.symfony-project.org/) in your Elefant app, simply download that component to your app's `lib` folder, e.g., `apps/myapp/lib/` and then use it like any ordinary PHP class.
+
+For example, using the Yaml component:
+
+```php
+<?php
+
+$yaml_data = "foo:\n bar: asdf";
+
+$yaml = new sfYamlParser ();
+info ($yaml->parse ($yaml_data));
+
+?>
+```
+
+If you run the above example, you should see the following output:
+
+```
+Array
+(
+    [foo] => Array
+        (
+            [bar] => asdf
+        )
+
+)
+```
 
 ## CakePHP
 
