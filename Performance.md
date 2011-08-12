@@ -119,3 +119,65 @@ Percentage of the requests served within a certain time (ms)
 ```
 
 I would like to do similar tests on nginx + fpm as well at some point, or if anyone else wants to run some tests I'd love to see them too.
+
+---
+
+Here's a small benchmark I ([ZaneA](http://github.com/ZaneA)) did on my local Nginx + fpm setup. Note that this is with APC enabled and using only 2 PHP child processes. Also the default page has changed a bit since the benchmarks above and so is returning a slightly longer document.
+
+```
+d3v:web/ % ab -n 10000 -c 100 http://elefant.www/
+This is ApacheBench, Version 2.3 <$Revision: 655654 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking elefant.www (be patient)
+Completed 1000 requests
+Completed 2000 requests
+Completed 3000 requests
+Completed 4000 requests
+Completed 5000 requests
+Completed 6000 requests
+Completed 7000 requests
+Completed 8000 requests
+Completed 9000 requests
+Completed 10000 requests
+Finished 10000 requests
+
+
+Server Software:        nginx
+Server Hostname:        elefant.www
+Server Port:            80
+
+Document Path:          /
+Document Length:        2929 bytes
+
+Concurrency Level:      100
+Time taken for tests:   11.596 seconds
+Complete requests:      10000
+Failed requests:        0
+Write errors:           0
+Total transferred:      33030000 bytes
+HTML transferred:       29290000 bytes
+Requests per second:    862.33 [#/sec] (mean)
+Time per request:       115.965 [ms] (mean)
+Time per request:       1.160 [ms] (mean, across all concurrent requests)
+Transfer rate:          2781.52 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   1.2      0      14
+Processing:    18  115  32.1    107     387
+Waiting:       10  115  32.1    107     387
+Total:         30  115  32.4    107     398
+
+Percentage of the requests served within a certain time (ms)
+  50%    107
+  66%    108
+  75%    109
+  80%    110
+  90%    120
+  95%    154
+  98%    240
+  99%    290
+ 100%    398 (longest request)
+```
