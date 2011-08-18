@@ -3,8 +3,9 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 ## General
 
 * [[Getting started]]
-* [Discussion forum](http://www.elefantcms.com/forum/)
+* [[The page editor]]
 * [[Screenshots]]
+* [Discussion forum](http://www.elefantcms.com/forum/)
 * [[Folder layout]]
 * [[Requirements]]
 * [[Troubleshooting]]
