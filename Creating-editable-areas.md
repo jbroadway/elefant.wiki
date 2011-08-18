@@ -1,4 +1,4 @@
-It's easy to setup editable areas of your layouts in Elefant. Elefant has a feature called Blocks for this. To define a block in your template, you use the following code:
+In addition to the edit buttons that are automatically included in layouts just above the page body, it's easy to setup editable areas of your layouts in Elefant. Elefant has a feature called Blocks for this. To define a block in your template, you use the following code:
 
 ```
 {! blocks/my-block-id !}
