@@ -1,4 +1,4 @@
-The blog app comes installed by default in Elefant. To configure it, edit the file `apps/blog/conf/config.php` and you can adjust the following options:
+The blog app comes installed by default in Elefant, but has several options you can configure. Edit the file `apps/blog/conf/config.php` and you can adjust the following options:
 
 * Blog title - name of the blog (defaults to "Blog")
 * Blog layout - layout template to use for the main blog pages
