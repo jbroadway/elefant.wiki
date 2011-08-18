@@ -12,8 +12,9 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 ## Designers
 
-* [[Templates]]
+* [[Setting up your custom designs]]
 * [[Page object]]
+* [[Templates]]
 * [[Making shared themes]]
 
 ## Developers
