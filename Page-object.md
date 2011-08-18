@@ -66,6 +66,8 @@ The `body` property contains the main body output for the page. To use it, you a
 {{ body|none }}
 ```
 
+Note that wherever the page body is in the template, at the top of it is where the Elefant page editing buttons will appear in the template.
+
 ## The Admin UI (REQUIRED)
 
 There is one special tag you need to include between your `<head></head>` tags that allows the Elefant CMS toolbar to appear:
