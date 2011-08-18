@@ -11,6 +11,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Troubleshooting]]
 * [[Feature list]]
 * [[Installing new apps]]
+* [[Configuring the blog app]]
 
 ## Designers
 
