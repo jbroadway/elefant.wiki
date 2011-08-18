@@ -14,6 +14,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 * [[Setting up your custom designs]]
 * [[Page object]]
+* [[Creating editable areas]]
 * [[Templates]]
 * [[Making shared themes]]
 
