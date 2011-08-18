@@ -42,7 +42,7 @@ The buttons, from left to right, are as follows:
 * Remove formatting
 * View HTML source
 * File manager
-* Dynamic objects
+* [Dynamic objects](https://github.com/jbroadway/elefant/wiki/Dynamic-handlers-and-the-wysiwyg-editor)
 
 ## Extra options
 
