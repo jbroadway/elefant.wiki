@@ -17,9 +17,9 @@ Make sure to echo the output and return after, or the error message body will no
 
 ## Error reporting
 
-By default, we set the `error_reporting` level to `E_ALL & ~E_NOTICE` and turn `display_errors` off. This is ideal for production servers, but less so for development. You can find these settings in the first couple lines of the front controller `index.php` file if you need to change them.
+By default, we set the `error_reporting` level to `E_ALL & ~E_NOTICE` and turn `display_errors` off. This is ideal for production servers, but less so for development. You can enable debugging in the `conf/config.php` file and Elefant will display a detailed trace of errors including highlights of the relevant source code.
 
-What I do for debugging is leave the settings alone and instead have a command terminal open listening to the Apache error log for updates, like this:
+What I also do for debugging is leave the settings alone and instead have a command terminal open listening to the Apache error log for updates, like this:
 
 ```bash
 tail -F /var/log/apache2/error_log
