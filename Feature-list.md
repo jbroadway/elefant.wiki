@@ -95,3 +95,9 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
   * SQL Shell
   * Data exporter
   * Basic CRUD tools
+* Javascript/CSS optimizer
+  * Powered by [Assetic](https://github.com/kriswallsmith/assetic)
+  * Compiles multiple scripts into one
+  * Compresses using [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
+  * Compiles [SASS](http://sass-lang.com/) & [LESS](https://github.com/jbroadway/assetic) into CSS
+  * Compiles [CoffeeScript](https://github.com/jbroadway/assetic) into Javascript
