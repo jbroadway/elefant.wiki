@@ -30,6 +30,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Page routing and handler basics]]
 * [[Database API and models]]
 * [[Forms and input validation]]
+* [[Validation in Models]]
 * [[Custom user authentication]]
 * [[Internationalization]]
 * [[Building a REST API for use via AJAX]]
