@@ -53,6 +53,7 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
   * Sign up form
   * Profile pages
   * Gravatar integration
+  * Facebook, Google, Twitter, and OpenID support
 
 ### MVC framework
 
