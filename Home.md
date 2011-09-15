@@ -22,6 +22,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Creating dynamic navigation]]
 * [[Templates]]
 * [[Making shared themes]]
+* [[Configuring Facebook, Twitter and Google logins]]
 
 ## Developers
 
