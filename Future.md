@@ -1,10 +1,9 @@
 Here are some ideas for future development within the core Elefant framework:
 
-* OAuth 2
-* Login via Facebook, Google, Twitter
 * MongoDB in Model
 * Access control/permissions
 * Generalized support for cloud services
+* Transparent database replication
 
 ## Reusable/utility apps
 
