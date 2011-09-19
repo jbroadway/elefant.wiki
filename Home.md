@@ -3,6 +3,8 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 ## General
 
 * [[Getting started]]
+  * [[Installing Elefant on PHP Fog]]
+  * [[Installing Elefant on DotCloud]]
 * [[The page editor]]
 * [[Screenshots]]
 * [Discussion forum](http://www.elefantcms.com/forum/)
@@ -12,8 +14,6 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Feature list]]
 * [[Installing new apps]]
 * [[Configuring the blog app]]
-* [[Installing Elefant on PHP Fog]]
-* [[Installing Elefant on DotCloud]]
 
 ## Designers
 
