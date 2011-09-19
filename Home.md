@@ -5,8 +5,8 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Getting started]]
   * [[Installing Elefant on PHP Fog]]
   * [[Installing Elefant on DotCloud]]
-* [[Requirements]]
-* [[Troubleshooting]]
+  * [[Requirements]]
+  * [[Troubleshooting]]
 * [[The page editor]]
 * [[Screenshots]]
 * [Discussion forum](http://www.elefantcms.com/forum/)
