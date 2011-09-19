@@ -13,6 +13,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Installing new apps]]
 * [[Configuring the blog app]]
 * [[Installing Elefant on PHP Fog]]
+* [[Installing Elefant on DotCloud]]
 
 ## Designers
 
