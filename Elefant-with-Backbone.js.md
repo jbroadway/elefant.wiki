@@ -1,4 +1,3 @@
-
 In this tutorial, we're going to take the [Todos](https://github.com/documentcloud/backbone/tree/master/examples/todos)
 app from the [Backbone.js](http://documentcloud.github.com/backbone/) examples
 and adapt it to communicate with Elefant for storage.
@@ -598,14 +597,9 @@ We'll go through it piece by piece below as well.
 $page->template = false;
 header ('Content-Type: application/json');
 
-// Avoid PHP's limited PUT and DELETE support
-if (isset ($_SERVER['HTTP_X_HTTP_METHOD_OVERRIDE'])) {
-	$_SERVER['REQUEST_METHOD'] = $_SERVER['HTTP_X_HTTP_METHOD_OVERRIDE'];
-}
-
 $error = false;
 
-switch ($_SERVER['REQUEST_METHOD']) {
+switch ($this->request_method ()) {
 	case 'POST':
 		// create new item
 		$obj = json_decode ($GLOBALS['HTTP_RAW_POST_DATA']);
@@ -674,7 +668,7 @@ switch ($_SERVER['REQUEST_METHOD']) {
 
 // output
 if ($error) {
-	error_log (sprintf ('%s %s: %s', $_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI'], $error));
+	error_log (sprintf ('%s %s: %s', $this->request_method (), $_SERVER['REQUEST_URI'], $error));
 }
 
 echo json_encode ($out);
@@ -698,20 +692,16 @@ header ('Content-Type: application/json');
 
 Next, as mentioned earlier, we told Backbone.js to emulate HTTP, which causes it to send POST
 requests instead of PUT and DELETE requests, while also setting an `X-HTTP-Method-Override`
-header to specify the real request method to be used. On the server, we set the correct
-request method via:
+header to specify the real request method to be used. On the server, the Controller has a
+convenience method that is aware of this header. To get the correct request method, we can
+say:
 
 ```php
-// Avoid PHP's limited PUT and DELETE support
-if (isset ($_SERVER['HTTP_X_HTTP_METHOD_OVERRIDE'])) {
-	$_SERVER['REQUEST_METHOD'] = $_SERVER['HTTP_X_HTTP_METHOD_OVERRIDE'];
-}
+switch ($this->request_method ()) {
 ```
 
-Now we can use an ordinary switch statement on the `$_SERVER['REQUEST_METHOD']`
-to determine how we handle the request. I'll leave out most of the boilerplate
-Model usage since that's documented elsewhere, and just point out a few notable
-lines here.
+I'll leave out most of the boilerplate Model usage since that's documented elsewhere,
+and just point out a few notable lines here.
 
 1\. Backbone posts the raw JSON data, so for POST requests we don't use `$_POST`
 but rather we parse the request data via:
