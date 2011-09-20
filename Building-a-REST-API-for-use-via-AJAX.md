@@ -161,6 +161,31 @@ As you can see, this allows us to eliminate the switch altogether and simplify e
 
 >Note that we could also aggregate groups of methods into their own switch by creating a handler like `apps/api/handlers/v1/item.php` and anything matching `/api/v1/item/*` will now go there.
 
+## PUT and DELETE support
+
+You'll need to [configure your web server](http://www.php.net/manual/en/features.file-upload.put-method.php) to send PUT and DELETE requests to PHP, which Apache doesn't do by default. Alternately, you can simply use the `X-HTTP-Method-Override` HTTP header to specify the real request method. Elefant has two convenience methods to help here:
+
+```php
+<?php
+
+// checks X-HTTP-Method-Override or the real request method
+$real_request_method = $this->request_method ();
+
+?>
+```
+
+And if the request method is PUT, you can fetch the PUT data from stdin via:
+
+```php
+<?php
+
+if ($this->request_method == 'PUT') {
+    $data = $this->get_put_data ();
+}
+
+?>
+```
+
 ## Input validation
 
 In the last example, we simply added a new item without checking any of the `$_POST` data. Obviously in a real-world example we would need to validate that first. We can use `lib/Form.php` to help with that.
