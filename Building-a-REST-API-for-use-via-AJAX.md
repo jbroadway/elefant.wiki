@@ -179,7 +179,7 @@ And if the request method is PUT, you can fetch the PUT data from stdin via:
 ```php
 <?php
 
-if ($this->request_method == 'PUT') {
+if ($this->request_method () == 'PUT') {
     $data = $this->get_put_data ();
 }
 
