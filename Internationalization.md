@@ -6,6 +6,10 @@ Elefant supports multilingual websites through the `I18n` class, which has the f
 * Language inheritance from fallback list in translations.
 * Automatically translate strings in PHP code and in templates/views.
 
+## Translators
+
+To translate the Elefant UI into a new language, copy the file `lang/new_lang.php` to `lang/fr.php` where `fr` is the language code for the language you'll be translating into. From there, you can edit the new file and add translations for each string of text.
+
 ## Negotiation methods
 
 ### url (default)
