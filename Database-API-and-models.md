@@ -1,4 +1,4 @@
-The database layer is based on PDO, and consists of two libraries: `lib/Database.php` and `lib/Model.php`. The former provides a function-based wrapper around PDO with some convenience functions for common database query types. The latter provides a base to extend when creating models in your apps. Of course, functions from the former are always available when adding custom methods to your models.
+The database layer is based on PDO, and consists of two libraries: `lib/Database.php` and `lib/Model.php`. The former provides a set of wrapper functions around PDO for common database query types. The latter provides a base class to extend when creating models to contain the logic for your apps. Of course, functions from the former are always available when adding custom methods to your models, but you'll likely interface with the database mostly through the Model API.
 
 ## Connection
 
@@ -9,116 +9,11 @@ An initial database connection is created for you automatically in the global co
 
 So if you use the PDO connection directly, be aware of those settings.
 
-## lib/Database.php
-
-There are a handful of useful functions here for direct SQL access to the database. These include:
-
-### db_execute($sql, $params)
-
-This executes an SQL query and returns true or false if it succeeded or failed. Use `db_error()` to retrieve the error upon failure. The following example also illustrates the different ways you can pass parameters to each of these functions.
-
-```php
-<?php
-
-$res = db_execute ('insert into foo (id, name, other) values (null, ?, ?)', $name, $other);
-
-// or
-
-$res = db_execute (
-    'insert into foo (id, name, other) values (null, ?, ?)',
-    array ('name' => $name, 'other' => $other)
-);
-
-// or
-
-$obj = new StdClass;
-$obj->name = $name;
-$obj->other = $other;
-
-$res = db_execute ('insert into foo (id, name, other) values (null, ?, ?)', $obj);
-
-?>
-```
-
-### db_fetch_array($sql, $params)
-
-This executes an SQL query and returns the results as an array of objects. Will return false on error.
-
-```php
-<?php
-
-foreach (db_fetch_array ('select * from foo') as $row) {
-    echo $row->name;
-}
-
-?>
-```
-
-### db_single($sql, $params)
-
-This executes an SQL query and returns the first result as an object. Will return false on error.
-
-```php
-<?php
-
-$row = db_single ('select * from foo where id = ?', $id);
-echo $row->name;
-
-?>
-```
-
-### db_shift($sql, $params)
-
-This executes an SQL query and returns the first column from the first object. Will return false on error.
-
-```php
-<?php
-
-$name = db_shift ('select name from foo where id = ?', $id);
-echo $name;
-
-?>
-```
-
-### db_shift_array($sql, $params)
-
-This executes an SQL query and returns the first column of the results as an array. Will return false on error.
-
-```php
-<?php
-
-foreach (db_shift_array ('select name from foo') as $name) {
-    echo $name;
-}
-
-?>
-```
-
-### db_pairs($sql, $params)
-
-This executes an SQL query and returns the first column of the results as an array. Will return false on error.
-
-```php
-<?php
-
-foreach (db_pairs ('select id, name from foo') as $id, $name) {
-    echo $id . ' - ' . $name;
-}
-
-?>
-```
-
-### db_lastid()
-
-This returns the last inserted id value from the last database query.
-
-### db_error()
-
-This returns the last error message, or false if there was no error, from the last database query.
+> Note: In the `db-replication` branch, which will be merged into the core in 1.1, Elefant transparently supports replicated databases. The API is 100% backwards compatible, but instead of a global `$db` object, you now have a `$db_list` array of connections. Elefant knows to send writes to the master and reads are distributed randomly across slaves automatically with no extra code required.
 
 ## lib/Model.php
 
-This class is used for extending in your apps. We'll assume the following database table for our examples:
+I'll show the use of models first, since that's mainly how you'll be interfacing with the database. This class is used for extending in your apps. We'll assume the following database table for our examples:
 
 ```sql
 create table mytable (
@@ -272,3 +167,110 @@ echo $myt->othertable ()->name;
 ```
 
 Behind the scenes, `othertable()` did an invisible `new Othertable($myt->othertable)` for us and made it possible for us to chain it in one line.
+
+## lib/Database.php
+
+There are a handful of useful functions here for direct SQL access to the database. These include:
+
+### db_execute($sql, $params)
+
+This executes an SQL query and returns true or false if it succeeded or failed. Use `db_error()` to retrieve the error upon failure. The following example also illustrates the different ways you can pass parameters to each of these functions.
+
+```php
+<?php
+
+$res = db_execute ('insert into foo (id, name, other) values (null, ?, ?)', $name, $other);
+
+// or
+
+$res = db_execute (
+    'insert into foo (id, name, other) values (null, ?, ?)',
+    array ('name' => $name, 'other' => $other)
+);
+
+// or
+
+$obj = new StdClass;
+$obj->name = $name;
+$obj->other = $other;
+
+$res = db_execute ('insert into foo (id, name, other) values (null, ?, ?)', $obj);
+
+?>
+```
+
+### db_fetch_array($sql, $params)
+
+This executes an SQL query and returns the results as an array of objects. Will return false on error.
+
+```php
+<?php
+
+foreach (db_fetch_array ('select * from foo') as $row) {
+    echo $row->name;
+}
+
+?>
+```
+
+### db_single($sql, $params)
+
+This executes an SQL query and returns the first result as an object. Will return false on error.
+
+```php
+<?php
+
+$row = db_single ('select * from foo where id = ?', $id);
+echo $row->name;
+
+?>
+```
+
+### db_shift($sql, $params)
+
+This executes an SQL query and returns the first column from the first object. Will return false on error.
+
+```php
+<?php
+
+$name = db_shift ('select name from foo where id = ?', $id);
+echo $name;
+
+?>
+```
+
+### db_shift_array($sql, $params)
+
+This executes an SQL query and returns the first column of the results as an array. Will return false on error.
+
+```php
+<?php
+
+foreach (db_shift_array ('select name from foo') as $name) {
+    echo $name;
+}
+
+?>
+```
+
+### db_pairs($sql, $params)
+
+This executes an SQL query and returns the first column of the results as an array. Will return false on error.
+
+```php
+<?php
+
+foreach (db_pairs ('select id, name from foo') as $id, $name) {
+    echo $id . ' - ' . $name;
+}
+
+?>
+```
+
+### db_lastid()
+
+This returns the last inserted id value from the last database query.
+
+### db_error()
+
+This returns the last error message, or false if there was no error, from the last database query.
