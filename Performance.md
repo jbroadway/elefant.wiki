@@ -181,3 +181,11 @@ Percentage of the requests served within a certain time (ms)
   99%    290
  100%    398 (longest request)
 ```
+
+## Memory usage
+
+The output of `memory_get_peak_usage()` for the homepage of a default Elefant installation is 1700504 (1.6MB). This compares very favourably against other frameworks:
+
+http://www.laurencegellert.com/2011/06/memory-usage-in-php-frameworks/
+
+Memory usage directly affects how many requests per second you can serve.
