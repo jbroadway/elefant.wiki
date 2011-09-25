@@ -1,0 +1,3 @@
+Elefant, like most server-side frameworks, employs a [Model2](http://en.wikipedia.org/wiki/Model_2) pattern, but everyone calls it MVC, so to avoid confusion, so do we.
+
+Model2 separates your application into Models, Views, and Controllers, but unlike traditional MVC, there's no way for Models to notify Views of updates. Instead, a Controller takes the request and performs any logic necessary to obtain the correct content for the user. That usually means querying the Model. From there, the Controller passes the data to the View (aka template) to be rendered and returned to the user.

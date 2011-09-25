@@ -1,1 +1,0 @@
-Elefant, like most server-side frameworks, actually employs a [Model2](http://en.wikipedia.org/wiki/Model_2) pattern, but everyone calls it MVC, so to avoid confusion, so do we.
