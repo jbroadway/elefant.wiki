@@ -98,6 +98,18 @@ Suppose you want to create dynamic URLs of the form /myapp/{some_id} and map the
 
 Now try going to /myapp/world or /myapp/everyone and see the output change based on the URL you use.
 
+To turn this into a list of named parameters, you can simply add this line to the top of your handler:
+
+```php
+<?php
+
+list ($name) = $this->params;
+
+echo 'Hello ' . $name;
+
+?>
+```
+
 ### Specifying a view for your handler
 
 To send your handler output through a specific view, simply set the `$page->template` to the view name like this:
