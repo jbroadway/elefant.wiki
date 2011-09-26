@@ -1,3 +1,37 @@
-Elefant, like most server-side frameworks, employs a [Model2](http://en.wikipedia.org/wiki/Model_2) pattern, but everyone calls it MVC, so to avoid confusion, so do we.
+Elefant, like most server-side frameworks, employs the [Model2](http://en.wikipedia.org/wiki/Model_2) pattern, but everyone usually calls it MVC, so to avoid confusion we will too.
 
-Model2 separates your application into Models, Views, and Controllers, but unlike traditional MVC, there's no way for Models to notify Views of updates. Instead, a Controller takes the request and performs any logic necessary to obtain the correct content for the user. That usually means querying the Model. From there, the Controller passes the data to the View (aka template) to be rendered and returned to the user.
+Model2 separates your application into models, views, and controllers, but unlike traditional MVC, there's no way for models to notify views of updates like there is in desktop MVC implementations, or Javascript MVC frameworks. Instead, a controller takes the request and performs any logic necessary to obtain the correct content for the user. That usually means querying the model. From there, the controller passes the data to the view to be rendered and returned to the user.
+
+Where Elefant differs from most frameworks is that controllers in Elefant are ordinary PHP scripts instead of objects. At first, this seems like a step back in terms of code organization, but in practice it has no negative impact, and eliminates needless boilerplate code every time you define a controller.
+
+For example, most frameworks implement controllers something like this:
+
+```php
+<?php
+
+namespace Myapp\HelloBundle\Controller;
+
+use Symfony\Component\HttpFoundation\Response;
+
+class HelloController {
+    public function indexAction ($name) {
+        return new Response ('<p>Hello ' . $name . '</p>');
+    }
+}
+
+?>
+```
+
+In Elefant, we reduce that to:
+
+```php
+<?php
+
+echo '<p>Hello ' . $this->params[0] . '</p>';
+
+?>
+```
+
+There are people in the PHP community that claim this is bad practice and leads to spaghetti code. The truth is, the above examples both achieve the exact same thing. Elefant still enforces an organizational structure for developers just like any framework, through its filesystem structure, and separation of logic and presentation, among other features.
+
+The example above is implemented simply by routing the URL to the right file, then requiring it in the controller object's `handle()` method. The output is captured and returned using output buffering, so instead of writing to a response object, you can simply echo it like any ordinary PHP script.
