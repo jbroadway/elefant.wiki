@@ -80,4 +80,4 @@ This is a simple URL scheme that is easy to understand, eliminates needless extr
 list ($id, $title) = $this->params;
 ```
 
-You can now refer to `$this->params[0]` as `$id` and `$this->params[1]` as `$title` in your handler. This is the only boilerplate required for controllers, should you wish to name your parameters.
+> You can now refer to `$this->params[0]` as `$id` and `$this->params[1]` as `$title` in your handler. This is the only boilerplate required for controllers, should you wish to name your parameters.
