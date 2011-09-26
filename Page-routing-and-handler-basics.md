@@ -55,7 +55,7 @@ And failing that, the default handler once again takes over. Requests to `/` of 
 Once the right handler has been found, the `Controller::handle` method is called, which literally does the following:
 
 ```php
-global $controller, $db, $conf, $page, $tpl;
+global $controller, $page, $tpl, $memcache;
 ob_start ();
 require ($handler);
 return ob_get_clean ();
