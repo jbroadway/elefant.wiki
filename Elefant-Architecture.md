@@ -2,7 +2,9 @@ Elefant, like most server-side frameworks, employs the [Model2](http://en.wikipe
 
 ## Model2 differences from traditional MVC
 
-Model2 separates your application into models, views, and controllers, but unlike traditional MVC, there's no way for models to notify views of updates like there is in desktop MVC implementations, or Javascript MVC frameworks. Instead, a controller takes the request and performs any logic necessary to obtain the correct content for the user. That usually means querying the model. From there, the controller passes the data to the view to be rendered and returned to the user.
+Model2 separates your application into models, views, and controllers, but unlike traditional MVC, there's no way for models to notify views of updates like there is in desktop MVC implementations, or Javascript MVC frameworks like [Backbone.js](http://documentcloud.github.com/backbone/).
+
+Instead, a controller takes the request and performs any logic necessary to obtain the correct content for the user. That usually means querying the model. From there, the controller passes the data to the view to be rendered and returns it to the user.
 
 ## Controllers
 
@@ -36,6 +38,26 @@ echo '<p>Hello ' . $this->params[0] . '</p>';
 ?>
 ```
 
-There are people in the PHP community that claim this is bad practice and leads to spaghetti code. The truth is, the above examples both achieve the exact same thing. Elefant still enforces an organizational structure for developers just like any framework, through its filesystem structure, and separation of logic and presentation, among other features.
+There are people in the PHP community that claim this is bad practice and leads to spaghetti code. The truth is, the above examples both achieve the exact same thing. Elefant still enforces an organizational structure for developers just like any framework, through its directory structure, and separation of logic and presentation, among other features.
+
+## Routes
 
 The example above is implemented simply by routing the URL to the right file, then requiring it in the controller object's `handle()` method. The output is captured and returned using output buffering, so instead of writing to a response object, you can simply echo it like any ordinary PHP script.
+
+Routes in many frameworks need to be specifically defined somewhere to map URLs to controllers. In Elefant, this is done automatically using a simple and consistent convention to map URLs to controller files, called handlers. For example:
+
+```
+/blog/post/1/first-post
+```
+
+Maps to:
+
+```
+apps/blog/handlers/post.php
+```
+
+And the array `$this->params` contains two elements: `[1, 'first post']`. The first part of the URL maps to the name of an app, and the remaining parts map to the name of a handler. If there was a file `apps/blog/handlers/post/1.php` then it would have mapped to that, but instead it cascades down, finally calling `apps/blog/handlers/index.php` if no other handler matches, or if only the app is specified, e.g., the URL `/blog`.
+
+> Note: URL parameters are not named, although we're experimenting with ideas for named parameters in version 1.2.
+
+This is a simple URL scheme that is easy to understand, requires no extra code, and still offers full control over URLs to developers.
