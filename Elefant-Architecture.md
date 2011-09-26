@@ -58,6 +58,10 @@ apps/blog/handlers/post.php
 
 And the array `$this->params` contains two elements: `[1, 'first post']`. The first part of the URL maps to the name of an app, and the remaining parts map to the name of a handler. If there was a file `apps/blog/handlers/post/1.php` then it would have mapped to that, but instead it cascades down, finally calling `apps/blog/handlers/index.php` if no other handler matches, or if only the app is specified, e.g., the URL `/blog`.
 
-> Note: URL parameters are not named, although we're experimenting with ideas for named parameters in version 1.2.
-
 This is a simple URL scheme that is easy to understand, requires no extra code, and still offers full control over URLs to developers.
+
+> Note: URL parameters are not named, although you can achieve the same thing by adding a line like this to the top of your handlers:
+
+```
+list ($id, $title) = $this->params
+```
