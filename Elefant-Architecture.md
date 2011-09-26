@@ -63,5 +63,5 @@ This is a simple URL scheme that is easy to understand, requires no extra code, 
 > Note: URL parameters are not named, although you can achieve the same thing by adding a line like this to the top of your handlers:
 
 ```
-list ($id, $title) = $this->params
+list ($id, $title) = $this->params;
 ```
