@@ -102,3 +102,10 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
   * Compresses using [YUI Compressor](http://developer.yahoo.com/yui/compressor/)
   * Compiles [SASS](http://sass-lang.com/) & [LESS](https://github.com/jbroadway/assetic) into CSS
   * Compiles [CoffeeScript](https://github.com/jbroadway/assetic) into Javascript
+* Wiki
+  * Markdown syntax
+  * Version control
+  * Live preview while editing
+* Bundles for text editors:
+  * TextMate
+  * BBEdit
