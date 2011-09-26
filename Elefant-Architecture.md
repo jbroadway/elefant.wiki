@@ -1,6 +1,10 @@
 Elefant, like most server-side frameworks, employs the [Model2](http://en.wikipedia.org/wiki/Model_2) pattern, but everyone usually calls it MVC, so to avoid confusion we will too.
 
+## Model2
+
 Model2 separates your application into models, views, and controllers, but unlike traditional MVC, there's no way for models to notify views of updates like there is in desktop MVC implementations, or Javascript MVC frameworks. Instead, a controller takes the request and performs any logic necessary to obtain the correct content for the user. That usually means querying the model. From there, the controller passes the data to the view to be rendered and returned to the user.
+
+## Controllers
 
 Where Elefant differs from most frameworks is that controllers in Elefant are ordinary PHP scripts instead of objects. At first, this seems like a step back in terms of code organization, but in practice it has no negative impact, and eliminates needless boilerplate code every time you define a controller.
 
