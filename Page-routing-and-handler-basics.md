@@ -128,7 +128,7 @@ echo 'Hello ' . $this->params[0];
 ?>
 ```
 
-Now the output of your handler will be sent to the view apps/myapp/views/index.html. You can also render a view within your handler and still pass the output to the main view for the handler, like this:
+Now the output of your handler will be sent to the view `apps/myapp/views/index.html`. You can also render a view within your handler and still pass the output to the main view for the handler, like this:
 
 ```php
 <?php
