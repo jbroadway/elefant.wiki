@@ -2,15 +2,16 @@ Requests in Elefant are all handled by the main `index.php` file, which uses `li
 
 ![Request flow in Elefant framework](http://jbroadway.github.com/elefant/diagrams/request_flow.png)
 
-In Elefant, friendly URLs are automatic, but control of their behaviour is automatic across a whole site and not configured by individual developers. However, you can craft your app and handler names to create the URL naming conventions that you want, and the routing is flexible enough to account for most needs.
-
-## Default handler
-
-There is also a `default_handler` setting in `conf/config.php` that allows you to define a handler that any non-matching request falls back to. Writing a custom default handler, you can use any URL naming convention you like, adding to the built-in routing with your own rules.
-
-The default setting of this is `admin/page`, which serves pages from the `webpage` table, or returns a 404 error if no page is found. If you write a custom default handler, make sure to handle 404 requests as well.
+1. A new request is received by `index.php`, the front controller
+2. The request is routed to the correct handler, e.g., `myapp/handler`
+3. The handler determines how to handle the request, and calls on your model(s) to return the requested data
+4. The handler renders the data with a view template and returns it to the front controller
+5. The front controller optionally renders the final output with a layout template
+6. The response is returned to the user
 
 ## Routing basics
+
+In Elefant, friendly URLs are automatic, but control of their behaviour is automatic across a whole site and not configured by individual developers. However, you can craft your app and handler names to create the URL naming conventions that you want, and the routing is flexible enough to account for most any needs.
 
 The controller takes `$_SERVER['REQUEST_URI']` and looks for matching handlers in the following pattern:
 
@@ -50,9 +51,15 @@ Becomes:
 
 And failing that, the default handler once again takes over. Requests to `/` of course go directly to the default handler. Using this knowledge, it becomes easy to route requests to individual handlers, and to craft the URLs for our applications.
 
+## Default handler
+
+There is a `default_handler` setting in `conf/config.php` that allows you to define a handler that any non-matching request falls back to. Writing a custom default handler, you can use any URL naming convention you like, adding to the built-in routing with your own rules.
+
+The default setting of this is `admin/page`, which serves pages from the `webpage` table, or returns a 404 error if no page is found. If you write a custom default handler, make sure to handle 404 requests as well.
+
 ## How a handler is called
 
-Once the right handler has been found, the `Controller::handle` method is called, which literally does the following:
+Once the right handler has been found, the `Controller::handle` method is called, which simply does the following:
 
 ```php
 global $controller, $page, $tpl, $memcache;
@@ -61,7 +68,7 @@ require ($handler);
 return ob_get_clean ();
 ```
 
-Line 1 makes all the usual suspects available for use in your handler without having to explicitly import them from the global namespace. Why? Because we do this all the time and I hate typing anything more than once.
+Line 1 makes all the usual suspects available for use in your handler without having to explicitly import them from the global namespace. This saves us typing when accessing the template rendered, page object, and the controller itself (although for that you can simply use `$this` instead).
 
 We then start an output buffer, include the handler in the current context, and return the output buffer. This means anything we output via `echo` in the handler becomes part of the response of the handler.
 
