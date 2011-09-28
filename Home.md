@@ -29,6 +29,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 * [[Cheat sheet]]
 * [[API reference]]
+* [[Elefant design principles]]
 * [[Elefant architecture]]
 * [[Page routing and handler basics]]
 * [[Database API and models]]
