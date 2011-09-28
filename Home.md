@@ -2,26 +2,30 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 ## General
 
-* [[Getting started]]
-  * [[Installing Elefant on PHP Fog]]
-  * [[Installing Elefant on DotCloud]]
+* Installation
+  * [[Getting started]]
+    * [[Installing Elefant on PHP Fog]]
+    * [[Installing Elefant on DotCloud]]
   * [[Requirements]]
   * [[Troubleshooting]]
-* [[The page editor]]
-* [[Screenshots]]
-* [Discussion forum](http://www.elefantcms.com/forum/)
-* [[Folder layout]]
-* [[Feature list]]
-* [[Installing new apps]]
-* [[Configuring the blog app]]
+  * [Support forum](http://www.elefantcms.com/forum/)
+
+* User interface
+  * [[The page editor]]
+  * [[Screenshots]]
+
+* Basic info
+  * [[Feature list]]
+  * [[Installing new apps]]
+  * [[Configuring the blog app]]
+  * [[Folder layout]]
 
 ## Designers
 
 * [[Setting up your custom designs]]
-* [[Page object]]
-* [[Creating editable areas]]
-* [[Creating dynamic navigation]]
-* [[Templates]]
+  * [[Creating editable areas]]
+  * [[Creating dynamic navigation]]
+  * [[Page object]]
 * [[Making shared themes]]
 * [[Configuring Facebook, Twitter and Google logins]]
 
@@ -35,6 +39,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Database API and models]]
 * [[Forms and input validation]]
 * [[Validation in Models]]
+* [[Templates]]
 * [[Custom user authentication]]
 * [[Internationalization]]
 * [[Building a REST API for use via AJAX]]
