@@ -1,4 +1,4 @@
-Elefant has a default error handler setting that points to `admin/error` but that you can alternately point to your own custom error handler. The handler must accept 3 data values: code, title, and message. Here's how to trigger an error in your other handlers:
+Elefant has a default error handler setting that points to `admin/error`, but that you can alternately point to your own custom error handler. The handler must accept 3 data values: code, title, and message. Here's how to trigger an error in your other handlers:
 
 ```php
 <?php
@@ -13,7 +13,7 @@ if (! $do->something ()) {
 ?>
 ```
 
-Make sure to echo the output and return after, or the error message body will not be displayed.
+Make sure to echo the output and return after, or the error message body will not be displayed. The above will display a 404 error message to the end user.
 
 ## Error reporting
 
