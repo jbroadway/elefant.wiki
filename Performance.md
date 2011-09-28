@@ -184,8 +184,18 @@ Percentage of the requests served within a certain time (ms)
 
 ## Memory usage
 
-The output of `memory_get_peak_usage()` for the homepage of a default Elefant installation is 1700504 (1.6MB). This compares very favourably against other frameworks:
+The output of `memory_get_peak_usage()` for the homepage of a default Elefant installation is 1700504 (1.6MB).
+
+This is a very good indicator of real memory usage, since it makes use of all the core elements of the framework: routing, controllers, template rendering, ORM/database usage, dynamic embeds within templates (the homepage slideshow), i18n, output escaping, and user auth checking.
+
+This compares very favourably against other frameworks:
 
 http://www.laurencegellert.com/2011/06/memory-usage-in-php-frameworks/
 
-Memory usage directly affects how many requests per second you can serve.
+This is not a hello world, this is a complete and working website making use of all the advanced features of Elefant, and yet it uses a fraction of the memory most other frameworks do.
+
+Memory usage directly affects how many requests your site can serve.
+
+## Javascript/CSS optimization
+
+In addition to compiled templates, built-in gzip compression, and Memcache support, Elefant also has a very easy to use add-on for compiling and optimizing your other assets (CSS, Javascript), [available here](https://github.com/jbroadway/assetic). This add-on can drastically reduce your bandwidth and page rendering times automatically, and integrates seamlessly into the Elefant development workflow.
