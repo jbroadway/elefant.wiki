@@ -14,11 +14,12 @@ Here are some tutorials and other info on how to use the various parts of Elefan
   * [[The page editor]]
   * [[Screenshots]]
 
-* Basic info
-  * [[Feature list]]
+* Misc info
   * [[Installing new apps]]
   * [[Configuring the blog app]]
   * [[Folder layout]]
+  * [[Feature list]]
+  * [[Future]]
 
 ## Designers
 
@@ -31,33 +32,41 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 ## Developers
 
-* [[Cheat sheet]]
-* [[API reference]]
-* [[Elefant design principles]]
-* [[Elefant architecture]]
-* [[Page routing and handler basics]]
-* [[Database API and models]]
-* [[Forms and input validation]]
-* [[Validation in Models]]
-* [[Templates]]
-* [[Custom user authentication]]
-* [[Internationalization]]
-* [[Building a REST API for use via AJAX]]
-* [[Autoloading and namespaces]]
-* [[Hooks and WebHooks]]
-* [[Notifications]]
-* [[Command line usage]]
-* [[Performance]]
-* [[Memcache]]
-* [[Error handling and reporting]]
-* [[App configurations]]
-* [[Installing and upgrading apps]]
-* [[Dynamic handlers and the wysiwyg editor]]
-* [[Elefant with other frameworks]]
-* [[Elefant with Backbone.js]]
-* [[Future]]
+* Overview
+  * [[Elefant design principles]]
+  * [[Elefant architecture]]
+
+* Essentials
+  * [[Cheat sheet]]
+  * [[API reference]]
+  * [[Autoloading and namespaces]]
+
+* Core libraries
+  * [[Page routing and handler basics]]
+  * [[Database API and models]]
+  * [[Templates]]
+  * [[Forms and input validation]]
+  * [[Validation in Models]]
+  * [[Internationalization]]
+  * [[Error handling and reporting]]
+
+* Additional features
+  * [[Hooks and WebHooks]]
+  * [[Notifications]]
+  * [[Command line usage]]
+  * [[App configurations]]
+  * [[Memcache]]
+  * [[Installing and upgrading apps]]
+  * [[Dynamic handlers and the wysiwyg editor]]
+
+* Tutorials
+  * [[Building a REST API for use via AJAX]]
+  * [[Elefant with Backbone.js]]
+  * [[Elefant with other frameworks]]
+  * [[Custom user authentication]]
 
 ## Comparing frameworks
 
+* [[Performance]]
 * [[Elefant compared to Symfony2]]
 * [[Comparison to Sitellite CMS]]
