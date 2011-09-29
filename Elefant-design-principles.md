@@ -10,6 +10,8 @@ Conventions define a single way of doing things. Configuration aims to provide t
 
 We think the right way lies somewhere in the middle. We try to provide only as much configuration as needed for most people, but don't try to be everything to everyone. Making things too configurable adds needless complexity.
 
+A good example is our convention of having automatic output filtering in templates, but the ability to override that when you need to.
+
 ### Don't be afraid to break from conventional wisdom
 
 If it doesn't hurt readability and maintainability, sometimes the status quo needs to be challenged. Otherwise, how would JSON + REST have superseded XML-RPC, which superseded SOAP? So we choose to ignore the naysayers and go with what we can verify for ourselves works.
@@ -25,3 +27,11 @@ This could also be written as: Don't be Java.
 The Java world is rife with over-architected APIs and frameworks. PHP has been in a crisis of sorts since being deemed not a serious language, and the reaction has largely been to over-architect our solutions and be more like Java in order to be taken seriously. This has taken away from the simplicity that was PHP's main attractor.
 
 We don't believe you need to over-architect to be a serious platform. Minimalism wins, but requires discipline on the part of the developer, and we believe PHP belongs in that camp.
+
+### Play nice with others
+
+Being that Elefant is specifically a *web* framework, we deliberately leave out some things other frameworks already have. For example, there's no need for us to include Adobe AMF or barcode and PDF generation libraries in Elefant like the Zend Framework, a general-purpose framework, does. Instead, we strive to keep Elefant compatible with other libraries and frameworks you may need to use to augment your apps.
+
+## Non-principles
+
+We don't include things like security, unit testing, and speed here because these aren't principles, they are simply things to always strive for in every software project. Nobody strives for insecure, untested, and slow code, so it goes without saying that we consider these to be important things.
