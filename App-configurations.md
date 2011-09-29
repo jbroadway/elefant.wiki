@@ -24,6 +24,27 @@ echo $appconf['Appname']['setting_name'];
 ?>
 ```
 
+## [Admin] section
+
+The [Admin] section of the `config.php` file is used to tell Elefant how an app should be included in the toolbar for site admins. It has the following settings:
+
+```
+; The name of the app for the Tools menu
+name = Events
+
+; The handler to call when the Tools > Events link is clicked
+handler = events/admin
+
+; The version number of the app
+version = 0.9-beta
+
+; The handler to call to run any install routines
+install = events/install
+
+; The handler to call to run any upgrade routines
+upgrade = events/upgrade
+```
+
 ## Section names
 
-The sections are used to organize your settings, and the names are completely up to you. Elefant doesn't currently make any special use of these, but may in the future reserve section names for its own purposes. For example, an `[Admin]` section might be used to gather data about any administrative handlers your app contains, so that it might include them in a general admin interface, or `[Cron]` might be used to to specify handlers and their frequency to be run via crontab. For now, these are simply ideas.
+The sections are used to organize your settings, and other than [Admin] they are completely up to you.
