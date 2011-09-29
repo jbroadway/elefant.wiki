@@ -57,14 +57,14 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 
 ### MVC framework
 
-* PDO-based database abstraction (Models)
+* PDO-based database abstraction with SQL injection prevention (Models)
 * Compiled templates with XSS prevention (Views)
 * Fast front controller with automatic routing (Controller)
 * Apps live in their own folders
 * Inter-app communication through controller
 * Global layouts for designers
 * Layouts can be shared (Themes)
-* Flexible server- and client-side input validation
+* Flexible server- and client-side input validation and CSRF prevention
 * Simple form handling
 * Memcache integration
 * Internationalization for multilingual sites
