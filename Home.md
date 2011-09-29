@@ -2,24 +2,27 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 ## General
 
-* Installation
-  * [[Getting started]]
-    * [[Installing Elefant on PHP Fog]]
-    * [[Installing Elefant on DotCloud]]
-  * [[Requirements]]
-  * [[Troubleshooting]]
-  * [Support forum](http://www.elefantcms.com/forum/)
+**Installation**
 
-* User interface
-  * [[The page editor]]
-  * [[Screenshots]]
+* [[Getting started]]
+  * [[Installing Elefant on PHP Fog]]
+  * [[Installing Elefant on DotCloud]]
+* [[Requirements]]
+* [[Troubleshooting]]
+* [Support forum](http://www.elefantcms.com/forum/)
 
-* Misc info
-  * [[Installing new apps]]
-  * [[Configuring the blog app]]
-  * [[Folder layout]]
-  * [[Feature list]]
-  * [[Future]]
+**User interface**
+
+* [[The page editor]]
+* [[Screenshots]]
+
+**Miscellaneous**
+
+* [[Installing new apps]]
+* [[Configuring the blog app]]
+* [[Folder layout]]
+* [[Feature list]]
+* [[Future]]
 
 ## Designers
 
@@ -32,38 +35,44 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 ## Developers
 
-* Overview
-  * [[Elefant design principles]]
-  * [[Elefant architecture]]
+**Overview**
 
-* Essentials
-  * [[Cheat sheet]]
-  * [[API reference]]
-  * [[Autoloading and namespaces]]
+* [[Elefant design principles]]
+* [[Elefant architecture]]
 
-* Core libraries
-  * [[Page routing and handler basics]]
-  * [[Database API and models]]
-  * [[Templates]]
-  * [[Forms and input validation]]
-  * [[Validation in Models]]
-  * [[Internationalization]]
-  * [[Error handling and reporting]]
+**Essentials**
 
-* Additional features
-  * [[Hooks and WebHooks]]
-  * [[Notifications]]
-  * [[Command line usage]]
-  * [[App configurations]]
-  * [[Memcache]]
-  * [[Installing and upgrading apps]]
-  * [[Dynamic handlers and the wysiwyg editor]]
+* [[Cheat sheet]]
+* [[API reference]]
+* [[Autoloading and namespaces]]
 
-* Tutorials
-  * [[Building a REST API for use via AJAX]]
-  * [[Elefant with Backbone.js]]
-  * [[Elefant with other frameworks]]
-  * [[Custom user authentication]]
+
+**Core libraries**
+
+* [[Page routing and handler basics]]
+* [[Database API and models]]
+* [[Templates]]
+* [[Forms and input validation]]
+* [[Validation in Models]]
+* [[Internationalization]]
+* [[Error handling and reporting]]
+
+**Additional features**
+
+* [[Hooks and WebHooks]]
+* [[Notifications]]
+* [[Command line usage]]
+* [[App configurations]]
+* [[Memcache]]
+* [[Installing and upgrading apps]]
+* [[Dynamic handlers and the wysiwyg editor]]
+
+**Tutorials**
+
+* [[Building a REST API for use via AJAX]]
+* [[Elefant with Backbone.js]]
+* [[Elefant with other frameworks]]
+* [[Custom user authentication]]
 
 ## Comparing frameworks
 
