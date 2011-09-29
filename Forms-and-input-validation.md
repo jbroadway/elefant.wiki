@@ -1,5 +1,7 @@
 We provide a straight-forward way of handling form and other input validation through the `lib/Form.php` class. This includes a flexible validation rule set, an INI-based rule declaration format, and a jQuery plugin for applying the same validation rules client-side as occur server-side.
 
+It also automatically verifies the request method, referrer, and transparently prevents cross-site request forgery (CSRF) attacks.
+
 ## Handler structure
 
 Let's create a simple form:
