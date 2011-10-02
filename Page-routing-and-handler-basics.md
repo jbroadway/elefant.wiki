@@ -62,13 +62,13 @@ The default setting of this is `admin/page`, which serves pages from the `webpag
 Once the right handler has been found, the `Controller::handle` method is called, which simply does the following:
 
 ```php
-global $controller, $page, $tpl, $memcache;
+global $page, $tpl, $memcache;
 ob_start ();
 require ($handler);
 return ob_get_clean ();
 ```
 
-Line 1 makes all the usual suspects available for use in your handler without having to explicitly import them from the global namespace. This saves us typing when accessing the template rendered, page object, and the controller itself (although for that you can simply use `$this` instead).
+Line 1 makes a few objects available to the handler without having to explicitly import them from the global namespace. This saves us typing when accessing the template rendered, page object, and caching. To access the controller itself, you simply use `$this`.
 
 We then start an output buffer, include the handler in the current context, and return the output buffer. This means anything we output via `echo` in the handler becomes part of the response of the handler.
 
