@@ -78,13 +78,13 @@ Let's start with a hello world and then look at a few extras from there. To save
 
 ```bash
 cd /path/to/your/site
-php -f conf/make.php myapp
+./conf/elefant build-app myapp
 ```
 
 This will create a new app named `myapp` in the `apps` folder with a proper app structure, a single handler and a view. The handler, `apps/myapp/handlers/index.php`, contains:
 
 ```php
-<?php $page->template = 'myapp/index'; ?>
+<?php echo $tpl->render ('myapp/index', array ()); ?>
 ```
 
 But that's getting ahead of ourselves. For now, replace that with the following:
@@ -119,25 +119,17 @@ echo 'Hello ' . $name;
 
 ### Specifying a view for your handler
 
-To send your handler output through a specific view, simply set the `$page->template` to the view name like this:
+To send your handler output through a specific view, simply call `$tpl->render()` like this:
 
 ```php
 <?php
-$page->template = 'myapp/index';
-echo 'Hello ' . $this->params[0];
+echo $tpl->render ('myapp/index', array ('who' => $this->params[0]));
 ?>
 ```
 
-Now the output of your handler will be sent to the view `apps/myapp/views/index.html`. You can also render a view within your handler and still pass the output to the main view for the handler, like this:
+This calls the view `apps/myapp/views/index.html`.
 
-```php
-<?php
-$page->template = 'myapp/index';
-echo $tpl->render ('myapp/otherview', array ('who' => $this->params[0]));
-?>
-```
-
-If we create the file `apps/myapp/views/otherview.html` and add the code below, we'll get the same output as before.
+If we add the following to the file `apps/myapp/views/index.html`, we'll get the same output as before.
 
 ```html
 Hello {{ who }}
@@ -145,25 +137,24 @@ Hello {{ who }}
 
 ### Alternate layouts
 
-Just like views, you can specify a different global template - or layout - for your handler like this:
+You can specify a different global layout template for your handler like this:
 
 ```php
 <?php
 $page->layout = 'myapp';
-$page->template = 'myapp/index';
-echo 'Hello ' . $this->params[0];
+echo $tpl->render ('myapp/index', array ('who' => $this->params[0]));
 ?>
 ```
 
 Now in the `layouts` folder, duplicate the `default.html` file and name it `myapp.html`. Edit as you please so you can see the change take effect.
 
-### Using no template or layout
+### Using no layout
 
-To use no template, but still use a layout, you can set the `$page->template` to empty (`''`). To stop the output from being sent to a template at all, view or layout, set `$page->template` to false. This is useful for things like JSON-formatted responses. For example:
+To use no layout template, you can set the `$page->layout` to false. This stops the output from being sent to a template at all, which is useful for things like JSON-formatted responses. For example:
 
 ```php
 <?php
-$page->template = false;
+$page->layout = false;
 header ('Content-Type: application/json');
 echo json_encode (array ('foo' => 'bar'));
 ?>
