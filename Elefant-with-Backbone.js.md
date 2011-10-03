@@ -39,11 +39,11 @@ Open the file `apps/todos/handlers/index.php` and change it to the following:
 <?php
 
 $page->title = 'Todos';
-$page->template = 'todos/index';
 $page->add_script ('<script src="/apps/todos/js/underscore-1.1.6.js"></script>');
 $page->add_script ('<script src="/apps/todos/js/backbone-min.js"></script>');
 $page->add_script ('<script src="/apps/todos/js/todos.js"></script>');
 $page->add_script ('<link rel="stylesheet" href="/apps/todos/css/todos.css" />');
+echo $tpl->render ('todos/index');
 
 ?>
 ```
@@ -594,7 +594,7 @@ We'll go through it piece by piece below as well.
 ```php
 <?php
 
-$page->template = false;
+$page->layout = false;
 header ('Content-Type: application/json');
 
 $error = false;
@@ -678,10 +678,10 @@ echo json_encode ($out);
 
 ### Breaking it down
 
-To disable Elefant's default of using a layout template, we set `$page->template` to false:
+To disable Elefant's default of using a layout template, we set `$page->layout` to false:
 
 ```php
-$page->template = false;
+$page->layout = false;
 ```
 
 We also provide an `application/json` content type for our output:
