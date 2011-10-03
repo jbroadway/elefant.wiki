@@ -9,7 +9,7 @@ on the command line:
 
 ```bash
 $ cd /path/to/site
-$ php conf/make.php todos
+$ ./conf/elefant build-app todos
 ```
 
 This will create a new app under `apps/todos` with the standard folder structure
