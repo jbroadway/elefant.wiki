@@ -20,7 +20,7 @@ chmod -R 777 cache conf css files install layouts
 
 3\. Edit `conf/config.php` and add your database connection info and default site info.
 
-4\. Run the command `php conf/createdb.php` to create the default database tables for the built-in apps. This will output an initial username and password for you to use in the admin area.
+4\. Run the command `./conf/elefant install` to create the default database tables for the built-in apps. This will output an initial username and password for you to use in the admin area.
 
 ## Next Steps
 
@@ -30,7 +30,7 @@ chmod -R 777 cache conf css files install layouts
 
 3. Edit `layouts/default.html` and add your site stylings.
 
-4. Create an app using `php conf/make.php myapp` and write some models/handlers/views. You can also find existing apps written by others [here](http://www.elefantcms.com/shared-apps).
+4. Create an app using `./conf/elefant build-app myapp` and write some models/handlers/views. You can also find existing apps written by others [here](http://www.elefantcms.com/shared-apps).
 
 The GitHub page is the place to go for issues and info. You can also post questions and other discussion about Elefant on our [discussion forum](http://www.elefantcms.com/forum/).
 
