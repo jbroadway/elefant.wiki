@@ -76,7 +76,7 @@ First, we need to generate an encrypted password for our admin user. We can do t
 command:
 
 ```
-php conf/genpass.php "your password"
+./conf/elefant encrypt-password "your password"
 ```
 
 Copy the output for the next step.
