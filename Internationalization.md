@@ -117,7 +117,7 @@ Any key in this list will be translated to its value by the `I18n` class. Langua
 To generate a language file for your language, use the following command on the command line:
 
 ```bash
-php conf/translations.php fr
+./conf/elefant build-translation fr
 ```
 
 Replace `fr` with the language code for your language. You can then open the resulting translation file to translate the strings it found from all the templates and handlers.
