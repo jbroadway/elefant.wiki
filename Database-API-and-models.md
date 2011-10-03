@@ -168,6 +168,42 @@ echo $myt->othertable ()->name;
 
 Behind the scenes, `othertable()` did an invisible `new Othertable($myt->othertable)` for us and made it possible for us to chain it in one line.
 
+### Data validation
+
+Models support the same data validation types as forms. You can define validation rules like this:
+
+```php
+<?php
+
+class Mytable extends Model {
+    var $verify = array (
+        'email' => array (
+            'email' => 1,
+            'contains' => '@ourdomain.com'
+        ),
+        'name' => array (
+            'not empty' => 1
+        )
+    );
+}
+
+?>
+```
+
+Alternately, you can define your validations in a separate INI-formatted file and reference it like this:
+
+```php
+<?php
+
+class Mytable extends Model {
+    var $verify = 'apps/myapp/forms/mytable.php';
+}
+
+?>
+```
+
+For more info on input validation, see [[Forms and input validation]].
+
 ## lib/Database.php
 
 There are a handful of useful functions here for direct SQL access to the database. These include:
