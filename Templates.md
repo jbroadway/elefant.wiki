@@ -53,6 +53,12 @@ Some of the built-in handlers you can use are:
 * `social/twitter/tweet` - Add a Twitter tweet this button to the current page
 * `user/sidebar` - Outputs a member sidebar with login and profile links
 
+You can also hard-code an include to run once when the template is compiled and hard-code the results into the template for future requests like this:
+
+    {# app/handler?param=value #}
+
+The HTML output of that handler will be hard-coded into the cached template, rendering it only once on the initial request.
+
 ## Conditions
 
 Conditional logic is possible in templates with the following tags:
