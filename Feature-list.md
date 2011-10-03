@@ -110,3 +110,4 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * Bundles for text editors:
   * TextMate
   * BBEdit
+  * Sublime Text 2
