@@ -1,12 +1,9 @@
 Work on 1.2 has started in the master branch (see the 1.0 branch for the stable release). Here are the things being done for 1.2:
 
-* Database replication support (done)
-* Consolidate cli scripts into `./conf/elefant` script (done)
-* Improved HTTPS checking (done)
-* Wrap navigation in caching for improved performance (#33)
+* Wysiwyg editor: Make dynamic objects editable (#21)
 * Make admin UI rebrandable (#39)
 * Sync uploaded files to S3 (#31)
-* Wysiwyg editor: Make dynamic objects editable (#21)
+* Wrap navigation in caching for improved performance (#33)
 * Translation app (#9)
 * Upgrade core CMS through admin panel (#36)
 
