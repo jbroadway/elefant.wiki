@@ -1,4 +1,3 @@
-
 This tutorial will walk you through installing Elefant on
 [DotCloud](http://www.dotcloud.com/)'s cloud hosting platform.
 
@@ -86,7 +85,7 @@ pass = "asdf1234asdf1234"
 Now we can create the database tables like this:
 
 ```bash
-$ php conf/createdb.php
+$ ./conf/elefant install
 ```
 
 This will output your admin username and password, save these for the
