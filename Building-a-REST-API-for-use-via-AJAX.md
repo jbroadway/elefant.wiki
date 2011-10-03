@@ -2,17 +2,17 @@ Let's make a generic API based on the `Mytable` model created on the [[Database 
 
 ```bash
 cd /path/to/site
-php conf/make.php api
+./conf/elefant build-app api
 ```
 
-## Preventing template/layout output
+## Preventing layout output
 
 Open the `apps/api/handlers/index.php` file and add the following to the top:
 
 ```php
 <?php
 
-$page->template = false;
+$page->layout = false;
 
 ?>
 ```
@@ -26,7 +26,7 @@ It's a good idea to version your API if you're exposing it to the public, since 
 ```php
 <?php
 
-$page->template = false;
+$page->layout = false;
 
 $latest = 'v1';
 
@@ -47,7 +47,7 @@ In `v1.php`:
 ```php
 <?php
 
-$page->template = false;
+$page->layout = false;
 
 switch ($this->params[0]) {
     case 'all':
@@ -82,7 +82,7 @@ If you want to handle errors gracefully, you might want to create a response wra
 ```php
 <?php
 
-$page->template = false;
+$page->layout = false;
 
 $error = false;
 
@@ -136,7 +136,7 @@ As your API grows, you may want to move calls from one growing switch statement 
 ```php
 <?php
 
-$page->template = false;
+$page->layout = false;
 
 $error = false;
 
@@ -195,6 +195,7 @@ In the last example, we simply added a new item without checking any of the `$_P
 
 $form = new Form ('post', 'api/v1-item-add');
 $form->verify_referrer = false;
+$form->verify_csrf = false;
 if (! $form->submit ()) {
     $error = $form->error;
     if (count ($form->failed) > 0) {
@@ -226,7 +227,7 @@ If you just want an HTTP Basic wrapper around your API, you can add the followin
 ```php
 <?php
 
-$page->template = false;
+$page->layout = false;
 
 if (! simple_auth ()) {
     $res = new StdClass;
