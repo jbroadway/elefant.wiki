@@ -13,6 +13,6 @@ Elefant borrows its core database functions directly from Sitellite, but doesn't
 * `db_shift_array()` - Fetch an array of a single field
 * `db_single()` - Fetch a single object
 
-The PDO connection is stored in a global `$db` variable.
+The PDO connections are stored in a global `$db_list` array. You can fetch a connection object via `db_get_conn()`.
 
 From here, the two diverge. Sitellite uses its collections with lots of introspection and layers, and Elefant opts for a very stripped down `Model` class (see [[Database API and models]]).
