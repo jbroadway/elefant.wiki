@@ -16,26 +16,18 @@ if (! $this->cli) {
 ?>
 ```
 
-It's also a good idea to set `$page->template = false` so that the output of your command line script isn't passed through to a layout template.
+It's also a good idea to set `$page->layout = false` so that the output of your command line script isn't passed through to a layout template.
 
 ## Command line utilities
 
-Elefant provides a couple utility scripts you can run from the command line:
+Elefant provides a `./conf/elefant` utility script you can run from the command line. For example:
 
 ```bash
-php conf/make.php appname
+$ ./conf/elefant build-app appname
 ```
 
-This generates a new app in the apps folder with basic scaffolding.
+To get a complete list of commands, simply run:
 
 ```bash
-php conf/translations.php lang
+$ ./conf/elefant
 ```
-
-This generates a translation file for your target language by parsing all templates and handlers for translatable text.
-
-```bash
-php conf/createdb.php
-```
-
-This is the command line installer.
