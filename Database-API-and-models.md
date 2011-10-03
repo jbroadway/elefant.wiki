@@ -2,14 +2,14 @@ The database layer is based on PDO, and consists of two libraries: `lib/Database
 
 ## Connection
 
-An initial database connection is created for you automatically in the global controller. The PDO object is saved to a global variable named `$db`. It also sets two PDO connection attributes as well:
+Database connections are created for you automatically in the global controller, from the settings in `conf/config.php`. The PDO connections are saved to a global array named `$db_list`. It also sets two PDO connection attributes as well:
 
     PDO::ATTR_ERRORMODE = PDO::ERRMODE_EXCEPTION
     PDO::ATTR_DEFAULT_FETCH_MODE = PDO::FETCH_OBJ
 
 So if you use the PDO connection directly, be aware of those settings.
 
-> Note: In the `db-replication` branch, which will be merged into the core in 1.1, Elefant transparently supports replicated databases. The API is 100% backwards compatible, but instead of a global `$db` object, you now have a `$db_list` array of connections. Elefant knows to send writes to the master and reads are distributed randomly across slaves automatically with no extra code required.
+Elefant transparently supports replicated databases, and knows to send writes to the master and reads are distributed randomly across slaves automatically with no extra code required.
 
 ## lib/Model.php
 
