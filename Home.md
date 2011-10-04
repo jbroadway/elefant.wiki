@@ -46,7 +46,6 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[API reference]]
 * [[Autoloading and namespaces]]
 
-
 **Core libraries**
 
 * [[Page routing and handler basics]]
@@ -74,6 +73,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Elefant with Backbone.js]]
 * [[Elefant with other frameworks]]
 * [[Custom user authentication]]
+* [[Code example: Events]]
 
 ## Comparing frameworks
 
