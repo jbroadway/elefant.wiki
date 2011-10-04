@@ -32,7 +32,7 @@ We don't believe you need to over-architect to be a serious platform. Minimalism
 
 Being that Elefant is specifically a *web* framework, we deliberately leave out some things other frameworks already have. For example, there's no need for us to include Adobe AMF or barcode and PDF generation libraries in Elefant like the Zend Framework, a general-purpose framework, does. Instead, we strive to keep Elefant compatible with other libraries and frameworks you may need to use to augment your apps.
 
-### Worse is (often) better
+### "Worse is better"
 
 Most of the above boils down to this point. We prescribe loosely to the [Worse is better](http://en.wikipedia.org/wiki/Worse_is_better) notion that simplicity is the most important design consideration. This is what made PHP popular to begin with, and is reflected throughout the Elefant API and its user interface. This is also where we disagree fundamentally with the approach taken by almost all of the major PHP frameworks today.
 
