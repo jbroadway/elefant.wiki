@@ -1,7 +1,7 @@
 Work on 1.2 has started in the master branch (see the 1.0 branch for the stable release). Here are the things being done for 1.2:
 
 * Wysiwyg editor: Make dynamic objects editable (#21)
-* Make admin UI rebrandable (#39)
+* Make admin UI rebrandable (#39, done)
 * Sync uploaded files to S3 (#31)
 * Wrap navigation in caching for improved performance (#33)
 * Translation app (#9)
