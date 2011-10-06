@@ -11,3 +11,39 @@ if (! $res) {
 
 ?>
 ```
+
+## Handler caching
+
+In the master branch, where new development is underway for Elefant 1.2, there's a new handler caching feature that makes caching handlers a one-liner.
+
+To cache a handler indefinitely, use:
+
+```php
+<?php
+
+$this->cache = true;
+
+?>
+```
+
+To cache for 5 minutes, use:
+
+```php
+<?php
+
+$this->cache = 300;
+
+?>
+```
+
+Should you need to reset the cache for a handler (from another handler, since the original is being cached), you can delete the cache for any handler via:
+
+```php
+<?php
+
+$memcache->delete ('myapp_somehandler');
+
+?>
+```
+
+The key name is simply `myapp/somehandler` with slashes converted to underscores.
