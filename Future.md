@@ -3,6 +3,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Wysiwyg editor: Make dynamic objects editable (#21)
 * Make admin UI rebrandable (#39, done)
 * Sync uploaded files to S3 (#31)
+* Add automatic caching to handlers (#42)
 * Wrap navigation in caching for improved performance (#33)
 * Translation app (#9)
 * Upgrade core CMS through admin panel (#36)
