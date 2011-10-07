@@ -47,3 +47,5 @@ $memcache->delete ('myapp_somehandler');
 ```
 
 The key name is simply `myapp/somehandler` with slashes converted to underscores.
+
+> Note: Since the controller uses the `appname_handlername` naming convention for keys, you should choose a different naming convention for manual caching inside a handler. Adding an underscore to the start, e.g., `_appname_handlername`, works well and gives a visual cue that it's an internal cache key vs an automatic one.
