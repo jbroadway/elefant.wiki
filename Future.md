@@ -1,17 +1,18 @@
 Work on 1.2 has started in the master branch (see the 1.0 branch for the stable release). Here are the things being done for 1.2:
 
+* Add automatic caching to handlers (done)
+* Wrap navigation in caching for improved performance (done)
+* Automatically cache public pages without dynamic includes (done)
+* Make admin UI rebrandable (done)
 * Wysiwyg editor: Make dynamic objects editable (#21)
-* Make admin UI rebrandable (#39, done)
 * Sync uploaded files to S3 (#31)
-* Add automatic caching to handlers (#42, done)
-* Wrap navigation in caching for improved performance (#33, done)
 * Translation app (#9)
 * Upgrade core CMS through admin panel (#36)
 
 Here are some additional ideas for future development:
 
 * MongoDB in Model
-* Access control/permissions
+* Custom access control/permissions
 * Other forms of support for cloud services
 
 ## Reusable/utility apps
