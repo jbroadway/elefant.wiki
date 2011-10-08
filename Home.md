@@ -39,6 +39,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 * [[Elefant design principles]]
 * [[Elefant architecture]]
+* [[Code conventions]]
 
 **Essentials**
 
@@ -69,12 +70,13 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 
 **Tutorials**
 
-* [[Building a REST API for use via AJAX]]
-* [[Elefant with Backbone.js]]
-* [[Elefant with other frameworks]]
-* [[Custom user authentication]]
+* [[Code example: Hello world]]
 * [[Code example: Events]]
 * [[Code example: Authorizing users]]
+* [[Elefant with Backbone.js]]
+* [[Building a REST API for use via AJAX]]
+* [[Elefant with other frameworks]]
+* [[Custom user authentication]]
 
 ## Comparing frameworks
 
