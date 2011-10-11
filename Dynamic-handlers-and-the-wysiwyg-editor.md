@@ -51,6 +51,7 @@ param_2[label] = A select box
 param_2[type] = select
 param_2[require] = "apps/appname/lib/Functions.php"
 param_2[callback] = "appname_param2_get_values"
+param_2[filter] = "appname_my_filter"
 
 ; */ ?>
 ```
@@ -67,7 +68,7 @@ This tells Elefant that there's a parameter `param_1` that serves as input to yo
 param_1[type] = text
 ```
 
-This simply tells Elefant that this should be a text field. Currently, the only allowed values are `text` and `select`.
+This simply tells Elefant that this should be a text field. Currently, the possible field types are `text`, `textarea`, and `select`.
 
 ```
 param_1[initial] = Default value
@@ -86,6 +87,12 @@ param_2[callback] = "appname_param2_get_values"
 ```
 
 This is the name of a PHP function that provides a list of possible values to the select box.
+
+```
+param_2[filter] = "appname_my_filter"
+```
+
+This is the name of a PHP function that takes the entered value, filters it, and returns the result. It is used, for example, in the "Embed HTML Code" handler (`admin/html`) to save the HTML and return an ID value in its place. The `admin/html` handler uses the ID to fetch the original HTML when the page is rendered, and the ID is shorter for embedding into the page body.
 
 ## Input validation
 
