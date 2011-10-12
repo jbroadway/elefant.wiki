@@ -5,7 +5,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Automatically cache public pages without dynamic includes (done)
 * Make admin UI rebrandable (done)
 * Wysiwyg editor: Dynamic object to embed arbitrary HTML (done)
-* MongoDB support via MongoModel class (#46, partly done)
+* MongoDB support via MongoModel class (done)
 * Wysiwyg editor: Make dynamic objects editable (#21)
 * Sync uploaded files to S3 (#31)
 * Translation app (#9)
