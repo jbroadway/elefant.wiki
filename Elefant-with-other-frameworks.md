@@ -121,3 +121,7 @@ $song = new Song ();
 ```
 
 Elefant's autoloader will automatically load the library upon first use.
+
+## PSR-0 Autoloading
+
+For frameworks that are compatible with PSR-0, simply drop them into `lib/vendors/` and you can autoload any class by its namespace.
