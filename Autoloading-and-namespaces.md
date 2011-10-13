@@ -10,6 +10,10 @@ $obj = new Mytable ($_GET['id']);
 ?>
 ```
 
+### PSR-0 Autoloading
+
+For compatibility with other frameworks, Elefant's autoloading falls back to the PSR-0 spec. To use a PSR-0 compatible framework, simply drop it into `lib/vendors/` and it will autoload correctly.
+
 ## Namespaces
 
 Elefant does not use PHP's namespaces for its own classes, however it does play nice if you use them in yours. Here's an example use of namespaces in your custom code that takes advantage of the autoloading:
@@ -67,6 +71,8 @@ Here is the full list of classes defined by the Elefant core:
 * I18n
 * MemcacheExt
 * Model
+* MongoManager
+* MongoModel
 * Page
 * Template
 * User
