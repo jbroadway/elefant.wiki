@@ -13,10 +13,10 @@ Browser requirements:
 
 ## PHP 5.3-compatible hosts
 
-* [Web Integrations](http://www.webintegrations.co.uk/index/webhosting)
 * [DotBlock](http://www.dotblock.com/vps_hosting_stacks/elefantcms_vps_stack.php)
 * [PHP Fog](https://github.com/jbroadway/elefant/wiki/Installing-Elefant-on-PHP-Fog)
 * [DotCloud](https://github.com/jbroadway/elefant/wiki/Installing-Elefant-on-DotCloud)
+* [Web Integrations](http://www.webintegrations.co.uk/index/webhosting)
 * [A2 Hosting](http://www.a2hosting.com/web-development/php-hosting)
 * [Dreamhost](http://www.dreamhost.com/)
 * [SiteGround](http://www.siteground.com/php-hosting.htm)
