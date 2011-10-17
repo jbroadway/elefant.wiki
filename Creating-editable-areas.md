@@ -18,7 +18,7 @@ Once you've created the block, whenever you're logged in as an admin you'll alwa
 
 That's all there is to it.
 
-### Styling individual blocks
+## Styling individual blocks
 
 A tip for styling your blocks is to wrap them in a div and give it an ID:
 
@@ -29,3 +29,25 @@ A tip for styling your blocks is to wrap them in a div and give it an ID:
 ```
 
 Now you can easily style your `div#my-block` and anything inside it.
+
+## Dynamic blocks per-page
+
+If you want to create an editable block that changes for each page of the site, you might do it like this:
+
+```html
+{% if id == 'about' %}
+  {! blocks/about !}
+{% elseif id == 'products' %}
+  {! blocks/products !}
+{% end %}
+```
+
+But that gets messy quickly. Another way would be to create separate templates for each page with hard-coded block tags. But that would needlessly mess up your templates folder.
+
+Elefant lets you specify sub-expressions inside your `{! !}` tags using `[]` braces. Using these, we can reduce the above to:
+
+```html
+{! blocks/index?id=[id] !}
+```
+
+With this you can now show a different block of content on each page.
