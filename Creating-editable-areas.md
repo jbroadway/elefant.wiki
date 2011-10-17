@@ -42,7 +42,7 @@ If you want to create an editable block that changes for each page of the site, 
 {% end %}
 ```
 
-But that gets messy quickly. Another way would be to create separate templates for each page with hard-coded block tags. But that would needlessly mess up your templates folder.
+But that gets messy quickly. Another way would be to create separate templates for each page with hard-coded block tags. But that would needlessly clutter up your templates folder.
 
 Elefant lets you specify sub-expressions inside your `{! !}` tags using `[]` braces. Using these, we can reduce the above to:
 
