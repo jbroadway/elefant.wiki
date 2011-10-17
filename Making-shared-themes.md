@@ -1,3 +1,7 @@
+> Note: Here is an example custom theme you can use to refer to or build on:
+
+http://github.com/jbroadway/subtlesquared
+
 You can package a shared theme for use by others as follows:
 
 1\. Create your theme template in `layouts` and a matching folder also in `layouts` named the same as your theme, like this:
@@ -20,7 +24,3 @@ layouts/themename/
 2. Log into the Elefant admin and go to the Designer app.
 
 3. Click the `Make default` link next to the new theme to activate it on your site.
-
-Here is an example custom theme you can use to refer to or build on:
-
-http://github.com/jbroadway/subtlesquared
