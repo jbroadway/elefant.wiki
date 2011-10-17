@@ -85,7 +85,7 @@ Back in phpMyAdmin, click on the `user` table and then the Insert tab. Enter the
 into the form:
 
 ```
-id			-> Value = leave blank
+id		-> Value = leave blank
 email		-> Value = your email address
 password	-> Value = the encrypted password
 expires		-> Function = CURDATE
