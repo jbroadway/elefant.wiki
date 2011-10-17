@@ -50,4 +50,4 @@ Elefant lets you specify sub-expressions inside your `{! !}` tags using `[]` bra
 {! blocks/index?id=[id] !}
 ```
 
-With this you can now show a different block of content on each page.
+With this you can now show a different block of content on each page, by dynamically mapping the current page's ID value to the block's ID value.
