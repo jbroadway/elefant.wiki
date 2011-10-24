@@ -1,7 +1,7 @@
 Server requirements:
 
 * PHP 5.3+
-* Apache or Nginx web server
+* Apache with mod_rewrite or Nginx web server
 * SQLite or MySQL database
 
 Browser requirements:
