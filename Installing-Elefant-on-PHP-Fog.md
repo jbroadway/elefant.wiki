@@ -1,3 +1,7 @@
+> **Great News:** [PHP Fog](http://phpfog.com/) now supports Elefant as an automatic install option (or *JumpStart* in PHP Fog lingo). Simply sign up for free and select Elefant from the list of supported frameworks. You'll have a new Elefant website in minutes!
+
+***
+
 This tutorial will walk you through installing Elefant on [PHP Fog](http://phpfog.com/)'s
 cloud hosting platform. PHP Fog is both a cool new platform for custom PHP development,
 and a good way to try out Elefant using their 1 free shared instance offer.
