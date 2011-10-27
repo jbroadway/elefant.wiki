@@ -8,6 +8,8 @@ is comprised almost entirely of boilerplate code, so it works well
 to illustrate the difference in how much boilerplate you're
 committing to typing when you choose one framework over another.
 
+> Note: This isn't meant to paint an either-or scenario, since Elefant is a minimalist *web* framework and not a general purpose one. Developers are always able to [include Symfony or other frameworks](https://github.com/jbroadway/elefant/wiki/Elefant-with-other-frameworks) into their Elefant apps for extra functionality. Elefant simply means to reduce boilerplate around core MVC and request/response functions.
+
 ## Hello World in Symfony
 
 The following examples were taken from [Creating Pages in Symfony2](http://symfony.com/doc/current/book/page_creation.html).
