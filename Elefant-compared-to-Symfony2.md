@@ -167,3 +167,5 @@ count comparison of the two:
 * Elefant: 108 characters
 
 That's 80% less code required to accomplish the same thing.
+
+For another example to reference, here is a ["Quick Start"](http://packages.zendframework.com/docs/latest/manual/en/zend.mvc.quick-start.html) on using the Zend Framework v2's new MVC classes.
