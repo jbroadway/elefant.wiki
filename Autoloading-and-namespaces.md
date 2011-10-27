@@ -12,7 +12,7 @@ $obj = new Mytable ($_GET['id']);
 
 ### PSR-0 Autoloading
 
-For compatibility with other frameworks, Elefant's autoloading falls back to the PSR-0 spec. To use a PSR-0 compatible framework, simply drop it into `lib/vendors/` and it will autoload correctly.
+For compatibility with other general-purpose frameworks, Elefant's autoloading falls back to the PSR-0 specification. To use any PSR-0 compatible framework, simply drop it into `lib/vendors/` and use it as expected.
 
 ## Namespaces
 
@@ -30,7 +30,7 @@ class Form {
 ?>
 ```
 
-For the example, I created a class with a clear naming conflict with one of the core classes (had we not put it in its own namespace). Next, let's look at a handler that uses both our custom `Form` class and the core `Form` class in the same script:
+In the above example, I created a class with a clear naming conflict with one of the core classes (had we not put it in its own namespace). Next, let's look at a handler that uses both our custom `Form` class and the core `Form` class in the same script:
 
 ```php
 <?php // apps/test/handlers/index.php
