@@ -17,8 +17,8 @@ Browser requirements:
 * [DotBlock](http://www.dotblock.com/vps_hosting_stacks/elefantcms_vps_stack.php) - Available as a one-click install
 * [DotCloud](https://github.com/jbroadway/elefant/wiki/Installing-Elefant-on-DotCloud)
 * [Dreamhost](http://www.dreamhost.com/r.cgi?196116)
+* [A2 Hosting](http://www.a2hosting.com/3233.html)
 * [SiteGround](http://www.siteground.com/php-hosting.htm?referrerid=6505025)
-* [A2 Hosting](http://www.a2hosting.com/web-development/php-hosting)
 * [Web Integrations](http://www.webintegrations.co.uk/index/webhosting)
 * [NavHost](http://www.navhost.com/)
 * [WebFaction](http://www.webfaction.com/)
