@@ -16,10 +16,10 @@ Browser requirements:
 * [PHP Fog](http://phpfog.com/) - Available as a one-click install
 * [DotBlock](http://www.dotblock.com/vps_hosting_stacks/elefantcms_vps_stack.php) - Available as a one-click install
 * [DotCloud](https://github.com/jbroadway/elefant/wiki/Installing-Elefant-on-DotCloud)
-* [Web Integrations](http://www.webintegrations.co.uk/index/webhosting)
+* [Dreamhost](http://www.dreamhost.com/r.cgi?196116)
+* [SiteGround](http://www.siteground.com/php-hosting.htm?referrerid=6505025)
 * [A2 Hosting](http://www.a2hosting.com/web-development/php-hosting)
-* [Dreamhost](http://www.dreamhost.com/)
-* [SiteGround](http://www.siteground.com/php-hosting.htm)
+* [Web Integrations](http://www.webintegrations.co.uk/index/webhosting)
 * [NavHost](http://www.navhost.com/)
 * [WebFaction](http://www.webfaction.com/)
 * [HostGator](http://support.hostgator.com/articles/pre-sales-questions/php-5-3)
