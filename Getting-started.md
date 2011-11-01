@@ -1,8 +1,10 @@
-1\. Download the latest release or source from [[http://github.com/jbroadway/elefant]] and unzip it into a site root somewhere. No sub-folder support, use sub-domains instead. For help setting up a subdomain on your development machine, see [[Setting up a Virtualhost for your site]].
+1\. Download the latest release or source from [[http://github.com/jbroadway/elefant]] and unzip it into your website's root folder.
 
-> If you're using the Apache web server, make sure you copy the `.htaccess` file from the download as well. If you don't see it in the folder, you can download a copy [from here](https://raw.github.com/jbroadway/elefant/master/.htaccess). If you're unsure, copy it anyway to be safe.
+> **Note:** Elefant does not work in sub-folders, use a sub-domain instead. For help setting up a subdomain on your development machine, see [[Setting up a Virtualhost for your site]].
 
-2\. Change the permissions on the `cache`, `conf`, `css`, `files`, `install`, and `layouts` folders to 0777 recursively.
+2\. If you're using the Apache web server, make sure you copy the `.htaccess` file from the download as well. If you don't see it in the folder, you can [download a copy from here](https://raw.github.com/jbroadway/elefant/master/.htaccess). If you're unsure, copy it anyway to be safe.
+
+3\. Change the permissions on the `cache`, `conf`, `css`, `files`, `install`, and `layouts` folders to 0777 recursively.
 
 > If you're using the command-line, use the following command:
 
@@ -14,13 +16,13 @@ chmod -R 777 cache conf css files install layouts
 
 ### Web installer
 
-3\. Go to `/install/` on your site to run the web-based installer. This will guide you through the rest of the process.
+4\. Go to `/install/` on your site to run the web-based installer. This will guide you through the rest of the process.
 
 ### Alternate command-line installer
 
-3\. Edit `conf/config.php` and add your database connection info and default site info.
+4\. Edit `conf/config.php` and add your database connection info and default site info.
 
-4\. Run the command `./conf/elefant install` to create the default database tables for the built-in apps. This will output an initial username and password for you to use in the admin area.
+5\. Run the command `./conf/elefant install` to create the default database tables for the built-in apps. This will output an initial username and password for you to use in the admin area.
 
 ## Next Steps
 
