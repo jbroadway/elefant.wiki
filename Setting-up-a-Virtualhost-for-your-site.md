@@ -4,18 +4,18 @@ To set up a Virtualhost for Elefant, you can use the following steps:
 
 1. Create a folder for the site in your `Sites` folder. Let's call it `mytestsite`.
 
-2. Edit /etc/hosts and add this line:
+2. Edit the file `/etc/hosts` and add this line:
 
 ```
 127.0.0.1 www.mytestsite.lo
 ```
 
-> Note: `.lo` represents a local site in this example. It's a simple convention that helps you quickly see that you're on your local development machine.
+> **Note:** `.lo` represents a local site in this example. It's a simple convention that helps you quickly see that you're on your local development machine.
 
 3. Edit your Apache configuration (`/etc/apache2/users/me.conf`) and add:
 
 ```
-NameVirtualHost www.mymytestsite.lo
+NameVirtualHost www.mytestsite.lo
 
 <VirtualHost www.mytestsite.lo>
     DocumentRoot /Users/me/Sites/mytestsite
@@ -26,7 +26,7 @@ NameVirtualHost www.mymytestsite.lo
 4. Restart Apache
 
 ```
-apachectl restart
+sudo apachectl restart
 ```
 
 You should now be able to go to `http://www.mytestsite.lo/` and see an empty Apache site directory if all went well.
