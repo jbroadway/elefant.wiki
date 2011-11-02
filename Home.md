@@ -40,6 +40,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Elefant design principles]]
 * [[Elefant architecture]]
 * [[Code conventions]]
+* [[Contributing]]
 
 **Essentials**
 
