@@ -14,17 +14,26 @@ Now you're ready to get started.
 
 In the PHPCloud.com admin area, click on `My Containers` then `Create Container`. Enter a name and choose a password for your container, then click `Create Container`. The website will then take a few moments to create a new site container for you at the URL `http://mycontainername.my.phpcloud.com/`.
 
-In the container, you'll see a `Default Application` under the list of `Deployed Applications`. It should have a `git access` button that lets you copy a link to your new site's Git repository. Copy it and paste it into your command line to get a local copy of the site, e.g.:
-
-```bash
-$ git clone https://myelefanttest@myelefanttest.my.phpcloud.com/git/container-root.git
-```
-
-You should now have a local folder named `container-root` where you executed the above command.
+In the container, you'll see a `Default Application` under the list of `Deployed Applications`. It should have a `git access` button that lets you copy a link to your new site's Git repository. You'll need this link in the next step.
 
 ## 3. Download and configure Elefant
 
-...
+Download the latest copy of Elefant at http://github.com/jbroadway/elefant/downloads and unzip it to your computer. Now on the command line, enter the following:
+
+```bash
+$ cd /path/to/elefant-0.9.14-rc/
+$ git init
+$ git add .htaccess *
+$ git commit -m "Initial import" .
+$ git remote add phpcloud https://myelefanttest@myelefanttest.my.phpcloud.com/git/container-root.git
+$ git pull phpcloud master
+```
+
+The URL of the remote repository is the one from step 2. Now you can deploy your code, with some modifications we'll be making still, with the following command:
+
+```bash
+$ git push phpcloud master
+```
 
 ## 4. Create the database
 
