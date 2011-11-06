@@ -1,3 +1,5 @@
+> Status: Draft
+
 This tutorial will walk you through installing Elefant on Zend's new [PHPCloud.com](http://www.phpcloud.com/) cloud hosting service.
 
 ## 1. Sign up
