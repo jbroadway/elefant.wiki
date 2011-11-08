@@ -61,6 +61,8 @@ $cform = new CoreForm; // alias of core Form class
 ?>
 ```
 
+## Core class list
+
 Here is the full list of classes defined by the Elefant core:
 
 * ActiveResource
