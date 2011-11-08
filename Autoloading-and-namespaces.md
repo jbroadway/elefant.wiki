@@ -86,4 +86,4 @@ I've kept these in the global namespace to save typing and keep things simple. S
 
 Elefant doesn't follow PSR-0 for its core classes, since they are not a general purpose library separate from the CMS itself. Above is a complete list of core class names and examples of how to avoid naming conflicts should you import a third party library that does not use namespaces itself and whose name conflicts with one of these.
 
-Elefant's libraries are few and specific to Elefant, and this way saves a lot of repetitive boilerplate code at the start of each handler script.
+Elefant's core libraries are few and specific to itself, and this choice saves a lot of repetitive boilerplate code at the start of each handler script.
