@@ -10,13 +10,13 @@ $obj = new Mytable ($_GET['id']);
 ?>
 ```
 
-### PSR-0 Autoloading
+### PSR-0 Compatibility
 
-For compatibility with other general-purpose frameworks, Elefant's autoloading falls back to the PSR-0 specification. To use any PSR-0 compatible framework, simply drop it into `lib/vendors/` and use it as expected.
+For compatibility with other general-purpose frameworks, Elefant's autoloading falls back on the PSR-0 specification. To use any PSR-0 compatible framework, simply drop it into `lib/vendors/` and use it as expected.
 
 ## Namespaces
 
-Elefant does not use PHP's namespaces for its own classes, however it does play nice if you use them in yours. Here's an example use of namespaces in your custom code that takes advantage of the autoloading:
+As mentioned above, Elefant does not use namespaces for its core classes (see below for our rationale), however it does play nice if you use them in yours. Here's an example use of namespaces in your custom code that takes advantage of the autoloading:
 
 ```php
 <?php // apps/test/lib/Form.php
@@ -79,3 +79,9 @@ Here is the full list of classes defined by the Elefant core:
 * Webpage
 
 I've kept these in the global namespace to save typing and keep things simple. Since there are numerous functions in the core as well, and you can't simply say `from foo import *` but rather have to type the namespace prefix before them every time anyway, namespaces quickly become cumbersome for these. The above example shows how you can avoid conflicts, and how Elefant plays nicely with other PHP libraries whether they use namespaces or not.
+
+### Rationale
+
+Elefant doesn't follow PSR-0 for its core classes, since they are not a general purpose library separate from the CMS itself. Above is a complete list of core class names and examples of how to avoid naming conflicts should you import a third party library that does not use namespaces itself and whose name conflicts with one of these.
+
+Elefant's libraries are few and specific to Elefant, and this way saves a lot of repetitive boilerplate code at the start of each handler script.
