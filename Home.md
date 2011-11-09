@@ -11,6 +11,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Requirements]]
 * [[Troubleshooting]]
 * [Support forum](http://www.elefantcms.com/forum/)
+* [Support chat group](https://convore.com/elefantcms/)
 
 **User interface**
 
