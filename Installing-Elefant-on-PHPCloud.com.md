@@ -20,6 +20,8 @@ In the container, you'll see a `Default Application` under the list of `Deployed
 
 ## 3. Setting up the repository
 
+### Git setup
+
 Create a folder and initialize a new Git repository in it as follows:
 
 ```bash
@@ -33,6 +35,8 @@ $ git pull phpcloud master
 > Note that the URL of the remote repository is the one from step 2. Adjust your command as necessary.
 
 It will prompt you to enter your password, then download a `public` folder into your new repository with a single `default-container-index.html` file in it.
+
+### Including the Elefant sources
 
 Next, download the latest copy of Elefant from http://github.com/jbroadway/elefant/downloads and unzip it to your `myelefanttest` folder. You should now have a `public` and an `elefant-0.9.14-rc` folder inside your repository.
 
@@ -49,15 +53,94 @@ Now we are ready to configure our database and site settings so we can deploy ou
 
 ## 4. Create the database
 
+### Install the schema
+
 Under `Management > Database Management`, you'll see a link to `Manage your database using phpMyAdmin`. Click the link to open phpMyAdmin, then select your database from the left column.
 
-...
+Now go to the `Import` tab and import the MySQL database schema from Elefant's `conf/install_mysql.sql` file. phpMyAdmin's default import settings should work fine.
+
+### Create an admin account
+
+First, we need to generate an encrypted password for our admin user. We can do this with the following command in Elefant:
+
+```bash
+$ cd public
+$ ./conf/elefant encrypt-password "your password"
+$ cd ..
+```
+
+Copy the output for the next step.
+
+Click on the `user` table in the left column then the `Insert` tab. Enter the following into the form:
+
+```
+id		-> Value = leave blank
+email		-> Value = your email address
+password	-> Value = the encrypted password
+expires		-> Function = CURDATE
+name		-> Value = your name
+type		-> Value = "admin"
+signed_up	-> Function = CURDATE
+updated		-> Function = CURDATE
+userdata	-> Value = "[]"
+```
+
+Click 'Go' to create your admin user.
 
 ## 5. Configure the site
 
-...
+### Database settings
+
+Now it's time to connect the pieces. Open your `public/conf/config.php` file and add the following to your `[Database]` section:
+
+```
+[Database]
+
+driver = mysql
+host = "myelefanttest.my.phpcloud.com"
+name = "myelefanttest"
+user = "myelefanttest"
+pass = "YOUR PASSWORD HERE"
+```
+
+Replace `myelefanttest` with your container name and the password with your container password.
+
+### Rewrite rules
+
+In step 3, I didn't mention but we didn't copy the default Elefant `.htaccess` file into our `public` folder. Instead, we're going to use the one provided by Zend in the [PHPCloud documentation](https://my.phpcloud.com/help/adding-rewrite-rules-to-your-application). Create a `public/.htaccess` file with the following contents:
+
+```
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} -s [OR]
+RewriteCond %{REQUEST_FILENAME} -l [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteBase /my_apps_relative_url
+RewriteRule ^.*$ - [NC,L]
+RewriteRule ^.*$ index.php [NC,L]
+php_flag zend_codetracing.trace_enable on
+php_flag zend_codetracing.always_dump on
+```
+
+### Disabling Elefant's web installer
+
+One last step for good measures is to tell Elefant that the installer has been run (even if technically it hasn't). To do this, simply create a blank file named `installed` in the `public/install` folder:
+
+```bash
+$ touch public/install/installed
+```
 
 ## 6. Deploy!
+
+### Committing our changes
+
+Lets commit the changes we've made so we can deploy our site:
+
+```bash
+$ git add public/.htaccess public/install/installed
+$ git commit -m "Added phpcloud configurations" public
+```
+
+### Deployment
 
 Deploying our site is now just a single command from inside our repository:
 
@@ -65,6 +148,6 @@ Deploying our site is now just a single command from inside our repository:
 $ git push phpcloud master
 ```
 
-You should now see your site running at http://myelefanttest.my.phpcloud.com/
+Enter your password and when Git has finished updating the remote repository, you should see your new site running at http://myelefanttest.my.phpcloud.com/
 
 To make changes to your site such as customizing your layout and CSS, simply commit them using Git then run the above command to deploy them to your live site.
