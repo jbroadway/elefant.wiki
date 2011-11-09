@@ -142,7 +142,14 @@ $ git commit -m "Added phpcloud configurations" public
 
 ### Deployment
 
-Deploying our site is now just a single command from inside our repository:
+In order to deploy through Git, I had to edit my `.git/config` file and add the following to increase its buffer size:
+
+```
+[http]
+	postBuffer = 524288000
+```
+
+After that change, deploying our site is now just a single command from inside our repository:
 
 ```bash
 $ git push phpcloud master
