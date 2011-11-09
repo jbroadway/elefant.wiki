@@ -1,4 +1,4 @@
-I'll record solutions to common issues people run into here.
+I'll record solutions to common issues people run into here. For additional problems, please post to our [support forum](http://www.elefantcms.com/forum/) or ask on our [support chat group](https://convore.com/elefantcms/).
 
 ## All pages but `/` come up 404
 
