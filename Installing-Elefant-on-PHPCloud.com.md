@@ -1,6 +1,6 @@
-> Status: Draft
-
 This tutorial will walk you through installing Elefant on Zend's new [PHPCloud.com](http://www.phpcloud.com/) cloud hosting service.
+
+> Note that PHPCloud.com is still a technology preview, so things may change and cause this to need updating. If you see anything that needs updating here, please post a message to the [Elefant forum](http://www.elefantcms.com/forum/).
 
 ## 1. Sign up
 
@@ -97,7 +97,7 @@ Now it's time to connect the pieces. Open your `public/conf/config.php` file and
 [Database]
 
 driver = mysql
-host = "myelefanttest.my.phpcloud.com"
+host = "myelefanttest-db.my.phpcloud.com:3306"
 name = "myelefanttest"
 user = "myelefanttest"
 pass = "YOUR PASSWORD HERE"
