@@ -151,3 +151,5 @@ $ git push phpcloud master
 Enter your password and when Git has finished updating the remote repository, you should see your new site running at http://myelefanttest.my.phpcloud.com/
 
 To make changes to your site such as customizing your layout and CSS, simply commit them using Git then run the above command to deploy them to your live site.
+
+You can now log in at http://myelefanttest.my.phpcloud.com/admin with your email and password from step 4 to begin editing your site.
