@@ -1,6 +1,6 @@
 Creating a white label/custom branded CMS from Elefant is easy.
 
-1. Edit the file `conf/product.php` to point to your own custom product info. For example, say you wanted to call the CMS `Ultra CMS`, you would change it to something like this:
+1\. Edit the file `conf/product.php` to point to your own custom product info. For example, say you wanted to call the CMS `Ultra CMS`, you would change it to something like this:
 
 ```php
 ; <?php /*
@@ -14,8 +14,8 @@ stylesheet = "/apps/admin/css/ultracms.css"
 ; */ ?>
 ```
 
-2. Duplicate the `apps/admin/css/admin.css` stylesheet to `apps/admin/css/ultracms.css` and make any style changes you want, such as custom colour choices.
+2\. Duplicate the `apps/admin/css/admin.css` stylesheet to `apps/admin/css/ultracms.css` and make any style changes you want, such as custom colour choices.
 
-3. Duplicate the two logo files (`apps/admin/css/admin/elefant_logo.png` and `apps/admin/css/admin/elefant_logo_login.png`) to the ones named in your `conf/product.php`. Edit the new images in an image editor to replace the Elefant logo with your own custom logo.
+3\. Duplicate the two logo files (`apps/admin/css/admin/elefant_logo.png` and `apps/admin/css/admin/elefant_logo_login.png`) to the ones named in your `conf/product.php`. Edit the new images in an image editor to replace the Elefant logo with your own custom logo.
 
 That's it. Elefant should be completely rebranded as "Ultra CMS" and any references to Elefant throughout the system will automatically be updated.
