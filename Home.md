@@ -34,6 +34,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
   * [[Page object]]
 * [[Making shared themes]]
 * [[Configuring Facebook, Twitter and Google logins]]
+* [[White labelling the CMS]]
 
 ## Developers
 
