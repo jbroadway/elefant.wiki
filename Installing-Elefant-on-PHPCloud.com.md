@@ -91,19 +91,19 @@ Click 'Go' to create your admin user.
 
 ### Database settings
 
-Now it's time to connect the pieces. Open your `public/conf/config.php` file and add the following to your `[Database]` section:
+Now it's time to connect the pieces. Instead of adding our database connection info to `public/conf/config.php` like an ordinary site, we're going to add a few lines to `public/index.php` to retrieve them using `get_cfg_var()`. At line 50 of the file, add the following code:
 
-```
-[Database]
-
-driver = mysql
-host = "myelefanttest-db.my.phpcloud.com:3306"
-name = "myelefanttest"
-user = "myelefanttest"
-pass = "YOUR PASSWORD HERE"
+```php
+$conf['Database']['driver'] = 'mysql';
+$conf['Database']['host'] = get_cfg_var ('zend_developer_cloud.db.host');
+$conf['Database']['name'] = get_cfg_var ('zend_developer_cloud.db.name');
+$conf['Database']['user'] = get_cfg_var ('zend_developer_cloud.db.username');
+$conf['Database']['pass'] = get_cfg_var ('zend_developer_cloud.db.password');
 ```
 
-Replace `myelefanttest` with your container name and the password with your container password.
+This is the recommended way of accessing your database connection settings on PHPCloud.
+
+> Note for Elefant 1.1+ users, the `$conf['Database']['driver']` references all becomes `$conf['Database']['master']['driver']`.
 
 ### Rewrite rules
 
