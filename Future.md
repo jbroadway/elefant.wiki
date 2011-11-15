@@ -9,17 +9,17 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Wysiwyg editor: Make dynamic objects editable (#21)
 * Sync uploaded files to S3 (#31)
 * Translation app (#9)
-* Upgrade core CMS through admin panel (#36)
+* Update notices and upgrade utility (#36)
+* Environment switching (dev, staging, prod) (#50)
+* Quick inline edit mode (#47)
+* `./conf/elefant backup` command (#44)
+* `./conf/elefant export-db` command (#45)
 
-Here are some additional ideas for future development:
+## Ideas
 
-* Custom access control/permissions
-* Other forms of support for cloud services
+Here are some ideas for utilities and apps that could be built on Elefant:
 
-## Reusable/utility apps
-
-Here are some ideas for apps that could be built on Elefant as reusable/generic utility components to be shared between developers:
-
+* Wordpress importer
 * News
   * Basic
   * With HN-style ranking
@@ -34,3 +34,5 @@ Here are some ideas for apps that could be built on Elefant as reusable/generic 
   * Analytics
   * Microformats
   * Ratings
+* Custom access control/permissions
+* Support for more cloud services
