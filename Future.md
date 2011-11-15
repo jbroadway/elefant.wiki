@@ -19,7 +19,15 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 
 Here are some ideas for utilities and apps that could be built on Elefant:
 
-* Wordpress importer
+* Blog/site importers:
+  * Wordpress
+  * Movable Type
+  * TextPattern
+  * Blogger/blogspot
+  * Posterous
+  * Tumblr
+  * Drupal
+  * Joomla
 * News
   * Basic
   * With HN-style ranking
