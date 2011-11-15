@@ -1,6 +1,6 @@
 1\. Download the latest release or source from [[http://github.com/jbroadway/elefant]] and unzip it into your website's root folder.
 
-> **Note:** Elefant does not work in sub-folders, use a sub-domain instead. For help setting up a subdomain on your development machine, see [[Setting up a Virtualhost for your site]].
+> **IMPORTANT NOTE:** Elefant does not work in sub-folders, please use a sub-domain instead. For help setting up a subdomain on your development machine, see [[Setting up a Virtualhost for your site]].
 
 2\. If you're using the Apache web server, make sure you copy the `.htaccess` file from the download as well. If you don't see it in the folder, you can [download a copy from here](https://raw.github.com/jbroadway/elefant/master/.htaccess). If you're unsure, copy it anyway to be safe.
 
