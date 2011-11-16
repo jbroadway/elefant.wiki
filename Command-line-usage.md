@@ -34,9 +34,9 @@ To get a complete list of commands, simply run:
 $ ./conf/elefant
 ```
 
-This will output the following:
+This will show the following output:
 
-```bash
+```
 
 == Elefant framework command line utility ==
 
