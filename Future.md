@@ -15,6 +15,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * `./conf/elefant backup` command (#44)
 * `./conf/elefant export-db` command (#45)
 * Mobile version of default layout (#51)
+* Lots of other minor improvements and fixes
 
 We're always looking for help, so if you see something you'd like to work on, please jump in!
 
