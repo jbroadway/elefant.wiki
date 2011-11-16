@@ -13,7 +13,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Environment switching (dev, staging, prod) (#50)
 * Quick inline edit mode (#47)
 * `./conf/elefant export-db` command (done)
-* `./conf/elefant backup` command (#44)
+* `./conf/elefant backup` command (done)
 * Mobile version of default layout (#51)
 * Lots of other minor improvements and fixes
 
