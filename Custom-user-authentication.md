@@ -1,9 +1,8 @@
-Elefant supports two forms of user authentication by default:
+In addition to the built-in user app and its `User` Model object, Elefant supports custom authentication schemes through a function called `simple_auth()` defined in `lib/Functions.php`.
 
-* HTTP Basic against the master account in `conf/config.php`
-* Authentication against the user table using cookies
+By default, the function implements the HTTP Basic authentication scheme, but it can be extended to support a variety of authentication mechanisms.
 
-These are both implemented using the `simple_auth()` function defined in `lib/Functions.php`. As the name implies, `simple_auth()` implements a simple authentication mechanism based on callbacks. You provide two functions:
+As the name implies, `simple_auth()` implements a simple authentication mechanism based on callbacks. You provide two functions:
 
 ### verifier(user, pass) -> bool
 
