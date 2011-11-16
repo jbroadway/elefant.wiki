@@ -1,6 +1,6 @@
 Let's walk through building a layout from a blank HTML file until it includes all the essentials of an Elefant layout.
 
-### Starting out
+## Starting out
 
 Let's take the most basic HTML outline to start with:
 
@@ -15,7 +15,7 @@ Let's take the most basic HTML outline to start with:
 </html>
 ```
 
-### Title and body
+## Title and body
 
 This in itself is a valid Elefant layout, it simply doesn't display anything dynamic. First, let's add our page title and body to the `<body>` area.
 
@@ -46,7 +46,7 @@ Our layout will now include the title and body contents from any page in the sit
 {{ body|none }}
 ```
 
-### Window title
+## Window title
 
 Now let's add the site name and title to the `<title>` tag. Elefant allows you to have separate titles for menus and for the browser window, called `{{ menu_title }}` and `{{ window_title }}`, so here we'll use one of those.
 
@@ -64,7 +64,7 @@ The first tag literally calls the following PHP code:
 echo conf('General', 'site_name');
 ```
 
-### Heads and tails
+## Heads and tails
 
 Elefant's admin interface requires a special tag to be inserted into our templates in order for it to be loaded. The whole admin interface is essentially an include in our templates, and without it our templates can still power a website, but we lose all the benefits of the CMS running behind the scenes.
 
@@ -97,7 +97,7 @@ The other two lines are just ordinary variables like `{{ title }}` and `{{ body|
 
 The reason there are two is that some Javascript needs to be loaded inside your `<head></head>` tags, and some is better left for the end of the page, after your content has rendered.
 
-### Putting it all together
+## Putting it all together
 
 Now that we have all our tags in place, our HTML should look like this:
 
