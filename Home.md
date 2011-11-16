@@ -29,6 +29,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 ## Designers
 
 * [[Setting up your custom designs]]
+  * [[Building a layout file from scratch]]
   * [[Creating editable areas]]
   * [[Creating dynamic navigation]]
   * [[Page object]]
