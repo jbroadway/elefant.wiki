@@ -36,8 +36,7 @@ $ ./conf/elefant
 
 This will show the following output:
 
-```
-
+```plain
 == Elefant framework command line utility ==
 
 Usage:
@@ -54,5 +53,4 @@ Commands:
   build-translation <lang>         Build a translation index
   generate-password <length(8)>    Generate a random password
   encrypt-password <password>      Encrypt a password for the db
-
 ```
