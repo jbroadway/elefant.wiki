@@ -8,7 +8,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * MongoDB support via MongoModel class (done)
 * Wysiwyg editor: Make dynamic objects editable (#21)
 * Sync uploaded files to S3 (#31)
-* Translation app (#9)
+* Translation editing app (#9)
 * Update notices and upgrade utility (#36)
 * Environment switching (dev, staging, prod) (#50)
 * Quick inline edit mode (#47)
