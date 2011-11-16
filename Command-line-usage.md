@@ -20,7 +20,9 @@ It's also a good idea to set `$page->layout = false` so that the output of your 
 
 ## Command line utilities
 
-Elefant provides a `./conf/elefant` utility script you can run from the command line. For example:
+Elefant provides a `./conf/elefant` utility script you can run from the command line that provides several useful functions for working with Elefant, including an installer, database exporter, backups, and app scaffolding.
+
+For example:
 
 ```bash
 $ ./conf/elefant build-app appname
