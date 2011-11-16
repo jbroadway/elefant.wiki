@@ -33,3 +33,26 @@ To get a complete list of commands, simply run:
 ```bash
 $ ./conf/elefant
 ```
+
+This will output the following:
+
+```bash
+
+== Elefant framework command line utility ==
+
+Usage:
+
+  $ cd /path/to/my/site
+  $ elefant COMMAND
+
+Commands:
+
+  install                          Run the command line installer
+  backup <path>                    Save a backup of the site and db
+  export-db <file>                 Export the db to a file or STDOUT
+  build-app <appname>              Build the scaffolding for an app
+  build-translation <lang>         Build a translation index
+  generate-password <length(8)>    Generate a random password
+  encrypt-password <password>      Encrypt a password for the db
+
+```
