@@ -34,6 +34,7 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * Basic access control (members only pages)
 * Alternate design layouts
 * File manager
+* Re-brandable/white label admin UI
 * New release update notifications
 * Blog app
   * Ping-o-matic notifier
@@ -60,6 +61,7 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 
 * PDO-based database abstraction with SQL injection prevention (Models)
 * Database replication support (writes go to master, reads from random slave)
+* MongoDB support and Mongo-based models
 * Compiled templates with XSS prevention (Views)
 * Fast front controller with automatic routing (Controller)
 * Apps live in their own folders
@@ -69,6 +71,7 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * Flexible server- and client-side input validation and CSRF prevention
 * Simple form handling
 * Memcache integration
+* Auto-caching for handlers
 * Internationalization for multilingual sites
 * Near 100% unit test coverage
 * jQuery integration
