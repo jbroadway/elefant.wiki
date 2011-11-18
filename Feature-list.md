@@ -34,6 +34,7 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * Basic access control (members only pages)
 * Alternate design layouts
 * File manager
+* New release update notifications
 * Blog app
   * Ping-o-matic notifier
   * Twitter notifier
@@ -73,8 +74,9 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * jQuery integration
 * jQuery autosave plugin
 * jQuery background save plugin
-* App scaffolding tools
 * CLI support for scheduled tasks
+* Command line scaffolding tool
+* Command line backup utilities
 * App install/upgrade mechanisms
 * Simple user authentication
 * Simple REST API creation
