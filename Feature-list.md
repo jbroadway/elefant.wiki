@@ -74,6 +74,7 @@ Elefant is minimal, but it does a lot. Here's a list of features it offers.
 * Auto-caching for handlers
 * Internationalization for multilingual sites
 * Near 100% unit test coverage
+* Separate configurations for dev, staging, production
 * jQuery integration
 * jQuery autosave plugin
 * jQuery background save plugin
