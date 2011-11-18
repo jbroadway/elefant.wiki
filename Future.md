@@ -10,7 +10,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Sync uploaded files to S3 (#31)
 * Translation editing app (#9)
 * Update notices and upgrade utility (#36)
-* Environment switching (dev, staging, prod) (#50)
+* Environment switching (dev, staging, prod) (done)
 * Quick inline edit mode (#47)
 * `./conf/elefant export-db` command (done)
 * `./conf/elefant backup` command (done)
