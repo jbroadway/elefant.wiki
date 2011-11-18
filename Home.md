@@ -71,6 +71,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Memcache]]
 * [[Installing and upgrading apps]]
 * [[Dynamic handlers and the wysiwyg editor]]
+* [[Setting up dev, staging, production environments]]
 * [[Command line utility]]
 
 **Tutorials**
