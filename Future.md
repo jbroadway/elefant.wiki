@@ -6,18 +6,18 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Make admin UI rebrandable (done)
 * Wysiwyg editor: Dynamic object to embed arbitrary HTML (done)
 * MongoDB support via MongoModel class (done)
-* Wysiwyg editor: Make dynamic objects editable (#21)
-* Sync uploaded files to S3 (#31)
-* Translation editing app (#9)
-* Update notices and upgrade utility (#36)
+* Wysiwyg editor: Make dynamic objects editable ([#21](https://github.com/jbroadway/elefant/issues/21))
+* Sync uploaded files to S3 ([#31](https://github.com/jbroadway/elefant/issues/31))
+* Translation editing app ([#9](https://github.com/jbroadway/elefant/issues/9))
+* Update notices and upgrade utility ([#36](https://github.com/jbroadway/elefant/issues/36))
 * Environment switching (dev, staging, prod) (done)
-* Quick inline edit mode (#47)
+* Quick inline edit mode ([#47](https://github.com/jbroadway/elefant/issues/47))
 * `./conf/elefant export-db` command (done)
 * `./conf/elefant backup` command (done)
-* Mobile version of default layout (#51)
+* Mobile version of default layout ([#51](https://github.com/jbroadway/elefant/issues/51))
 * Lots of other minor improvements and fixes
 
-We&#39;re always looking for help, so if you see something you&#39;d like to work on, please jump in!
+We&amp;#39;re always looking for help, so if you see something you&amp;#39;d like to work on, please jump in!
 
 ## Ideas
 
