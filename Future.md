@@ -17,7 +17,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Mobile version of default layout ([#51](https://github.com/jbroadway/elefant/issues/51))
 * Lots of other minor improvements and fixes
 
-We&amp;#39;re always looking for help, so if you see something you&amp;#39;d like to work on, please jump in!
+We're always looking for help, so if you see something you'd like to work on, please jump in!
 
 ## Ideas
 
