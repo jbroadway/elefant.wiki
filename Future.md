@@ -17,12 +17,13 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Mobile version of default layout (#51)
 * Lots of other minor improvements and fixes
 
-We're always looking for help, so if you see something you'd like to work on, please jump in!
+We&#39;re always looking for help, so if you see something you&#39;d like to work on, please jump in!
 
 ## Ideas
 
 Here are some ideas for utilities and apps that could be built on Elefant:
 
+* [Form/survey builder](https://github.com/jbroadway/form)
 * Blog/site importers:
   * Wordpress
   * Movable Type
@@ -36,12 +37,10 @@ Here are some ideas for utilities and apps that could be built on Elefant:
   * Basic
   * With HN-style ranking
 * Shopping cart
-* Translation file management
 * Banners/ads
 * Chat
 * Forum
 * Polls
-* Form/survey builder
 * Reusable UI elements:
   * Analytics
   * Microformats
