@@ -62,6 +62,12 @@ If `$data` is an object with property `foo` that has the value `bar`, then Elefa
 {"success": true, "data": {"foo": "bar"}}
 ```
 
+You can disable the wrapping and simply return the JSON encoded data as-is via the `$wrap` property:
+
+```
+public $wrap = false;
+```
+
 ### Error handling
 
 To return an error, call `error()` like this:
