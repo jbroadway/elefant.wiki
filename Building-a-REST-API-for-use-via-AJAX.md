@@ -1,3 +1,5 @@
+> **NOTE:** See the new [[RESTful APIs in Elefant]] page for the new and much-improved RESTful Elefant API.
+
 Let's make a generic API based on the `Mytable` model created on the [[Database API and models]] page. To start, create a new app:
 
 ```bash
