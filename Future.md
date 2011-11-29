@@ -14,6 +14,7 @@ Work on 1.2 has started in the master branch (see the 1.0 branch for the stable 
 * Quick inline edit mode ([#47](https://github.com/jbroadway/elefant/issues/47))
 * `./conf/elefant export-db` command (done)
 * `./conf/elefant backup` command (done)
+* New Restful class makes creating REST APIs much easier/cleaner (done)
 * Mobile version of default layout ([#51](https://github.com/jbroadway/elefant/issues/51))
 * Lots of other minor improvements and fixes
 
