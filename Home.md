@@ -84,7 +84,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Version control basics]]
 * [[Locking items while editing]]
 * [[Elefant with Backbone.js]]
-* [[Building a REST API for use via AJAX]]
+* [[RESTful APIs]] (formerly [[Building a REST API for use via AJAX]])
 * [[Elefant with other frameworks]]
 * [[Custom user authentication]]
 
