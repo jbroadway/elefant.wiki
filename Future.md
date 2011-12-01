@@ -1,22 +1,27 @@
-Work on 1.2 has started in the master branch (see the 1.0 branch for the stable release). Here are the things being done for 1.2:
+Work on 1.2 has been moving steadily in the master branch (see the 1.0 branch for the stable release). Here are the things being done for 1.2:
 
 * Add automatic caching to handlers (done)
+* Add support for chunked transfer encoding (done)
 * Wrap navigation in caching for improved performance (done)
 * Automatically cache public pages without dynamic includes (done)
 * Make admin UI rebrandable (done)
 * Wysiwyg editor: Dynamic object to embed arbitrary HTML (done)
 * MongoDB support via MongoModel class (done)
-* Wysiwyg editor: Make dynamic objects editable ([#21](https://github.com/jbroadway/elefant/issues/21))
-* Sync uploaded files to S3 ([#31](https://github.com/jbroadway/elefant/issues/31))
-* Translation editing app ([#9](https://github.com/jbroadway/elefant/issues/9))
-* Update notices and upgrade utility ([#36](https://github.com/jbroadway/elefant/issues/36))
 * Environment switching (dev, staging, prod) (done)
-* Quick inline edit mode ([#47](https://github.com/jbroadway/elefant/issues/47))
+* Update notices in the admin toolbar (done)
 * `./conf/elefant export-db` command (done)
 * `./conf/elefant backup` command (done)
 * New Restful class makes creating REST APIs much easier/cleaner (done)
 * Mobile version of default layout ([#51](https://github.com/jbroadway/elefant/issues/51))
 * Lots of other minor improvements and fixes
+
+Here is a list of planned features for a 1.4 release:
+
+* Wysiwyg editor: Make dynamic objects editable ([#21](https://github.com/jbroadway/elefant/issues/21))
+* Quick inline edit mode ([#47](https://github.com/jbroadway/elefant/issues/47))
+* Sync uploaded files to S3 ([#31](https://github.com/jbroadway/elefant/issues/31))
+* Translation editing app ([#9](https://github.com/jbroadway/elefant/issues/9))
+* `./conf/elefant upgrade` site upgrade utility ([#36](https://github.com/jbroadway/elefant/issues/36))
 
 We're always looking for help, so if you see something you'd like to work on, please jump in!
 
