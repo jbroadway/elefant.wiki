@@ -9,6 +9,8 @@ Database connections are created for you automatically in the global controller,
 
 So if you use the PDO connection directly, be aware of those settings.
 
+### Replication support
+
 Elefant transparently supports replicated databases, and knows to send writes to the master and reads are distributed randomly across slaves automatically with no extra code required.
 
 Requests will die on connection failure only if all connections fail, or the master connection fails (since master is required for write commands). However, it will continue serving from the available connections if one or more of the slaves become unavailable.
