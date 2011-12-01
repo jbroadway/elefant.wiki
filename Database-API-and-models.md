@@ -11,6 +11,8 @@ So if you use the PDO connection directly, be aware of those settings.
 
 Elefant transparently supports replicated databases, and knows to send writes to the master and reads are distributed randomly across slaves automatically with no extra code required.
 
+Requests will die on connection failure only if all connections fail, or the master connection fails (since master is required for write commands). However, it will continue serving from the available connections if one or more of the slaves become unavailable.
+
 ## lib/Model.php
 
 I'll show the use of models first, since that's mainly how you'll be interfacing with the database. This class is used for extending in your apps. We'll assume the following database table for our examples:
