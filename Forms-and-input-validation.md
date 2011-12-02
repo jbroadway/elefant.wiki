@@ -187,6 +187,10 @@ Calls a custom callback function that accepts the value as a single parameter an
 
 Must be a valid email address.
 
+### url = 1
+
+Must be a valid url.
+
 ### range = 123-456
 
 Must be a number within the specified range, inclusive.
