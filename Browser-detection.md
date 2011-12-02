@@ -9,9 +9,9 @@ In PHP, it's as simple as:
 
 if (detect ('ipad')) {
     $page->add_script ('/js/for-ipad-only.js');
-if (detect ('iphone')) {
+} elseif (detect ('iphone')) {
     $page->add_script ('/js/for-iphone-only.js');
-if (detect ('android')) {
+} elseif (detect ('android')) {
     $page->add_script ('/js/for-android-only.js');
 } else {
     $page->add_script ('/js/for-everything-else.js');
