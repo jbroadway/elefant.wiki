@@ -33,6 +33,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
   * [[Creating editable areas]]
   * [[Creating dynamic navigation]]
   * [[Page object]]
+  * [[Browser detection]]
 * [[Making shared themes]]
 * [[Configuring Facebook, Twitter and Google logins]]
 * [[White labelling the CMS]]
@@ -74,6 +75,7 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Setting up dev, staging, production environments]]
 * [[Command line utility]]
 * [[Chunked transfer encoding]]
+* [[Browser detection]]
 
 **Tutorials**
 
