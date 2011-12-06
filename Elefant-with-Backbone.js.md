@@ -329,8 +329,8 @@ $(function(){
     // Reference to this collection's model.
     model: Todo,
 
-    // Save all of the todo items to Elefant at /todos/api.
-	url: '/todos/api',
+    // Save all of the todo items to Elefant at /todos/api/item.
+	url: '/todos/api/item',
 
     // Filter down the list of all todo items that are finished.
     done: function() {
@@ -531,10 +531,10 @@ $(function(){
 This is almost exactly the same as the Backbone.js example, with two exceptions:
 
 1\. We've replaced `localStorage: new Store("todos")` with this line that tells
-Backbone.js to connect to `/todos/api` on the server:
+Backbone.js to connect to `/todos/api/item` on the server:
 
 ```js
-url: '/todos/api'
+url: '/todos/api/item'
 ```
 
 2\. We've added this line because PHP doesn't handle PUT and DELETE requests
@@ -588,148 +588,116 @@ class Todo extends Model {}
 
 ### Our REST handler
 
-Here is the complete `/todos/api` REST handler that you can save to `apps/todos/handlers/api.php`.
-We'll go through it piece by piece below as well.
+Here is the complete `/todos/api/item` REST handler that you can save to `apps/todos/lib/TodoApi.php`.
+This is a class that extends Elefant's `Restful` helper class. We'll connect it in a handler afterwards.
 
 ```php
 <?php
 
-$page->layout = false;
-header ('Content-Type: application/json');
+class TodoApi extends Restful {
+	/**
+	 * Don't wrap output in `{"success":bool,"data":"..."}`.
+	 */
+	var $wrap = false;
 
-$error = false;
-
-switch ($this->request_method ()) {
-	case 'POST':
-		// create new item
-		$obj = json_decode ($GLOBALS['HTTP_RAW_POST_DATA']);
+	/**
+	 * Create a new item.
+	 */
+	public function post_item () {
+		$obj = $this->get_raw_post_data (true);
 		$obj->done = ($obj->done) ? 1 : 0;
 		$todo = new Todo ($obj);
-		$todo->put ();
-		if ($todo->error) {
-			$error = $todo->error;
-		} else {
+		if (! $todo->put ()) {
+			return $this->error ($todo->error);
+		}
+		$out = $todo->orig ();
+		$out->done = ($out->done == 1) ? true : false;
+		return $out;
+	}
+
+	/**
+	 * Get one or more items.
+	 */
+	public function get_item ($id = false) {
+		if ($id) {
+			// get one item
+			$todo = new Todo ($id);
+			if ($todo->error) {
+				return $this->error ($todo->error);
+			}
 			$out = $todo->orig ();
 			$out->done = ($out->done == 1) ? true : false;
+			return $out;
 		}
-		break;
-	case 'GET':
-		if (isset ($this->params[0])) {
-			// get one item
-			$todo = new Todo ($this->params[0]);
-			if ($todo->error) {
-				$error = $todo->error;
-			} else {
-				$out = $todo->orig ();
-				$out->done = ($out->done == 1) ? true : false;
-			}
-		} else {
-			// get all items
-			$out = array ();
-			$list = Todo::query ()
-				->order ('`order` asc')
-				->fetch_orig ();
-			if (is_array ($list)) {
-				foreach ($list as $item) {
-					$item->done = ($item->done == 1) ? true : false;
-					$out[] = $item;
-				}
-			} else {
-				$out = array ();
+
+		// get all items
+		$out = array ();
+		$list = Todo::query ()
+			->order ('`order` asc')
+			->fetch_orig ();
+
+		if (is_array ($list)) {
+			foreach ($list as $item) {
+				$item->done = ($item->done == 1) ? true : false;
+				$out[] = $item;
 			}
 		}
-		break;
-	case 'PUT':
-		// update the specified item
-		$todo = new Todo ($this->params[0]);
-		$data = json_decode ($this->get_put_data ());
+		return $out;
+	}
+
+	/**
+	 * Update the specified item.
+	 */
+	public function put_item ($id) {
+		$todo = new Todo ($id);
+		$data = $this->get_put_data (true);
 		$todo->text = $data->text;
 		$todo->done = ($data->done) ? 1 : 0;
 		$todo->order = $data->order;
-		$todo->put ();
-		if ($todo->error) {
-			$error = $todo->error;
-		} else {
-			$out = $todo->orig ();
-			$out->done = ($out->done == 1) ? true : false;
+		if (! $todo->put ()) {
+			return $this->error ($todo->error);
 		}
-		break;
-	case 'DELETE':
-		// delete the specified item
-		$todo = new Todo ($this->params[0]);
-		$todo->remove ();
-		if ($todo->error) {
-			$error = $todo->error;
-		} else {
-			$out = $this->params[0];
+		$out = $todo->orig ();
+		$out->done = ($out->done == 1) ? true : false;
+		return $out;
+	}
+
+	/**
+	 * Delete the specified item.
+	 */
+	public function delete_item ($id) {
+		$todo = new Todo ($id);
+		if (! $todo->remove ()) {
+			return $this->error ($todo->error);
 		}
-		break;
-}
+		return $id;
+	}
 
-// output
-if ($error) {
-	error_log (sprintf ('%s %s: %s', $this->request_method (), $_SERVER['REQUEST_URI'], $error));
+	/**
+	 * Overriding `error()` to log info.
+	 */
+	public function error ($msg) {
+		error_log (sprintf ('%s %s: %s', $this->controller->request_method (), $_SERVER['REQUEST_URI'], $msg));
+		return false;
+	}
 }
-
-echo json_encode ($out);
 
 ?>
 ```
 
-### Breaking it down
+For info on how the class works, see the [[RESTful APIs]] page.
 
-To disable Elefant's default of using a layout template, we set `$page->layout` to false:
-
-```php
-$page->layout = false;
-```
-
-We also provide an `application/json` content type for our output:
+Now to connect our API, we'll create a handler named `apps/todos/handlers/api.php` with the following:
 
 ```php
-header ('Content-Type: application/json');
+<?php
+
+$this->restful (new TodoApi);
+
+?>
 ```
 
-Next, as mentioned earlier, we told Backbone.js to emulate HTTP, which causes it to send POST
-requests instead of PUT and DELETE requests, while also setting an `X-HTTP-Method-Override`
-header to specify the real request method to be used. On the server, the Controller has a
-convenience method that is aware of this header. To get the correct request method, we can
-say:
-
-```php
-switch ($this->request_method ()) {
-```
-
-I'll leave out most of the boilerplate Model usage since that's documented elsewhere,
-and just point out a few notable lines here.
-
-1\. Backbone posts the raw JSON data, so for POST requests we don't use `$_POST`
-but rather we parse the request data via:
-
-```php
-$obj = json_decode ($GLOBALS['HTTP_RAW_POST_DATA']);
-```
-
-2\. We determine whether a GET request wants just one object or all of them via
-`$this->params[0]`, which if the url is `/todos/api/1` would contain `1`, whereas
-if the url is `/todos/api` it would be unset.
-
-3\. For PUT requests, PHP gets the request data via [stdin](http://www.php.net/manual/en/features.file-upload.put-method.php),
-which Elefant's Controller provides a convenience method for:
-
-```php
-$data = json_decode ($this->get_put_data ());
-```
-
-4\. Again in DELETE, we rely on `$this->params[0]` as we did for GET requests.
-
-5\. At the end, we log any errors, and then we simply reply with:
-
-```php
-echo json_encode ($out);
-```
+Elefant will take care of routing requests to the right methods of our class based on the request method and URL.
 
 That's all there is to creating a RESTful API in Elefant to work with Backbone.js-powered
-front-end applications. For more information on building APIs in Elefant, see:
-
-* [[Building a REST API for use via AJAX]]
+front-end applications. For more information on building APIs in Elefant, see [[RESTful APIs]].
