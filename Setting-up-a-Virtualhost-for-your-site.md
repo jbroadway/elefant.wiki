@@ -1,4 +1,4 @@
-To set up a Virtualhost for Elefant, you can use the following steps:
+To set up a Virtualhost for Elefant development on your desktop, you can use the following steps:
 
 ### Mac OS X
 
@@ -12,7 +12,7 @@ To set up a Virtualhost for Elefant, you can use the following steps:
 
 > **Note:** `.lo` represents a local site in this example. It's a simple convention that helps you quickly see that you're on your local development machine.
 
-3\. Edit your Apache configuration (`/etc/apache2/users/me.conf`) and add:
+3\. Edit your Apache configuration (`/etc/apache2/users/me.conf` where `me` is your username) and add:
 
 ```
 NameVirtualHost www.mytestsite.lo
