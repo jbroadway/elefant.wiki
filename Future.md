@@ -12,6 +12,8 @@ Work on 1.2 has been moving steadily in the master branch (see the 1.0 branch fo
 * `./conf/elefant export-db` command (done)
 * `./conf/elefant backup` command (done)
 * New Restful class makes creating REST APIs much easier/cleaner (done)
+* Link dialog can now browse uploaded files (done)
+* Dynamic objects includes embedding mp3, mp4, and flash (done)
 * Browser detection, and mobile version of default layout ([#51](https://github.com/jbroadway/elefant/issues/51))
 * Lots of other minor improvements and fixes
 
