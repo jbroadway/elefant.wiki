@@ -68,7 +68,7 @@ This tells Elefant that there's a parameter `param_1` that serves as input to yo
 param_1[type] = text
 ```
 
-This simply tells Elefant that this should be a text field. Currently, the possible field types are `text`, `textarea`, and `select`.
+This simply tells Elefant that this should be a text field. Currently, the possible field types are `text`, `textarea`, `select`, and `file`.
 
 ```
 param_1[initial] = Default value
