@@ -39,10 +39,10 @@ Open the file `apps/todos/handlers/index.php` and change it to the following:
 <?php
 
 $page->title = 'Todos';
-$page->add_script ('<script src="/apps/todos/js/underscore-1.1.6.js"></script>');
-$page->add_script ('<script src="/apps/todos/js/backbone-min.js"></script>');
-$page->add_script ('<script src="/apps/todos/js/todos.js"></script>');
-$page->add_script ('<link rel="stylesheet" href="/apps/todos/css/todos.css" />');
+$page->add_script ('/apps/todos/js/underscore-1.1.6.js');
+$page->add_script ('/apps/todos/js/backbone-min.js');
+$page->add_script ('/apps/todos/js/todos.js');
+$page->add_script ('/apps/todos/css/todos.css');
 echo $tpl->render ('todos/index');
 
 ?>
