@@ -17,6 +17,7 @@ Work on 1.2 has been moving steadily in the master branch (see the 1.0 branch fo
 * Browser detection, and mobile version of default layout (done)
 * Support for the PHP 5.4 built-in web server (done)
 * Support for PostgreSQL as a database (done)
+* Caching to filesystem if Memcache is unavailable (done)
 * Lots of other minor improvements and fixes
 
 Here is a list of planned features for a 1.4 release:
