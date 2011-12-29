@@ -40,11 +40,11 @@ Here are some ideas for utilities and apps that could be built on Elefant:
   * Wordpress
   * Movable Type
   * TextPattern
-  * Blogger/blogspot
   * Posterous
   * Tumblr
   * Drupal
   * Joomla
+  * Blogger/blogspot (done)
 * News
   * Basic
   * With HN-style ranking
