@@ -30,11 +30,12 @@ Here is a list of planned features for a 1.4 release:
 
 We're always looking for help, so if you see something you'd like to work on, please jump in!
 
-## Ideas
+## Custom Apps
+
+[Click here](http://www.elefantcms.com/shared-apps) for a list of existing Elefant apps.
 
 Here are some ideas for utilities and apps that could be built on Elefant:
 
-* [Form/survey builder](https://github.com/jbroadway/form)
 * Blog/site importers:
   * Wordpress
   * Movable Type
@@ -53,7 +54,6 @@ Here are some ideas for utilities and apps that could be built on Elefant:
 * Forum
 * Polls
 * Reusable UI elements:
-  * Analytics
   * Microformats
   * Ratings
 * Custom access control/permissions
