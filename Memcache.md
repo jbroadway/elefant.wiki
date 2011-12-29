@@ -1,4 +1,4 @@
-Elefant creates a global `$memcache` object for you that you can also access directly in your handlers to add caching to your custom code. Even if Memcache isn't available, Elefant provides a fake object so you can feel free to hard-code caching into your handlers without worrying about compatibility. This helps eliminate a couple lines of code so caching becomes simply:
+Elefant creates a global `$memcache` object for you that you can also access directly in your handlers to add caching to your custom code. Even if Memcache isn't available, Elefant provides an alternative filesystem-based Cache object with a Memcache-compatible API so you can feel free to hard-code caching into your handlers without worrying about compatibility. This means caching is as simple as this:
 
 ```php
 <?php
