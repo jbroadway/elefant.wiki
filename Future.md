@@ -18,6 +18,7 @@ Work on 1.2 has been moving steadily in the master branch (see the 1.0 branch fo
 * Support for the PHP 5.4 built-in web server (done)
 * Support for PostgreSQL as a database (done)
 * Caching to filesystem if Memcache is unavailable (done)
+* Added subfolder support ([done via modified front controller](http://www.elefantcms.com/forum/discussion/26/subfolder-installation-support/p1))
 * Lots of other minor improvements and fixes
 
 Here is a list of planned features for a 1.4 release:
