@@ -1,15 +1,8 @@
-You can browse the [Phrocco](https://github.com/oneblackbear/phrocco)-generated API documentation here:
+The Elefant documentation has moved to the Elefant website here:
 
-* [ActiveResource](http://jbroadway.github.com/elefant/api/ActiveResource.html)
-* [Autoloader](http://jbroadway.github.com/elefant/api/Autoloader.html)
-* [Cache](http://jbroadway.github.com/elefant/api/Cache.html)
-* [Controller](http://jbroadway.github.com/elefant/api/Controller.html)
-* [Database](http://jbroadway.github.com/elefant/api/Database.html)
-* [Debugger](http://jbroadway.github.com/elefant/api/Debugger.html)
-* [Form](http://jbroadway.github.com/elefant/api/Form.html)
-* [Function](http://jbroadway.github.com/elefant/api/Functions.html)
-* [I18n](http://jbroadway.github.com/elefant/api/I18n.html)
-* [MemcacheExt](http://jbroadway.github.com/elefant/api/MemcacheExt.html)
-* [Model](http://jbroadway.github.com/elefant/api/Model.html)
-* [Page](http://jbroadway.github.com/elefant/api/Page.html)
-* [Template](http://jbroadway.github.com/elefant/api/Template.html)
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers)
