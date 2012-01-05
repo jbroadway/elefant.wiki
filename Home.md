@@ -20,9 +20,23 @@ The pages below are still the most current, but everything else has been moved.
 
 **Essentials**
 
-* [[Cheat sheet]]
-* [[API reference]]
+* [Cheat sheet](http://jbroadway.github.com/elefant/)
+* [API reference](http://www.elefantcms.com/wiki/API-reference)
 * [[Autoloading and namespaces]]
+
+**Tutorials**
+
+* [[Code example: Hello world]]
+* [[Code example: Events]]
+* [[Code example: Authorizing users]]
+* [[Custom user pages]]
+* [[Custom user properties]]
+* [[Version control basics]]
+* [[Locking items while editing]]
+* [[Elefant with Backbone.js]]
+* [[RESTful APIs]]
+* [[Elefant with other frameworks]]
+* [[Custom user authentication]]
 
 **Core libraries**
 
@@ -48,20 +62,6 @@ The pages below are still the most current, but everything else has been moved.
 * [[Chunked transfer encoding]]
 * [[Browser detection]]
 * [[Using the PHP 5.4 built-in web server]]
-
-**Tutorials**
-
-* [[Code example: Hello world]]
-* [[Code example: Events]]
-* [[Code example: Authorizing users]]
-* [[Custom user pages]]
-* [[Custom user properties]]
-* [[Version control basics]]
-* [[Locking items while editing]]
-* [[Elefant with Backbone.js]]
-* [[RESTful APIs]]
-* [[Elefant with other frameworks]]
-* [[Custom user authentication]]
 
 ## Comparing frameworks
 
