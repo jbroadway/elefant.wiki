@@ -1,25 +1,8 @@
-Here are some screenshots of the Elefant CMS interface:
+The Elefant documentation has moved to the Elefant website here:
 
-### Welcome page
-
-![Welcome page](http://jbroadway.github.com/elefant/screenshots/welcome-page.png)
-
-### Admin view
-
-![Admin view](http://jbroadway.github.com/elefant/screenshots/admin-view.png)
-
-### Tools menu
-
-![Tools menu](http://jbroadway.github.com/elefant/screenshots/tools-menu.png)
-
-### Add page form
-
-![Add page form](http://jbroadway.github.com/elefant/screenshots/add-page-form.png)
-
-### Page added
-
-![Page added](http://jbroadway.github.com/elefant/screenshots/page-added.png)
-
-### File manager
-
-![File manager](http://jbroadway.github.com/elefant/screenshots/file-manager.png)
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers)
