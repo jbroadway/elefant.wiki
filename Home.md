@@ -1,42 +1,13 @@
-Here are some tutorials and other info on how to use the various parts of Elefant:
+The Elefant documentation is being moved to the Elefant website here:
 
-## General
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers) - Not yet moved
 
-**Installation**
-
-* [[Getting started]]
-  * [[Installing Elefant on PHP Fog]]
-  * [[Installing Elefant on DotCloud]]
-  * [[Installing Elefant on PHPCloud.com]]
-* [[Requirements]]
-* [[Troubleshooting]]
-* [Support forum](http://www.elefantcms.com/forum/)
-* [Support chat group](https://convore.com/elefantcms/)
-
-**User interface**
-
-* [[The page editor]]
-* [[Screenshots]]
-
-**Miscellaneous**
-
-* [[Installing new apps]]
-* [[Configuring the blog app]]
-* [[Folder layout]]
-* [[Feature list]]
-* [[Future]]
-
-## Designers
-
-* [[Setting up your custom designs]]
-  * [[Building a layout file from scratch]]
-  * [[Creating editable areas]]
-  * [[Creating dynamic navigation]]
-  * [[Page object]]
-  * [[Browser detection]]
-* [[Making shared themes]]
-* [[Configuring Facebook, Twitter and Google logins]]
-* [[White labelling the CMS]]
+The pages below are still the most current, but everything else has been moved.
 
 ## Developers
 
@@ -88,12 +59,11 @@ Here are some tutorials and other info on how to use the various parts of Elefan
 * [[Version control basics]]
 * [[Locking items while editing]]
 * [[Elefant with Backbone.js]]
-* [[RESTful APIs]] (formerly [[Building a REST API for use via AJAX]])
+* [[RESTful APIs]]
 * [[Elefant with other frameworks]]
 * [[Custom user authentication]]
 
 ## Comparing frameworks
 
-* [[Performance]]
 * [[Elefant compared to Symfony2]]
 * [[Comparison to Sitellite CMS]]
