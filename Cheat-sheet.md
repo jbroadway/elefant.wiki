@@ -1,4 +1,8 @@
-You can view or download the Elefant cheat sheet at the following links:
+The Elefant documentation has moved to the Elefant website here:
 
-* [[HTML format|http://jbroadway.github.com/elefant/index.html]]
-* [[PDF format|http://jbroadway.github.com/elefant/elefant_cheatsheet.pdf]] (needs updating)
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers)
