@@ -1,20 +1,8 @@
-I've chosen the following naming conventions for the core libraries:
+The Elefant documentation has moved to the Elefant website here:
 
-* Classes start with capitals and use camel case.
-* Methods and functions use underscores (like Ruby :)
-
-I also use tabs instead of spaces, trailing braces instead of giving them their own lines, and put a space before open braces and between operators, for example:
-
-```php
-<?php
-
-function foo_bar ($foo = false) {
-	if (! $foo) {
-		// etc.
-	}
-}
-
-?>
-```
-
-Other than that, for documentation I use JavaDoc-style commenting and for inline comments I use the double-slash.
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers)
