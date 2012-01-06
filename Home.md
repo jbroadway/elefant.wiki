@@ -5,24 +5,11 @@ The Elefant documentation is being moved to the Elefant website here:
 * [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
 * [Administration](http://www.elefantcms.com/wiki/Administration)
 * [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
-* [Developers](http://www.elefantcms.com/wiki/Developers) - Not yet moved
+* [Developers](http://www.elefantcms.com/wiki/Developers) - Partially moved
 
 The pages below are still the most current, but everything else has been moved.
 
 ## Developers
-
-**Overview**
-
-* [[Elefant design principles]]
-* [[Elefant architecture]]
-* [[Code conventions]]
-* [[Contributing]]
-
-**Essentials**
-
-* [Cheat sheet](http://jbroadway.github.com/elefant/)
-* [API reference](http://www.elefantcms.com/wiki/API-reference)
-* [[Autoloading and namespaces]]
 
 **Tutorials**
 
