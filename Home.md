@@ -13,10 +13,6 @@ The pages below are still the most current, but everything else has been moved.
 
 **Tutorials**
 
-* [[Custom user pages]]
-* [[Custom user properties]]
-* [[Version control basics]]
-* [[Locking items while editing]]
 * [[Elefant with Backbone.js]]
 * [[RESTful APIs]]
 * [[Elefant with other frameworks]]
