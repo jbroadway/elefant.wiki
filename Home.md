@@ -11,13 +11,6 @@ The pages below are still the most current, but everything else has been moved.
 
 ## Developers
 
-**Tutorials**
-
-* [[Elefant with Backbone.js]]
-* [[RESTful APIs]]
-* [[Elefant with other frameworks]]
-* [[Custom user authentication]]
-
 **Core libraries**
 
 * [[Page routing and handler basics]]
