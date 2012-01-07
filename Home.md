@@ -49,8 +49,3 @@ The pages below are still the most current, but everything else has been moved.
 * [[Chunked transfer encoding]]
 * [[Browser detection]]
 * [[Using the PHP 5.4 built-in web server]]
-
-## Comparing frameworks
-
-* [[Elefant compared to Symfony2]]
-* [[Comparison to Sitellite CMS]]
