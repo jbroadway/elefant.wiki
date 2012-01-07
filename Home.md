@@ -39,13 +39,11 @@ The pages below are still the most current, but everything else has been moved.
 
 * [[Hooks and WebHooks]]
 * [[Notifications]]
-* [[Command line usage]]
 * [[App configurations]]
 * [[Memcache]]
 * [[Installing and upgrading apps]]
 * [[Dynamic handlers and the wysiwyg editor]]
 * [[Setting up dev, staging, production environments]]
-* [[Command line utility]]
 * [[Chunked transfer encoding]]
 * [[Browser detection]]
 * [[Using the PHP 5.4 built-in web server]]
