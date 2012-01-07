@@ -13,9 +13,6 @@ The pages below are still the most current, but everything else has been moved.
 
 **Tutorials**
 
-* [[Code example: Hello world]]
-* [[Code example: Events]]
-* [[Code example: Authorizing users]]
 * [[Custom user pages]]
 * [[Custom user properties]]
 * [[Version control basics]]
