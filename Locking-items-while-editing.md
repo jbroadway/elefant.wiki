@@ -1,25 +1,8 @@
-Adding locking to prevent editing conflicts is easy in Elefant. Here is the usage pattern:
+The Elefant documentation has moved to the Elefant website here:
 
-```php
-<?php
-
-// Let's look for a lock on the 'about-us' page
-$lock = new Lock ('Webpage', 'about-us');
-
-if ($lock->exists ()) {
-    // Editing is locked by another user
-    $page->title = i18n_get ('Editing Locked');
-    echo $tpl->render ('admin/locked', $lock->info ());
-    return;
-} else {
-    // It's not locked, so let's lock it for ourselves
-    $lock->add ();
-}
-
-// Proceed with our edits...
-
-// When we want to remove the lock after saving our changes, we simply add this:
-$lock->remove ();
-
-?>
-```
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers)
