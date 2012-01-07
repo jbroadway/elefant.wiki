@@ -1,25 +1,8 @@
-To call a script from the command line, use the following syntax:
+The Elefant documentation has moved to the Elefant website here:
 
-```bash
-php index.php appname/handler
-```
-
-If your handler must run only under the command line and not be accessible to web browsers, you can do the following check in PHP:
-
-```php
-<?php
-
-if (! $this->cli) {
-    die ('Must be run from cli');
-}
-
-?>
-```
-
-It's also a good idea to set `$page->layout = false` so that the output of your command line script isn't passed through to a layout template.
-
-## Command line utilities
-
-Elefant provides a `./conf/elefant` utility script you can run from the command line that provides several useful functions for working with Elefant, including an installer, database exporter, backups, and app scaffolding.
-
-For more info on this, see [[Command line utility]].
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers)
