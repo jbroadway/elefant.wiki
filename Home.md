@@ -1,18 +1,8 @@
-The Elefant documentation is being moved to the Elefant website here:
+The Elefant documentation has moved to the Elefant website here:
 
 * [Installation](http://www.elefantcms.com/wiki/Installation)
 * [User Manual](http://www.elefantcms.com/wiki/User-Manual)
 * [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
 * [Administration](http://www.elefantcms.com/wiki/Administration)
 * [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
-* [Developers](http://www.elefantcms.com/wiki/Developers) - Partially moved
-
-The pages below are still the most current, but everything else has been moved.
-
-## Developers
-
-**Additional features**
-
-* [[Dynamic handlers and the wysiwyg editor]]
-* [[Chunked transfer encoding]]
-* [[Using the PHP 5.4 built-in web server]]
+* [Developers](http://www.elefantcms.com/wiki/Developers)
