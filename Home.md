@@ -19,7 +19,6 @@ The pages below are still the most current, but everything else has been moved.
 * [[Forms and input validation]]
 * [[Validation in Models]]
 * [[Internationalization]]
-* [[Error handling, debugging, and reporting]]
 
 **Additional features**
 
