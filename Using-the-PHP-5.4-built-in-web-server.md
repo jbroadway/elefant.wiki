@@ -1,8 +1,8 @@
-Elefant 1.1+ supports PHP 5.4's built-in web server. To use it for your development, use the following commands:
+The Elefant documentation has moved to the Elefant website here:
 
-```
-$ cd /path/to/your/site
-$ php -S localhost:8000 -t . index.php
-```
-
-Now you can access your Elefant site at `http://localhost:8000`.
+* [Installation](http://www.elefantcms.com/wiki/Installation)
+* [User Manual](http://www.elefantcms.com/wiki/User-Manual)
+* [Screencasts](http://www.elefantcms.com/wiki/Screencasts)
+* [Administration](http://www.elefantcms.com/wiki/Administration)
+* [Designer Guide](http://www.elefantcms.com/wiki/Designer-Guide)
+* [Developers](http://www.elefantcms.com/wiki/Developers)
