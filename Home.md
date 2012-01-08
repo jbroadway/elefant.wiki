@@ -13,11 +13,6 @@ The pages below are still the most current, but everything else has been moved.
 
 **Additional features**
 
-* [[Hooks and WebHooks]]
-* [[Notifications]]
-* [[App configurations]]
-* [[Memcache]]
-* [[Installing and upgrading apps]]
 * [[Dynamic handlers and the wysiwyg editor]]
 * [[Chunked transfer encoding]]
 * [[Using the PHP 5.4 built-in web server]]
