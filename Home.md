@@ -11,15 +11,6 @@ The pages below are still the most current, but everything else has been moved.
 
 ## Developers
 
-**Core libraries**
-
-* [[Page routing and handler basics]]
-* [[Database API and models]]
-* [[Templates]]
-* [[Forms and input validation]]
-* [[Validation in Models]]
-* [[Internationalization]]
-
 **Additional features**
 
 * [[Hooks and WebHooks]]
